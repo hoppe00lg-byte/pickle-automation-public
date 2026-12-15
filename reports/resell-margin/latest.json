@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T19:39:36.720708+09:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T01:26:29.278603+09:00",
  "fx": {
   "usd_krw": 1324.77,
   "jpy_krw": 8.1898,
@@ -37,9 +37,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 249,
-  "kr": 184,
-  "pairs": 14
+  "us": 248,
+  "kr": 182,
+  "pairs": 15
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -119,12 +119,6 @@
    "source": "api.nike.com/US",
    "http": 200,
    "objects": 30,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
    "error": ""
   },
   {
@@ -359,6 +353,12 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 8,
    "error": ""
   }
  ],
@@ -845,6 +845,50 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": -20277,
    "roi_pct": -19.9,
+   "highlight": false
+  },
+  {
+   "sku": "IQ6449-400",
+   "match": "exact",
+   "kr_sku": "IQ6449-400",
+   "name_us": "Nike P-6000 CORDURA®",
+   "name_kr": "나이키 P-6000 CORDURA®",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 112.97,
+   "us_full_price_usd": 125.0,
+   "kr_price_krw": 159000.0,
+   "us_url": "https://www.nike.com/us/t/IQ6449-400",
+   "kr_url": "https://www.nike.com/kr/t/IQ6449-400",
+   "domestic_basis": "Nike KR 공식가",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 112.97,
+   "currency": "USD",
+   "fx_rate": 1324.77,
+   "weight_kg": 1.2,
+   "buy_krw": 149659,
+   "card_fee_krw": 2245,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 264954,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 170404,
+   "domestic_price_krw": 159000,
+   "sell_price_krw": 159000,
+   "settlement_krw": 148050,
+   "sell_fee_krw": 7950,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": -22354,
+   "roi_pct": -13.1,
    "highlight": false
   },
   {
