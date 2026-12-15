@@ -1,0 +1,135 @@
+name: Auto publish Blogger (6 blogs)
+
+# 구글 블로그 6곳에 하루 1편씩 — Blogger API v3 + OAuth 리프레시 토큰.
+#   글 생성은 Groq 무료 모델(qwen/qwen3.8-27b 우선) — Gemini 선불 크레딧을 쓰지 않는다(0원).
+#   KST 07:30 · 10:10 · 13:30 · 15:45 · 18:30 · 22:00  (UTC 22:30 · 01:10 · 04:30 · 06:45 · 09:30 · 13:00)
+# 순환 순서: jjongfather → jjongpapa → jjongfather1 → easymoneyeasyfund → easycoinwalk → beatsandstreetskorea
+# 오늘 이미 글이 올라간 블로그는 Blogger API 로 확인해 건너뛴다(피클 예약 작업이 먼저 올린 날도 중복 없음).
+
+on:
+  schedule:
+    - cron: '30 22 * * *'
+    - cron: '10 1 * * *'
+    - cron: '30 4 * * *'
+    - cron: '45 6 * * *'
+    - cron: '30 9 * * *'
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      blog:
+        description: 'jjongfather | jjongpapa | jjongfather1 | easymoneyeasyfund | easycoinwalk | beatsandstreetskorea | all (비우면 순환 순서상 다음 1곳)'
+        required: false
+        default: ''
+      dry_run:
+        description: '글만 생성해 drafts/blogger 에 저장 (발행 안 함) true/false'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-blogger-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Seoul
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+      BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+      BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+      BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+      BLOGGER_BLOG_IDS: ${{ vars.BLOGGER_BLOG_IDS }}
+      # 선택 — 인사이트 브리프 저장소에 커버 이미지를 올리려면 PAT(contents:write)를 넣고 아래 체크아웃을 켠다.
+      SITE_REPO_TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
+      SITE_REPO_DIR: site
+    steps:
+      - name: Checkout (pickle-automation-public)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout (site — 커버 이미지 호스팅, 선택)
+        if: ${{ env.SITE_REPO_TOKEN != '' }}
+        uses: actions/checkout@v4
+        with:
+          repository: hoppe00lg-byte/hoppe00lg-byte.github.io
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          path: site
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Korean fonts + Pillow (커버 카드)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+
+      - name: Check secrets
+        run: |
+          for n in GROQ_API_KEY BLOGGER_CLIENT_ID BLOGGER_CLIENT_SECRET BLOGGER_REFRESH_TOKEN; do
+            if [ -z "${!n}" ]; then echo "::error::$n 시크릿이 없습니다(Settings → Secrets and variables → Actions)."; exit 1; fi
+          done
+          echo "시크릿 4종 확인 완료 (GROQ_API_KEY 길이 ${#GROQ_API_KEY})"
+
+      - name: Show connected blogs
+        run: python3 scripts/auto_publish_blogger.py --list
+
+      - name: Publish
+        run: |
+          ARGS=""
+          B="${{ github.event.inputs.blog }}"
+          D="${{ github.event.inputs.dry_run }}"
+          if [ -n "$B" ]; then ARGS="$ARGS --blog $B"; fi
+          if [ "$D" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "python3 scripts/auto_publish_blogger.py ${ARGS}"
+          python3 scripts/auto_publish_blogger.py ${ARGS}
+
+      - name: Commit state / drafts
+        if: always()
+        run: |
+          git config user.name "pickle-blogger-bot"
+          git config user.email "bot@insightbriefnews.com"
+          git add scripts/blogger_state.json drafts/blogger || true
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "chore(blogger): publish/state $(TZ=Asia/Seoul date +%Y-%m-%d\ %H:%M)"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main && git push origin HEAD:main && break
+              echo "push 재시도 $i"; sleep 5
+            done
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "### 구글 블로그 자동 발행 (Groq 무료)" >> $GITHUB_STEP_SUMMARY
+          python3 - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import glob, json, pathlib
+          p = pathlib.Path("scripts/blogger_state.json")
+          if p.exists():
+              st = json.loads(p.read_text(encoding="utf-8"))
+              for k, v in (st.get("last") or {}).items():
+                  print(f"- {k}: {v.get('date')} · {v.get('title')} — {v.get('url')}")
+              print(f"- 다음 순서 커서: {st.get('cursor')}")
+          else:
+              print("- 상태 파일 없음(이번 실행에서 발행 없음)")
+          for d in sorted(glob.glob("drafts/blogger/*.json"))[-1:]:
+              data = json.loads(pathlib.Path(d).read_text(encoding="utf-8"))
+              s = data.get("stats") or {}
+              print(f"- 최근 글: {data.get('title')}")
+              print(f"  본문 {s.get('chars_no_space')}자 · 표 {s.get('tables')}개 · 팁 {s.get('tips')}개 · "
+                    f"FAQ {s.get('faq')}개 · 모델 {data.get('model')}")
+              if data.get("_problems"):
+                  print(f"  ⚠️ 기준 미달: {', '.join(data['_problems'])}")
+              if data.get("url"):
+                  print(f"  {data['url']}")
+          PY

@@ -1,0 +1,117 @@
+name: Webnovel drafts (Groq 무료)
+
+# 네이버 웹소설 5작품의 **다음 회차 원고**를 피클 대신 여기서 미리 만든다.
+#   피클 예약 작업(📖 네이버 웹소설 매일 연재 업로드)은 이 원고를 읽어 업로드만 한다.
+#   회차 시각(09:20 카메라 / 14:20 폐기물 / 17:00 약과 / 19:00 파산 / 22:00 간판)보다
+#   앞선 07:50 KST에 다섯 편을 한 번에 만들어 둔다.
+#
+# 무료 한도 (Groq Free, 2026-11-30 확인): 모델별 30 RPM · 1,000 RPD · 8,000 TPM · 200,000 TPD.
+#   한도는 **모델 단위**로 따로 잡히므로 웹진(gpt-oss-120b)과 겹치면 자동으로 20b → qwen으로 내려간다.
+#   원고 한 편은 설계 1회 + 장면 3회 + 요약 1회 = 약 9,000~12,000 토큰.
+
+on:
+  schedule:
+    - cron: '50 22 * * *'      # 매일 07:50 KST
+  workflow_dispatch:
+    inputs:
+      novel:
+        description: 'novelId 하나만 (비우면 5작품 전부)'
+        required: false
+        default: ''
+      force:
+        description: '이미 있어도 다시 쓴다 (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webnovel-drafts
+  cancel-in-progress: false
+
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Seoul
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check API key
+        run: |
+          if [ -z "${GROQ_API_KEY}" ]; then
+            echo "::error::GROQ_API_KEY 시크릿이 없습니다(Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          echo "GROQ_API_KEY 길이 ${#GROQ_API_KEY}"
+
+      - name: Show series
+        run: python3 scripts/generate_webnovel_drafts.py --list
+
+      - name: Generate next episode drafts
+        run: |
+          ARGS="--all"
+          if [ -n "${{ github.event.inputs.novel }}" ]; then ARGS="--novel ${{ github.event.inputs.novel }}"; fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          echo "python3 scripts/generate_webnovel_drafts.py ${ARGS}"
+          python3 scripts/generate_webnovel_drafts.py ${ARGS}
+
+      - name: Commit drafts
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add webnovel
+          if [ -z "$(git status --porcelain webnovel)" ]; then
+            echo "새 원고 없음 — 커밋 생략"
+            exit 0
+          fi
+          git commit -m "chore(webnovel): $(TZ=Asia/Seoul date +%F) 다음 회차 원고 사전 생성"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && break
+            echo "push 재시도 $i"; sleep 5
+          done
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "### 웹소설 다음 회차 원고" >> $GITHUB_STEP_SUMMARY
+          python3 - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json, pathlib
+          p = pathlib.Path("webnovel/run-meta.json")
+          if not p.exists():
+              print("run-meta.json 없음"); raise SystemExit
+          d = json.loads(p.read_text(encoding="utf-8"))
+          print(f"생성 {d['generated_at']} · 실패 {d['failed']}건")
+          for r in d["results"]:
+              if r.get("error"):
+                  print(f"- ✗ {r['novel']}: {r['error'][:160]}")
+              elif r.get("skipped"):
+                  print(f"- {r['novel']}: 이미 있음({r['path']})")
+              else:
+                  probs = ", ".join(r.get("problems") or []) or "문제 없음"
+                  print(f"- {r['novel']} {r['ep']}화 「{r['title']}」 {r['chars']}자 · {probs} · {r['path']}")
+          PY
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: webnovel-drafts-${{ github.run_id }}
+          path: |
+            webnovel
+            !webnovel/*/state.json
+          if-no-files-found: warn
+          retention-days: 14
