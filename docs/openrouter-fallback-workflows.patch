@@ -1,0 +1,139 @@
+diff --git a/.github/workflows/auto-blogger-publish.yml b/.github/workflows/auto-blogger-publish.yml
+index c568744..172f7ed 100644
+--- a/.github/workflows/auto-blogger-publish.yml
++++ b/.github/workflows/auto-blogger-publish.yml
+@@ -40,6 +40,9 @@ jobs:
+       TZ: Asia/Seoul
+       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
++      # Groq 무료 한도(TPD) 소진 시 자동 폴백 — 0원 무료 모델
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+       BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+       BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+       BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+@@ -74,10 +77,13 @@ jobs:
+ 
+       - name: Check secrets
+         run: |
+-          for n in GROQ_API_KEY BLOGGER_CLIENT_ID BLOGGER_CLIENT_SECRET BLOGGER_REFRESH_TOKEN; do
++          if [ -z "${GROQ_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
++            echo "::error::GROQ_API_KEY·OPENROUTER_API_KEY 가 모두 없습니다(Settings → Secrets and variables → Actions)."; exit 1
++          fi
++          for n in BLOGGER_CLIENT_ID BLOGGER_CLIENT_SECRET BLOGGER_REFRESH_TOKEN; do
+             if [ -z "${!n}" ]; then echo "::error::$n 시크릿이 없습니다(Settings → Secrets and variables → Actions)."; exit 1; fi
+           done
+-          echo "시크릿 4종 확인 완료 (GROQ_API_KEY 길이 ${#GROQ_API_KEY})"
++          echo "시크릿 확인 완료 (GROQ_API_KEY 길이 ${#GROQ_API_KEY} / OPENROUTER_API_KEY 길이 ${#OPENROUTER_API_KEY})"
+ 
+       - name: Show connected blogs
+         run: python3 scripts/auto_publish_blogger.py --list
+diff --git a/.github/workflows/blogger-drafts-groq.yml b/.github/workflows/blogger-drafts-groq.yml
+index 155c3a8..f3bbb6e 100644
+--- a/.github/workflows/blogger-drafts-groq.yml
++++ b/.github/workflows/blogger-drafts-groq.yml
+@@ -36,6 +36,9 @@ jobs:
+       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+       DRAFTS_ENGINE: groq
+       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
++      # Groq 무료 한도(TPD) 소진 시 자동 폴백 — 0원 무료 모델
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+     steps:
+       - name: Checkout
+         uses: actions/checkout@v4
+@@ -49,8 +52,8 @@ jobs:
+ 
+       - name: Check API key
+         run: |
+-          if [ -z "${GROQ_API_KEY}" ]; then
+-            echo "::error::GROQ_API_KEY 시크릿이 없습니다(Settings → Secrets and variables → Actions)."
++          if [ -z "${GROQ_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
++            echo "::error::GROQ_API_KEY·OPENROUTER_API_KEY 시크릿이 모두 없습니다(Settings → Secrets and variables → Actions)."
+             exit 1
+           fi
+ 
+diff --git a/.github/workflows/daily-content-drafts.yml b/.github/workflows/daily-content-drafts.yml
+index e6529b2..24b97dd 100644
+--- a/.github/workflows/daily-content-drafts.yml
++++ b/.github/workflows/daily-content-drafts.yml
+@@ -32,6 +32,10 @@ jobs:
+       TZ: Asia/Seoul
+       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
++      # Gemini 선불 소진(402) 시 0원 폴백 경로 — Groq → OpenRouter 무료
++      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+     steps:
+       - name: Checkout
+         uses: actions/checkout@v4
+@@ -45,11 +49,11 @@ jobs:
+ 
+       - name: Check API key is present
+         run: |
+-          if [ -z "${GEMINI_API_KEY}" ]; then
+-            echo "::error::GEMINI_API_KEY 시크릿이 없습니다. 저장소 Settings → Secrets and variables → Actions 에 등록하세요."
++          if [ -z "${GEMINI_API_KEY}" ] && [ -z "${GROQ_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
++            echo "::error::GEMINI_API_KEY·GROQ_API_KEY·OPENROUTER_API_KEY 가 모두 없습니다. 저장소 Settings → Secrets and variables → Actions 에 등록하세요."
+             exit 1
+           fi
+-          echo "GEMINI_API_KEY: length ${#GEMINI_API_KEY}"
++          echo "키 길이 — GEMINI ${#GEMINI_API_KEY} / GROQ ${#GROQ_API_KEY} / OPENROUTER ${#OPENROUTER_API_KEY}"
+ 
+       - name: Generate drafts
+         run: |
+diff --git a/.github/workflows/industry-daily-12.yml b/.github/workflows/industry-daily-12.yml
+index bba04fe..f43143b 100644
+--- a/.github/workflows/industry-daily-12.yml
++++ b/.github/workflows/industry-daily-12.yml
+@@ -36,6 +36,9 @@ jobs:
+       TZ: Asia/Seoul
+       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
++      # Groq 무료 한도(TPD) 소진 시 자동 폴백 — 0원 무료 모델
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+     steps:
+       - uses: actions/checkout@v4
+ 
+@@ -48,8 +51,8 @@ jobs:
+           ARGS=""
+           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
+           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+-          if [ -z "${GROQ_API_KEY}" ]; then
+-            echo "::warning::GROQ_API_KEY 가 없어 요약 없이 제목만 모읍니다."
++          if [ -z "${GROQ_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
++            echo "::warning::GROQ_API_KEY·OPENROUTER_API_KEY 가 모두 없어 요약 없이 제목만 모읍니다."
+             ARGS="$ARGS --no-llm"
+           fi
+           python3 scripts/industry_daily_12.py ${ARGS}
+diff --git a/.github/workflows/webnovel-drafts.yml b/.github/workflows/webnovel-drafts.yml
+index 6db0151..959e32f 100644
+--- a/.github/workflows/webnovel-drafts.yml
++++ b/.github/workflows/webnovel-drafts.yml
+@@ -38,6 +38,9 @@ jobs:
+       TZ: Asia/Seoul
+       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
++      # Groq 무료 한도(TPD) 소진 시 자동 폴백 — 0원 무료 모델
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+     steps:
+       - name: Checkout
+         uses: actions/checkout@v4
+@@ -51,11 +54,11 @@ jobs:
+ 
+       - name: Check API key
+         run: |
+-          if [ -z "${GROQ_API_KEY}" ]; then
+-            echo "::error::GROQ_API_KEY 시크릿이 없습니다(Settings → Secrets and variables → Actions)."
++          if [ -z "${GROQ_API_KEY}" ] && [ -z "${OPENROUTER_API_KEY}" ]; then
++            echo "::error::GROQ_API_KEY·OPENROUTER_API_KEY 시크릿이 모두 없습니다(Settings → Secrets and variables → Actions)."
+             exit 1
+           fi
+-          echo "GROQ_API_KEY 길이 ${#GROQ_API_KEY}"
++          echo "GROQ_API_KEY 길이 ${#GROQ_API_KEY} / OPENROUTER_API_KEY 길이 ${#OPENROUTER_API_KEY}"
+ 
+       - name: Show series
+         run: python3 scripts/generate_webnovel_drafts.py --list

@@ -1,0 +1,470 @@
+{
+ "_readme": "일본판(ja/resell.html) 3섹션용 현지 시세 설정. buy = 일본 최저가 소스(SNKRDUNK 스타일코드 | 価格.com 검색어), kr = 한국 판매 시세 검색어(에누리). 매칭 토큰(must)은 정규화 비교용.",
+ "fees": {
+  "card_buy_ship_jpy": 0,
+  "_card_buy_ship_note": "カードラッシュ 3,000円 이상 무료배송이라 0으로 둔다(그룹 주문 기준)."
+ },
+ "basis": {
+  "goods": {
+   "labels": {
+    "ko": "일본 현지 시세 기준 · 구매 SNKRDUNK·価格.com(세금 포함) → 판매 에누리(한국)",
+    "en": "Japanese local prices · buys at SNKRDUNK / kakaku.com (tax included), sells at Korean Enuri",
+    "ja": "日本現地価格ベース · 仕入れ SNKRDUNK・価格.com(税込) → 販売 韓国エヌリ",
+    "zh": "日本当地价格 · 买入 SNKRDUNK・价格.com（含税）→ 卖出 韩国 Enuri"
+   },
+   "buy": "日本最安（スニーカー=SNKRDUNK 最安出品 / 電子・キャンプ・生活=価格.com 最安店・税込）",
+   "sell": "韓国 시세 = 에누리 최저가 중앙값(모델명 일치 매물)",
+   "note": [
+    "仕入れは日本の実売価格。価格.com は税込表示、SNKRDUNK は出品価格(税込)。輸出購入で免税(リファンド方式・2026年11月1日〜)を使えた場合は消費税相当額が戻るが、ここでは保守的に税込で計算している。",
+    "販売先は韓国市場(エヌリ)。国際送料は日本の転送業者例、関税は韓国の個人使用免税枠 150ドルを超えた場合に品目別 8〜13% + 付加税 10%。",
+    "국내 판매가는 등록가 중앙값이라 실제 체결가는 더 낮을 수 있다."
+   ]
+  },
+  "lux": {
+   "labels": {
+    "ko": "일본 현지 시세 기준 · 구매 SNKRDUNK 최저가 → 판매 에누리(한국)",
+    "en": "Japanese local prices · buys at SNKRDUNK lowest listing, sells at Korean Enuri",
+    "ja": "日本現地価格ベース · 仕入れ SNKRDUNK 最安 → 販売 韓国エヌリ",
+    "zh": "日本当地价格 · 买入 SNKRDUNK 最低价 → 卖出 韩国 Enuri"
+   },
+   "buy": "SNKRDUNK 最安出品（型番・色まで一致したもの）",
+   "sell": "한국 시세 = 에누리 최저가 중앙값(품번 일치 매물)",
+   "note": [
+    "SNKRDUNK 는 일본 국내 C2C 마켓이라 색상·시즌이 다른 매물이 섞인다. 제목에 브랜드·모델·색상 토큰이 모두 있는 매물 중 최저가만 쓰고, 국내가가 일본가 환산의 2.2배를 넘으면 다른 모델로 보고 뺐다.",
+    "명품은 관세 13%(의류)·8%(가방)에 부가세 10%, 가방·시계는 200만원 초과분에 개별소비세 20%+교육세 30%가 붙는다.",
+    "브랜드 공식몰 정가가 아니라 일본 리셀 시장 최저가이므로, 실제로는 상태(중고/미사용) 확인이 필요하다."
+   ]
+  },
+  "cards": {
+   "labels": {
+    "ko": "일본 현지 시세 기준 · 구매 카드러쉬 → 판매 SNKRDUNK (일본 안에서 되팔 때)",
+    "en": "Japanese local prices · buy at Cardrush, sell on SNKRDUNK inside Japan",
+    "ja": "日本現地価格ベース · 仕入れ カードラッシュ → 販売 SNKRDUNK（日本国内リセール）",
+    "zh": "日本当地价格 · 买入 Cardrush → 卖出 SNKRDUNK（日本国内转卖）"
+   },
+   "buy": "カードラッシュ 販売価格（税込・同一版コード・在庫あり・状態B/C除く）",
+   "sell": "SNKRDUNK 最安出品（同じセットコード・同じレアリティ）",
+   "channel": "SNKRDUNK トレカ",
+   "feePct": 9.5,
+   "shipJpy": 500,
+   "transferJpy": 300,
+   "note": [
+    "販売手数料はスニダンの会員ランク制(REGULAR 9.5%〜PLATINUM 7.0%)。ここでは一番低いランクの9.5%で計算した。ほかにスニダンベースまでの送料(約500円)と振込手数料(300円)が引かれる。",
+    "仕入れは税込。日本国内で転売する場合、消費税の免税は使えない(免税・リファンドは海外へ持ち出す場合のみ/2026年11月1日からリファンド方式・税抜5,000円以上)。",
+    "海外(韓国など)から取り寄せて日本で売る場合は別の計算になる。個人使用の輸入は課税価格(小売価格×0.6)が1万円以下、つまり小売16,666円以下なら関税・消費税が免除され、それを超えると10%の消費税がかかる(転売目的では0.6掛けは使えない)。",
+    "同じ版コードでもパラレル・プロモ・再録で価格が数倍違うため、セットコードとレアリティが一致する出品だけを比べている。"
+   ]
+  }
+ },
+ "items": [
+  {
+   "key": "jp_dunk_panda",
+   "cat": "sneakers",
+   "item_type": "footwear",
+   "name_ko": "나이키 덩크 로우 레트로 팬더",
+   "name_en": "Nike Dunk Low Retro Panda",
+   "name_ja": "ナイキ ダンク LOW レトロ パンダ",
+   "model": "DD1391-100",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "DD1391-100",
+    "code": "DD1391-100"
+   },
+   "kr": {
+    "q": "나이키 덩크 로우 DD1391-100"
+   }
+  },
+  {
+   "key": "jp_dunk_greyfog",
+   "cat": "sneakers",
+   "item_type": "footwear",
+   "name_ko": "나이키 덩크 로우 그레이 포그",
+   "name_en": "Nike Dunk Low Grey Fog",
+   "name_ja": "ナイキ ダンク LOW グレーフォグ",
+   "model": "DD1391-103",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "DD1391-103",
+    "code": "DD1391-103"
+   },
+   "kr": {
+    "q": "나이키 덩크 로우 DD1391-103"
+   }
+  },
+  {
+   "key": "jp_af1_white",
+   "cat": "sneakers",
+   "item_type": "footwear",
+   "name_ko": "나이키 에어포스1 로우 07 화이트",
+   "name_en": "Nike Air Force 1 Low '07 White",
+   "name_ja": "ナイキ エアフォース1 LOW '07 ホワイト",
+   "model": "CW2288-111",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "CW2288-111",
+    "code": "CW2288-111"
+   },
+   "kr": {
+    "q": "나이키 에어포스1 로우 CW2288-111"
+   }
+  },
+  {
+   "key": "jp_dunk_blackpanda",
+   "cat": "sneakers",
+   "item_type": "footwear",
+   "name_ko": "나이키 덩크 로우 블랙 팬더 2.0",
+   "name_en": "Nike Dunk Low Black Panda 2.0",
+   "name_ja": "ナイキ ダンク LOW ブラックパンダ",
+   "model": "DV0831-002",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "DV0831-002",
+    "code": "DV0831-002"
+   },
+   "kr": {
+    "q": "나이키 덩크 로우 DV0831-002"
+   }
+  },
+  {
+   "key": "jp_anker_737",
+   "cat": "electronics",
+   "item_type": "electronics",
+   "name_ko": "앤커 737 파워뱅크 (PowerCore 24K)",
+   "name_en": "Anker 737 Power Bank (PowerCore 24K)",
+   "name_ja": "Anker 737 モバイルバッテリー (PowerCore 24000)",
+   "model": "A1289N11",
+   "buy": {
+    "type": "kakaku",
+    "q": "A1289N11",
+    "must": [
+     "A1289N11"
+    ]
+   },
+   "kr": {
+    "q": "앤커 737 A1289",
+    "must": [
+     "A1289"
+    ]
+   }
+  },
+  {
+   "key": "jp_anker_737_chg",
+   "cat": "electronics",
+   "item_type": "electronics",
+   "name_ko": "앤커 737 충전기 (GaNPrime 120W)",
+   "name_en": "Anker 737 Charger (GaNPrime 120W)",
+   "name_ja": "Anker 737 充電器 (GaNPrime 120W)",
+   "model": "A2148N11",
+   "buy": {
+    "type": "kakaku",
+    "q": "A2148N11",
+    "must": [
+     "A2148N11"
+    ]
+   },
+   "kr": {
+    "q": "앤커 737 A2148",
+    "must": [
+     "A2148"
+    ]
+   }
+  },
+  {
+   "key": "jp_anker_space1",
+   "cat": "electronics",
+   "item_type": "electronics",
+   "name_ko": "앤커 사운드코어 스페이스 원",
+   "name_en": "Anker Soundcore Space One",
+   "name_ja": "Anker Soundcore Space One",
+   "model": "A3035",
+   "buy": {
+    "type": "kakaku",
+    "q": "A3035",
+    "must": [
+     "A3035"
+    ]
+   },
+   "kr": {
+    "q": "앤커 스페이스 원"
+   }
+  },
+  {
+   "key": "jp_helinox_chair1",
+   "cat": "camping",
+   "item_type": "equipment",
+   "name_ko": "헬리녹스 체어원",
+   "name_en": "Helinox Chair One",
+   "name_ja": "ヘリノックス チェアワン",
+   "model": "1822221",
+   "buy": {
+    "type": "kakaku",
+    "q": "Helinox チェアワン",
+    "must": [
+     "チェアワン"
+    ],
+    "exclude": [
+     "ミニ",
+     "ハイバック",
+     "サンシェード",
+     "タクティカル",
+     "コット",
+     "グラウンド"
+    ]
+   },
+   "kr": {
+    "q": "헬리녹스 체어원"
+   }
+  },
+  {
+   "key": "jp_helinox_chair1_hb",
+   "cat": "camping",
+   "item_type": "equipment",
+   "name_ko": "헬리녹스 체어원 하이백",
+   "name_en": "Helinox Chair One Highback",
+   "name_ja": "ヘリノックス チェアワン ハイバック",
+   "model": "1822400",
+   "buy": {
+    "type": "kakaku",
+    "q": "チェアワン ハイバック",
+    "must": [
+     "チェアワン",
+     "ハイバック"
+    ]
+   },
+   "kr": {
+    "q": "헬리녹스 체어원 하이백"
+   }
+  },
+  {
+   "key": "jp_helinox_cot1",
+   "cat": "camping",
+   "item_type": "equipment",
+   "name_ko": "헬리녹스 코트원 컨버터블",
+   "name_en": "Helinox Cot One Convertible",
+   "name_ja": "ヘリノックス コットワン コンバーチブル",
+   "model": "1822170",
+   "buy": {
+    "type": "kakaku",
+    "q": "Helinox コットワン",
+    "must": [
+     "コットワン",
+     "コンバーチブル"
+    ]
+   },
+   "kr": {
+    "q": "헬리녹스 코트원 컨버터블"
+   }
+  },
+  {
+   "key": "jp_mc_maya_black",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "몽클레르 마야 숏 다운 자켓 (블랙)",
+   "name_en": "Moncler Maya Short Down Jacket Black",
+   "name_ja": "モンクレール マヤ ショートダウン ブラック",
+   "model": "1A536.00.539ZD.999",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "MONCLER Maya Short Down Jacket",
+    "must": [
+     "MONCLER",
+     "Maya",
+     "Short",
+     "Black"
+    ],
+    "exclude": [
+     "Matte",
+     "70"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "몽클레르 마야 1A536"
+   }
+  },
+  {
+   "key": "jp_mc_maya_red",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "몽클레르 마야 다운 자켓 (레드)",
+   "name_en": "Moncler Maya Down Jacket Red",
+   "name_ja": "モンクレール マヤ ダウン レッド",
+   "model": "1A536.00.539ZD.455",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "MONCLER Maya Down Jacket",
+    "must": [
+     "MONCLER",
+     "Maya",
+     "Down",
+     "Red"
+    ],
+    "exclude": [
+     "Short",
+     "Matte"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "몽클레르 마야 1A536"
+   }
+  },
+  {
+   "key": "jp_ami_hoodie",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "아미 드 꾀흐 코튼 후디 (블랙)",
+   "name_en": "Ami de Coeur cotton hoodie Black",
+   "name_ja": "アミ ド クール フーディ ブラック",
+   "model": "HSW764.730.0951",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "AMI PARIS Ami De Coeur Hoodie",
+    "must": [
+     "AMI",
+     "Coeur",
+     "Hoodie",
+     "Black"
+    ],
+    "exclude": [
+     "Cotton"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "아미 HSW764"
+   }
+  },
+  {
+   "key": "jp_cw_chase_sweat",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "칼하트 WIP 후디드 체이스 스웨트",
+   "name_en": "Carhartt WIP Hooded Chase Sweatshirt",
+   "name_ja": "カーハート WIP フーデッド チェイス スウェット",
+   "model": "I033661",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "Carhartt WIP Hooded Chase Sweatshirt",
+    "must": [
+     "Carhartt",
+     "Chase",
+     "Sweatshirt"
+    ],
+    "exclude": [
+     "Jacket",
+     "Zip",
+     "Pullover"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "칼하트 I033661"
+   }
+  },
+  {
+   "key": "jp_cw_chase_jacket",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "칼하트 WIP 후디드 체이스 자켓",
+   "name_en": "Carhartt WIP Hooded Chase Jacket",
+   "name_ja": "カーハート WIP フーデッド チェイス ジャケット",
+   "model": "I033664",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "Carhartt WIP Hooded Chase Jacket",
+    "must": [
+     "Carhartt",
+     "Chase",
+     "Jacket"
+    ],
+    "exclude": [
+     "Sweatshirt",
+     "Zip",
+     "Pullover"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "칼하트 I033664"
+   }
+  },
+  {
+   "key": "jp_si_fleece",
+   "cat": "lux",
+   "item_type": "apparel",
+   "name_ko": "스톤아일랜드 코튼 플리스 맨투맨",
+   "name_en": "Stone Island cotton fleece sweatshirt",
+   "name_ja": "ストーンアイランド コットンフリース クルーネック",
+   "model": "6100021",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "Stone Island cotton fleece crewneck",
+    "must": [
+     "Stone",
+     "Island",
+     "Fleece"
+    ],
+    "exclude": [
+     "Ghost",
+     "Light"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "스톤아일랜드 6100021"
+   }
+  },
+  {
+   "key": "jp_ad_samba",
+   "cat": "lux",
+   "item_type": "footwear",
+   "name_ko": "아디다스 삼바 OG (블랙)",
+   "name_en": "adidas Samba OG Core Black",
+   "name_ja": "アディダス サンバ OG コアブラック",
+   "model": "B75807",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "adidas Samba OG Black",
+    "must": [
+     "Samba",
+     "OG",
+     "Black"
+    ],
+    "exclude": [
+     "Women"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "아디다스 삼바 OG"
+   }
+  },
+  {
+   "key": "jp_sl_xt6",
+   "cat": "lux",
+   "item_type": "footwear",
+   "name_ko": "살로몬 XT-6 (블랙)",
+   "name_en": "Salomon XT-6 Black",
+   "name_ja": "サロモン XT-6 ブラック",
+   "model": "L47445300",
+   "buy": {
+    "type": "snkrdunk",
+    "q": "Salomon XT-6 Black",
+    "must": [
+     "Salomon",
+     "XT-6",
+     "Black"
+    ],
+    "exclude": [
+     "Expanse",
+     "ADV"
+    ],
+    "pick": "median"
+   },
+   "kr": {
+    "q": "살로몬 XT-6"
+   }
+  }
+ ]
+}

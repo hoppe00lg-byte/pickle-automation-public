@@ -1,0 +1,270 @@
+{
+  "_readme": "리셀 마진 스캐너 설정. 금액은 KRW, 요율은 %. 실제 배대지·수수료 계약 조건이 정해지면 이 파일만 고치면 된다.",
+  "fx": {
+    "usd_krw_fallback": 1350.0,
+    "jpy_krw_fallback": 8.6,
+    "eur_krw_fallback": 1550.0,
+    "gbp_krw_fallback": 1800.0,
+    "cad_krw_fallback": 980.0,
+    "sek_krw_fallback": 140.0,
+    "cache_minutes": 360
+  },
+  "card_fx_fee_pct": 1.5,
+  "duty": {
+    "de_minimis_usd": {
+      "US": 200,
+      "JP": 150,
+      "OTHER": 150
+    },
+    "duty_rate_pct": {
+      "footwear": 13.0,
+      "apparel": 13.0,
+      "bag": 8.0,
+      "watch": 8.0,
+      "accessory": 8.0,
+      "scarf": 13.0,
+      "sunglasses": 8.0,
+      "electronics": 8.0,
+      "figure": 8.0,
+      "card": 0.0,
+      "default": 8.0
+    },
+    "_card_note": "트레이딩 카드(포켓몬 TCG)는 인쇄물·카드게임용으로 관세 0%. 물품가가 면세 한도를 넘으면 부가세 10%만 붙는다.",
+    "individual_tax": {
+      "_note": "개별소비세법 제1조: 고급 가방·고급 시계는 기준가격(200만원/개) 초과분에 20%, 그 30%가 교육세로 더 붙는다. 과세가격+관세에서 200만원을 뺀 금액이 기준.",
+      "threshold_krw": 2000000,
+      "rate_pct": 20.0,
+      "education_pct": 30.0,
+      "item_types": [
+        "bag",
+        "watch"
+      ]
+    },
+    "vat_pct": 10.0,
+    "customs_fee_krw": 4000,
+    "customs_fee_applies_only_when_taxed": true
+  },
+  "shipping_international": {
+    "US": {
+      "label": "미국 배대지(예시 요율)",
+      "min_billable_kg": 0.5,
+      "handling_krw": 2000,
+      "tiers": [
+        [
+          0.5,
+          9900
+        ],
+        [
+          1.0,
+          13000
+        ],
+        [
+          1.5,
+          16500
+        ],
+        [
+          2.0,
+          19500
+        ],
+        [
+          3.0,
+          26000
+        ],
+        [
+          4.0,
+          32000
+        ],
+        [
+          5.0,
+          37500
+        ],
+        [
+          7.5,
+          49000
+        ],
+        [
+          10.0,
+          60000
+        ]
+      ],
+      "over_10kg_per_kg_krw": 5000
+    },
+    "JP": {
+      "label": "일본 배대지(예시 요율)",
+      "min_billable_kg": 0.5,
+      "handling_krw": 1500,
+      "tiers": [
+        [
+          0.5,
+          8000
+        ],
+        [
+          1.0,
+          10500
+        ],
+        [
+          1.5,
+          13000
+        ],
+        [
+          2.0,
+          15500
+        ],
+        [
+          3.0,
+          21000
+        ],
+        [
+          4.0,
+          26000
+        ],
+        [
+          5.0,
+          31000
+        ],
+        [
+          7.5,
+          41000
+        ],
+        [
+          10.0,
+          50000
+        ]
+      ],
+      "over_10kg_per_kg_krw": 4500
+    },
+    "EU": {
+      "label": "유럽 배대지(예시 요율)",
+      "min_billable_kg": 0.5,
+      "handling_krw": 2500,
+      "tiers": [
+        [
+          0.5,
+          12500
+        ],
+        [
+          1.0,
+          16500
+        ],
+        [
+          1.5,
+          20500
+        ],
+        [
+          2.0,
+          24000
+        ],
+        [
+          3.0,
+          31000
+        ],
+        [
+          5.0,
+          43000
+        ],
+        [
+          10.0,
+          68000
+        ]
+      ],
+      "over_10kg_per_kg_krw": 6000
+    },
+    "UK": {
+      "label": "영국 배대지(예시 요율)",
+      "min_billable_kg": 0.5,
+      "handling_krw": 2500,
+      "tiers": [
+        [
+          0.5,
+          13000
+        ],
+        [
+          1.0,
+          17000
+        ],
+        [
+          1.5,
+          21000
+        ],
+        [
+          2.0,
+          25000
+        ],
+        [
+          3.0,
+          32000
+        ],
+        [
+          5.0,
+          45000
+        ],
+        [
+          10.0,
+          70000
+        ]
+      ],
+      "over_10kg_per_kg_krw": 6200
+    }
+  },
+  "weight_kg_by_type": {
+    "footwear": 1.2,
+    "apparel": 0.6,
+    "bag": 0.8,
+    "watch": 0.4,
+    "accessory": 0.3,
+    "scarf": 0.3,
+    "equipment": 1.0,
+    "card": 0.05,
+    "default": 0.7
+  },
+  "sell": {
+    "_readme": "판매 채널. 리셀·중고 시장에서 국내 시세대로 팔 때의 비용 구조를 기본값으로 둔다.",
+    "channel": "resell",
+    "resale_discount_pct": 0.0,
+    "_discount_note": "국내 시세보다 얼마나 낮춰 팔지(안전마진). 0이면 시세 그대로, 10이면 10% 할인.",
+    "channels": {
+      "resell": {
+        "label": "국내 리셀·중고",
+        "fee_pct": 5.0,
+        "inspection_fee_krw": 0,
+        "shipping_krw": 3000
+      },
+      "kream": {
+        "label": "KREAM 리셀",
+        "fee_pct": 5.0,
+        "inspection_fee_krw": 0,
+        "shipping_krw": 3500
+      },
+      "naver": {
+        "label": "네이버/스마트스토어",
+        "fee_pct": 5.8,
+        "inspection_fee_krw": 0,
+        "shipping_krw": 3000
+      },
+      "kream_card": {
+        "label": "KREAM 카드 리셀",
+        "fee_pct": 6.6,
+        "inspection_fee_krw": 2750,
+        "shipping_krw": 3500
+      },
+      "snkrdunk_card": {
+        "label": "SNKRDUNK 트레이딩카드",
+        "fee_pct": 9.5,
+        "inspection_fee_krw": 0,
+        "shipping_krw": 0,
+        "shipping_jpy": 500,
+        "transfer_jpy": 300,
+        "_note": "스니단 판매수수료는 회원등급제(REGULAR 9.5%~PLATINUM 7.0%). 가장 낮은 등급으로 보수적으로 계산한다. 스니단까지 배송(らくらく便)은 약 500엔, 송금수수료 3만엔 미만 200엔·이상 300엔."
+      }
+    }
+  },
+  "highlight_min_margin_krw": 20000,
+  "top_n": 10,
+  "candidate_max_usd": 260,
+  "max_lookups": 40,
+  "musinsa_check_n": 6,
+  "musinsa": {
+    "enabled": false,
+    "_note": "연속 요청 시 연결이 끊긴다(200 → http=0). 필요할 때 --musinsa 로만 켠다."
+  }
+}

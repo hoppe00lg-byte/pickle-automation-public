@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 렌더 중간 산출물(스틸·클립·임시 음성)은 커밋하지 않는다
+youtube-drafts/*/shorts-info/build/
+.cache/

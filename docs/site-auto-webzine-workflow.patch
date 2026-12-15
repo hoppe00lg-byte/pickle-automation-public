@@ -1,0 +1,12 @@
+--- _tmp/or/site-webzine-orig.yml	2026-12-09 11:40:42.767000000 +0900
++++ _tmp/or/site/auto-webzine-publish.yml	2026-12-09 11:40:37.952000000 +0900
+@@ -45,6 +45,9 @@
+       # Groq 무료 플랜(카드 불필요) — Gemini 크레딧이 막혔을 때 0원으로 이어서 생성하는 2순위 엔진
+       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+       GROQ_MODEL: ${{ vars.GROQ_MODEL }}
++      # Groq 하루 한도(TPD) 소진 시 0원 폴백 — 3순위 엔진(2026-12-09)
++      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
++      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'meta/muse-ember-1.1:free' }}
+       AUTO_PUBLISH_MAX: '3'
+     steps:
+       - name: Checkout

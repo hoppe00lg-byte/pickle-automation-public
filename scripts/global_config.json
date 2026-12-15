@@ -1,0 +1,2657 @@
+{
+  "_readme": "해외직구(미국·일본) 품목 감시 목록. 여기에는 '무엇을 볼지'만 적는다 — 가격은 매 스캔마다 실제 조회한다. shop 은 해외 구매처(Shopify 공개 검색 / Brickset RRP), kr 은 국내 시세(에누리) 검색 조건. must 는 상품명에 반드시 있어야 하는 토큰(모델명 매칭), exclude 는 액세서리·다른 모델을 걸러내는 토큰.",
+  "version": 3,
+  "scan": {
+    "kr_min_ratio": 0.35,
+    "_kr_min_ratio_note": "국내 최저가가 해외 구매가 환산액의 35% 미만이면 같은 모델이 아니라고 보고 버린다(부품·사은품 오매칭 방지).",
+    "overseas_delay_sec": 0.2,
+    "kr_delay_sec": 0.2,
+    "_delay_note": "같은 호스트 요청 간격은 global_sources._pace 가 1.0~1.2초로 강제한다(417·429 방지).",
+    "rrp_max_ratio": 1.6,
+    "_rrp_max_ratio_note": "레고는 정가(RRP)만 조회되므로, 국내 등록가가 정가 환산액의 1.6배를 넘으면 단종·희소 프리미엄으로 보고 순위에서 뺀다.",
+    "lux_max_ratio": 2.2,
+    "_lux_max_ratio_note": "명품·컨템은 이름으로 맞춘 품목이 있어, 국내 등록가가 해외가 환산액의 2.2배를 넘으면 다른 모델로 보고 뺀다."
+  },
+  "items": [
+    {
+      "key": "sp_cookset",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 멀티 컴팩트 쿡셋",
+      "name_en": "Snow Peak Multi Compact Cookset Titanium",
+      "model": "SCS-020T",
+      "origin": "US",
+      "weight_kg": 0.55,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "multi compact cookset",
+        "must": [
+          "Multi Compact"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 SCS-020T",
+        "must": [
+          "SCS-020"
+        ]
+      }
+    },
+    {
+      "key": "sp_homecamp",
+      "cat": "camping",
+      "name_ko": "스노우피크 홈 앤 캠프 버너",
+      "name_en": "Snow Peak Home & Camp Burner",
+      "model": "GS-600",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "home camp burner",
+        "must": [
+          "Home & Camp Burner"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 GS-600",
+        "must": [
+          "GS-600"
+        ]
+      }
+    },
+    {
+      "key": "sp_trek900",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 트렉 900",
+      "name_en": "Snow Peak Trek 900 Titanium",
+      "model": "SCS-008",
+      "origin": "US",
+      "weight_kg": 0.2,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "trek 900",
+        "must": [
+          "Trek 900"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 트렉 900",
+        "must": [
+          "트렉900"
+        ]
+      }
+    },
+    {
+      "key": "sp_aurora",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 오로라 보틀 800",
+      "name_en": "Snow Peak Titanium Aurora Bottle 800",
+      "model": "TW-800",
+      "origin": "US",
+      "weight_kg": 0.35,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "aurora bottle",
+        "must": [
+          "Aurora Bottle"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 오로라 보틀 800",
+        "must": [
+          "오로라보틀800"
+        ]
+      }
+    },
+    {
+      "key": "sp_gigapower",
+      "cat": "camping",
+      "name_ko": "스노우피크 기가파워 스토브 2.0 오토",
+      "name_en": "Snow Peak GigaPower Stove 2.0 Auto",
+      "model": "GS-100AR2",
+      "origin": "US",
+      "weight_kg": 0.2,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "gigapower stove",
+        "must": [
+          "GigaPower Stove 2.0"
+        ],
+        "exclude": [
+          "Sheet",
+          "Recta"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 기가파워 스토브",
+        "must": [
+          "기가파워스토브"
+        ]
+      }
+    },
+    {
+      "key": "nemo_tensor_as",
+      "cat": "camping",
+      "name_ko": "니모 텐서 올시즌 매트",
+      "name_en": "NEMO Tensor All-Season Sleeping Pad",
+      "model": "Tensor All-Season",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.nemoequipment.com",
+        "q": "tensor all-season",
+        "must": [
+          "Tensor",
+          "All-Season"
+        ]
+      },
+      "kr": {
+        "q": "니모 텐서 올시즌",
+        "must": [
+          "텐서",
+          "올시즌"
+        ]
+      }
+    },
+    {
+      "key": "nemo_tensor_ex",
+      "cat": "camping",
+      "name_ko": "니모 텐서 익스트림 매트",
+      "name_en": "NEMO Tensor Extreme Conditions Sleeping Pad",
+      "model": "Tensor Extreme",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.nemoequipment.com",
+        "q": "tensor extreme",
+        "must": [
+          "Tensor",
+          "Extreme"
+        ]
+      },
+      "kr": {
+        "q": "니모 텐서 익스트림",
+        "must": [
+          "텐서",
+          "익스트림"
+        ]
+      }
+    },
+    {
+      "key": "helinox_cot1",
+      "cat": "camping",
+      "name_ko": "헬리녹스 코트원 컨버터블",
+      "name_en": "Helinox Cot One Convertible",
+      "model": "Cot One Convertible",
+      "origin": "US",
+      "weight_kg": 4.5,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.helinox.com",
+        "q": "cot one convertible",
+        "must": [
+          "Cot One Convertible"
+        ],
+        "exclude": [
+          "Replacement",
+          "Insulated",
+          "Case"
+        ]
+      },
+      "kr": {
+        "q": "헬리녹스 코트원 컨버터블",
+        "must": [
+          "코트원"
+        ]
+      }
+    },
+    {
+      "key": "helinox_chair2",
+      "cat": "camping",
+      "name_ko": "헬리녹스 체어투",
+      "name_en": "Helinox Chair Two",
+      "model": "Chair Two",
+      "origin": "US",
+      "weight_kg": 1.6,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.helinox.com",
+        "q": "chair two",
+        "must": [
+          "Chair Two"
+        ],
+        "exclude": [
+          "Replacement",
+          "Case",
+          "Warmer",
+          "Extension",
+          "Leg"
+        ]
+      },
+      "kr": {
+        "q": "헬리녹스 체어투",
+        "must": [
+          "체어투"
+        ],
+        "exclude": [
+          "택티컬",
+          "15주년"
+        ]
+      }
+    },
+    {
+      "key": "helinox_chair1",
+      "cat": "camping",
+      "name_ko": "헬리녹스 체어원",
+      "name_en": "Helinox Chair One",
+      "model": "Chair One",
+      "origin": "US",
+      "weight_kg": 1.1,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.helinox.com",
+        "q": "chair one",
+        "must": [
+          "Chair One"
+        ],
+        "exclude": [
+          "Replacement",
+          "Case",
+          "Warmer",
+          "Extension",
+          "Leg",
+          "Lite",
+          "Tactical",
+          "Highback"
+        ]
+      },
+      "kr": {
+        "q": "헬리녹스 체어원",
+        "must": [
+          "체어원"
+        ],
+        "exclude": [
+          "택티컬",
+          "라지",
+          "하이백"
+        ]
+      }
+    },
+    {
+      "key": "helinox_litecot",
+      "cat": "camping",
+      "name_ko": "헬리녹스 라이트 코트",
+      "name_en": "Helinox Lite Cot",
+      "model": "Lite Cot",
+      "origin": "US",
+      "weight_kg": 2.2,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.helinox.com",
+        "q": "lite cot",
+        "must": [
+          "Lite Cot"
+        ],
+        "exclude": [
+          "Case",
+          "Warmer",
+          "Leg"
+        ]
+      },
+      "kr": {
+        "q": "헬리녹스 라이트 코트",
+        "must": [
+          "라이트코트"
+        ]
+      }
+    },
+    {
+      "key": "ts_xlite",
+      "cat": "camping",
+      "name_ko": "써머레스트 네오에어 엑스라이트 NXT",
+      "name_en": "Therm-a-Rest NeoAir XLite NXT",
+      "model": "NeoAir XLite NXT",
+      "origin": "US",
+      "weight_kg": 0.5,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.thermarest.com",
+        "q": "neoair xlite nxt",
+        "must": [
+          "XLite",
+          "NXT"
+        ]
+      },
+      "kr": {
+        "q": "써머레스트 네오에어 엑스라이트 NXT",
+        "must": [
+          "NXT"
+        ]
+      }
+    },
+    {
+      "key": "sts_spark",
+      "cat": "camping",
+      "name_ko": "씨투써밋 스파크 다운 침낭",
+      "name_en": "Sea to Summit Spark Down Sleeping Bag",
+      "model": "Spark",
+      "origin": "US",
+      "weight_kg": 0.8,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.seatosummit.com",
+        "q": "spark down sleeping bag",
+        "must": [
+          "Spark"
+        ],
+        "exclude": [
+          "Pro",
+          "Women"
+        ]
+      },
+      "kr": {
+        "q": "씨투써밋 스파크 4도",
+        "must": [
+          "스파크"
+        ]
+      }
+    },
+    {
+      "key": "sts_view",
+      "cat": "camping",
+      "name_ko": "씨투써밋 뷰 드라이색 13L",
+      "name_en": "Sea to Summit View Dry Sack 13L",
+      "model": "View Dry Sack 13L",
+      "origin": "US",
+      "weight_kg": 0.15,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.seatosummit.com",
+        "q": "view dry sack",
+        "must": [
+          "View Dry Sack"
+        ]
+      },
+      "kr": {
+        "q": "씨투써밋 뷰 드라이색 13L",
+        "must": [
+          "뷰13L"
+        ]
+      }
+    },
+    {
+      "key": "sp_trek1400",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 트렉 1400",
+      "name_en": "Snow Peak Trek 1400 Titanium",
+      "model": "SCS-009",
+      "origin": "US",
+      "weight_kg": 0.3,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "trek 1400",
+        "must": [
+          "Trek 1400"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 트렉 1400",
+        "must": [
+          "트렉1400"
+        ]
+      }
+    },
+    {
+      "key": "sp_barista",
+      "cat": "camping",
+      "name_ko": "스노우피크 필드 바리스타 케틀",
+      "name_en": "Snow Peak Field Barista Kettle",
+      "model": "CS-115R",
+      "origin": "US",
+      "weight_kg": 0.8,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "field barista kettle",
+        "must": [
+          "Barista Kettle"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 바리스타 케틀",
+        "must": [
+          "케틀"
+        ]
+      }
+    },
+    {
+      "key": "kc_q13",
+      "cat": "electronics",
+      "name_ko": "키크론 Q13 Max",
+      "name_en": "Keychron Q13 Max",
+      "model": "Q13 Max",
+      "origin": "US",
+      "weight_kg": 2.2,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.keychron.com",
+        "q": "q13 max",
+        "must": [
+          "Q13 Max"
+        ]
+      },
+      "kr": {
+        "q": "키크론 Q13 MAX",
+        "must": [
+          "Q13"
+        ]
+      }
+    },
+    {
+      "key": "kc_q15",
+      "cat": "electronics",
+      "name_ko": "키크론 Q15 Max",
+      "name_en": "Keychron Q15 Max",
+      "model": "Q15 Max",
+      "origin": "US",
+      "weight_kg": 2.2,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.keychron.com",
+        "q": "q15 max",
+        "must": [
+          "Q15 Max"
+        ]
+      },
+      "kr": {
+        "q": "키크론 Q15 MAX",
+        "must": [
+          "Q15"
+        ]
+      }
+    },
+    {
+      "key": "kc_q11",
+      "cat": "electronics",
+      "name_ko": "키크론 Q11 Ultra",
+      "name_en": "Keychron Q11 Ultra",
+      "model": "Q11 Ultra",
+      "origin": "US",
+      "weight_kg": 2.0,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.keychron.com",
+        "q": "q11 ultra",
+        "must": [
+          "Q11 Ultra"
+        ]
+      },
+      "kr": {
+        "q": "키크론 Q11 Ultra",
+        "must": [
+          "Q11"
+        ]
+      }
+    },
+    {
+      "key": "kc_k8pro",
+      "cat": "electronics",
+      "name_ko": "키크론 K8 Pro",
+      "name_en": "Keychron K8 Pro",
+      "model": "K8 Pro",
+      "origin": "US",
+      "weight_kg": 1.3,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.keychron.com",
+        "q": "k8 pro",
+        "must": [
+          "K8 Pro"
+        ],
+        "exclude": [
+          "Max",
+          "SE"
+        ]
+      },
+      "kr": {
+        "q": "키크론 K8 Pro",
+        "must": [
+          "K8PRO"
+        ]
+      }
+    },
+    {
+      "key": "kc_v6max",
+      "cat": "electronics",
+      "name_ko": "키크론 V6 Max",
+      "name_en": "Keychron V6 Max",
+      "model": "V6 Max",
+      "origin": "US",
+      "weight_kg": 1.5,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.keychron.com",
+        "q": "v6 max",
+        "must": [
+          "V6 Max"
+        ]
+      },
+      "kr": {
+        "q": "키크론 V6",
+        "must": [
+          "V6"
+        ]
+      }
+    },
+    {
+      "key": "anker_737",
+      "cat": "electronics",
+      "name_ko": "앤커 737 파워뱅크 (PowerCore 24K)",
+      "name_en": "Anker 737 Power Bank (PowerCore 24K)",
+      "model": "A1289",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "us.anker.com",
+        "q": "737 power bank",
+        "must": [
+          "737"
+        ],
+        "exclude": [
+          "Case",
+          "Cable"
+        ]
+      },
+      "kr": {
+        "q": "앤커 737 A1289",
+        "must": [
+          "A1289"
+        ]
+      }
+    },
+    {
+      "key": "anker_prime150",
+      "cat": "electronics",
+      "name_ko": "앤커 프라임 충전 스테이션 150W",
+      "name_en": "Anker Prime Charging Base (150W, 3 Ports)",
+      "model": "A1903",
+      "origin": "US",
+      "weight_kg": 0.85,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "us.anker.com",
+        "q": "prime charging base",
+        "must": [
+          "Prime Charging Base",
+          "150W"
+        ]
+      },
+      "kr": {
+        "q": "앤커 프라임 150W",
+        "must": [
+          "A1903"
+        ],
+        "exclude": [
+          "A110B",
+          "보조배터리"
+        ]
+      }
+    },
+    {
+      "key": "anker_space1",
+      "cat": "electronics",
+      "name_ko": "앤커 사운드코어 스페이스 원",
+      "name_en": "soundcore Space One",
+      "model": "A3035",
+      "origin": "US",
+      "weight_kg": 0.35,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "us.anker.com",
+        "q": "space one",
+        "must": [
+          "Space One"
+        ]
+      },
+      "kr": {
+        "q": "앤커 스페이스 원",
+        "must": [
+          "스페이스원"
+        ],
+        "exclude": [
+          "프로"
+        ]
+      }
+    },
+    {
+      "key": "baseus_bowie",
+      "cat": "electronics",
+      "name_ko": "베이스어스 보위 MA10 이어버드",
+      "name_en": "Baseus Bowie MA10 Earbuds",
+      "model": "Bowie MA10",
+      "origin": "US",
+      "weight_kg": 0.25,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.baseus.com",
+        "q": "bowie ma10",
+        "must": [
+          "Bowie MA10"
+        ]
+      },
+      "kr": {
+        "q": "베이스어스 MA10",
+        "must": [
+          "베이스어스",
+          "MA10"
+        ]
+      }
+    },
+    {
+      "key": "jp_liberty5",
+      "cat": "electronics",
+      "name_ko": "앤커 사운드코어 리버티 5 프로 맥스",
+      "name_en": "Soundcore Liberty 5 Pro Max (JP)",
+      "model": "Liberty 5 Pro Max",
+      "origin": "JP",
+      "weight_kg": 0.3,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.ankerjapan.com",
+        "q": "Liberty 5 Pro Max",
+        "must": [
+          "Liberty 5 Pro Max"
+        ],
+        "exclude": [
+          "イヤーチップ"
+        ]
+      },
+      "kr": {
+        "q": "앤커 리버티 5 프로 맥스",
+        "must": [
+          "리버티5프로맥스"
+        ]
+      }
+    },
+    {
+      "key": "jp_space2",
+      "cat": "electronics",
+      "name_ko": "앤커 사운드코어 스페이스 2",
+      "name_en": "Soundcore Space 2 (JP)",
+      "model": "Space 2",
+      "origin": "JP",
+      "weight_kg": 0.3,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.ankerjapan.com",
+        "q": "Soundcore Space 2",
+        "must": [
+          "Soundcore Space 2"
+        ],
+        "exclude": [
+          "ケース",
+          "イヤーチップ"
+        ]
+      },
+      "kr": {
+        "q": "앤커 스페이스 2",
+        "must": [
+          "스페이스2"
+        ],
+        "exclude": [
+          "프로"
+        ]
+      }
+    },
+    {
+      "key": "jp_prime150",
+      "cat": "electronics",
+      "name_ko": "앤커 프라임 충전 베이스 150W (일본)",
+      "name_en": "Anker Prime Charging Base 150W (JP)",
+      "model": "A1903",
+      "origin": "JP",
+      "weight_kg": 0.85,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.ankerjapan.com",
+        "q": "Prime Charging Base",
+        "must": [
+          "Prime Charging Base (150W"
+        ]
+      },
+      "kr": {
+        "q": "앤커 프라임 150W",
+        "must": [
+          "A1903"
+        ],
+        "exclude": [
+          "A110B",
+          "보조배터리"
+        ]
+      }
+    },
+    {
+      "key": "zoji_sfcc15",
+      "cat": "household",
+      "name_ko": "조지루시 스테인리스 보온병 1.5L",
+      "name_en": "Zojirushi Stainless Bottle SF-CC15",
+      "model": "SF-CC15",
+      "origin": "US",
+      "weight_kg": 0.85,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.zojirushi.com",
+        "q": "SF-CC15",
+        "must": [
+          "SF-CC15"
+        ]
+      },
+      "kr": {
+        "q": "조지루시 SF-CC15",
+        "must": [
+          "SF-CC15"
+        ]
+      }
+    },
+    {
+      "key": "zoji_sfcc20",
+      "cat": "household",
+      "name_ko": "조지루시 스테인리스 보온병 2L",
+      "name_en": "Zojirushi Stainless Bottle SF-CC20",
+      "model": "SF-CC20",
+      "origin": "US",
+      "weight_kg": 1.0,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.zojirushi.com",
+        "q": "SF-CC20",
+        "must": [
+          "SF-CC20"
+        ]
+      },
+      "kr": {
+        "q": "조지루시 SF-CC20",
+        "must": [
+          "SF-CC20"
+        ]
+      }
+    },
+    {
+      "key": "zoji_sjtg08",
+      "cat": "household",
+      "name_ko": "조지루시 스테인리스 보온병 SJ-TG08",
+      "name_en": "Zojirushi Stainless Bottle SJ-TG08",
+      "model": "SJ-TG08",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.zojirushi.com",
+        "q": "SJ-TG08",
+        "must": [
+          "SJ-TG08"
+        ]
+      },
+      "kr": {
+        "q": "조지루시 SJ-TG08",
+        "must": [
+          "SJ-TG08"
+        ]
+      }
+    },
+    {
+      "key": "lego_10300",
+      "cat": "lego",
+      "name_ko": "레고 백 투 더 퓨처 타임머신",
+      "name_en": "LEGO Back to the Future Time Machine",
+      "model": "10300",
+      "origin": "US",
+      "weight_kg": 2.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10300-1"
+      },
+      "kr": {
+        "q": "레고 10300",
+        "must": [
+          "10300"
+        ]
+      }
+    },
+    {
+      "key": "lego_75192",
+      "cat": "lego",
+      "name_ko": "레고 스타워즈 UCS 밀레니엄 팔콘",
+      "name_en": "LEGO Star Wars UCS Millennium Falcon",
+      "model": "75192",
+      "origin": "US",
+      "weight_kg": 8.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "75192-1"
+      },
+      "kr": {
+        "q": "레고 75192",
+        "must": [
+          "75192"
+        ]
+      }
+    },
+    {
+      "key": "lego_10307",
+      "cat": "lego",
+      "name_ko": "레고 아이콘 에펠탑",
+      "name_en": "LEGO Icons Eiffel Tower",
+      "model": "10307",
+      "origin": "US",
+      "weight_kg": 12.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10307-1"
+      },
+      "kr": {
+        "q": "레고 10307",
+        "must": [
+          "10307"
+        ]
+      }
+    },
+    {
+      "key": "lego_21318",
+      "cat": "lego",
+      "name_ko": "레고 아이디어 트리 하우스",
+      "name_en": "LEGO Ideas Tree House",
+      "model": "21318",
+      "origin": "US",
+      "weight_kg": 3.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "21318-1"
+      },
+      "kr": {
+        "q": "레고 21318",
+        "must": [
+          "21318"
+        ]
+      }
+    },
+    {
+      "key": "lego_42115",
+      "cat": "lego",
+      "name_ko": "레고 테크닉 람보르기니 시안",
+      "name_en": "LEGO Technic Lamborghini Sián FKP 37",
+      "model": "42115",
+      "origin": "US",
+      "weight_kg": 6.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "42115-1"
+      },
+      "kr": {
+        "q": "레고 42115",
+        "must": [
+          "42115"
+        ],
+        "exclude": [
+          "진열장",
+          "조명",
+          "아크릴"
+        ]
+      }
+    },
+    {
+      "key": "lego_10276",
+      "cat": "lego",
+      "name_ko": "레고 크리에이터 콜로세움",
+      "name_en": "LEGO Creator Expert Colosseum",
+      "model": "10276",
+      "origin": "US",
+      "weight_kg": 11.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10276-1"
+      },
+      "kr": {
+        "q": "레고 10276",
+        "must": [
+          "10276"
+        ]
+      }
+    },
+    {
+      "key": "lego_10305",
+      "cat": "lego",
+      "name_ko": "레고 사자 기사의 성",
+      "name_en": "LEGO Lion Knights' Castle",
+      "model": "10305",
+      "origin": "US",
+      "weight_kg": 6.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10305-1"
+      },
+      "kr": {
+        "q": "레고 10305",
+        "must": [
+          "10305"
+        ]
+      }
+    },
+    {
+      "key": "lego_42143",
+      "cat": "lego",
+      "name_ko": "레고 테크닉 페라리 데이토나 SP3",
+      "name_en": "LEGO Technic Ferrari Daytona SP3",
+      "model": "42143",
+      "origin": "US",
+      "weight_kg": 6.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "42143-1"
+      },
+      "kr": {
+        "q": "레고 42143",
+        "must": [
+          "42143"
+        ],
+        "exclude": [
+          "진열장",
+          "조명",
+          "아크릴"
+        ]
+      }
+    },
+    {
+      "key": "lego_10274",
+      "cat": "lego",
+      "name_ko": "레고 고스트버스터즈 엑토-1",
+      "name_en": "LEGO Ghostbusters ECTO-1",
+      "model": "10274",
+      "origin": "US",
+      "weight_kg": 4.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10274-1"
+      },
+      "kr": {
+        "q": "레고 10274",
+        "must": [
+          "10274"
+        ]
+      }
+    },
+    {
+      "key": "lego_75313",
+      "cat": "lego",
+      "name_ko": "레고 스타워즈 UCS AT-AT",
+      "name_en": "LEGO Star Wars UCS AT-AT",
+      "model": "75313",
+      "origin": "US",
+      "weight_kg": 13.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "75313-1"
+      },
+      "kr": {
+        "q": "레고 75313",
+        "must": [
+          "75313"
+        ]
+      }
+    },
+    {
+      "key": "lego_10297",
+      "cat": "lego",
+      "name_ko": "레고 크리에이터 부티크 호텔",
+      "name_en": "LEGO Creator Boutique Hotel",
+      "model": "10297",
+      "origin": "US",
+      "weight_kg": 3.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10297-1"
+      },
+      "kr": {
+        "q": "레고 10297",
+        "must": [
+          "10297"
+        ]
+      }
+    },
+    {
+      "key": "lego_10303",
+      "cat": "lego",
+      "name_ko": "레고 루프 코스터",
+      "name_en": "LEGO Loop Coaster",
+      "model": "10303",
+      "origin": "US",
+      "weight_kg": 7.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10303-1"
+      },
+      "kr": {
+        "q": "레고 10303",
+        "must": [
+          "10303"
+        ]
+      }
+    },
+    {
+      "key": "lego_42130",
+      "cat": "lego",
+      "name_ko": "레고 테크닉 BMW M 1000 RR",
+      "name_en": "LEGO Technic BMW M 1000 RR",
+      "model": "42130",
+      "origin": "US",
+      "weight_kg": 3.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "42130-1"
+      },
+      "kr": {
+        "q": "레고 42130",
+        "must": [
+          "42130"
+        ]
+      }
+    },
+    {
+      "key": "lego_10271",
+      "cat": "lego",
+      "name_ko": "레고 크리에이터 피아트 500",
+      "name_en": "LEGO Creator Fiat 500",
+      "model": "10271",
+      "origin": "US",
+      "weight_kg": 1.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10271-1"
+      },
+      "kr": {
+        "q": "레고 10271",
+        "must": [
+          "10271"
+        ]
+      }
+    },
+    {
+      "key": "lego_10295",
+      "cat": "lego",
+      "name_ko": "레고 크리에이터 포르쉐 911",
+      "name_en": "LEGO Creator Porsche 911",
+      "model": "10295",
+      "origin": "US",
+      "weight_kg": 2.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10295-1"
+      },
+      "kr": {
+        "q": "레고 10295",
+        "must": [
+          "10295"
+        ]
+      }
+    },
+    {
+      "key": "lego_21332",
+      "cat": "lego",
+      "name_ko": "레고 아이디어 지구본",
+      "name_en": "LEGO Ideas The Globe",
+      "model": "21332",
+      "origin": "US",
+      "weight_kg": 2.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "21332-1"
+      },
+      "kr": {
+        "q": "레고 21332",
+        "must": [
+          "21332"
+        ]
+      }
+    },
+    {
+      "key": "lego_10302",
+      "cat": "lego",
+      "name_ko": "레고 옵티머스 프라임",
+      "name_en": "LEGO Optimus Prime",
+      "model": "10302",
+      "origin": "US",
+      "weight_kg": 1.8,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10302-1"
+      },
+      "kr": {
+        "q": "레고 10302",
+        "must": [
+          "10302"
+        ]
+      }
+    },
+    {
+      "key": "lego_42141",
+      "cat": "lego",
+      "name_ko": "레고 테크닉 맥라렌 포뮬러 1",
+      "name_en": "LEGO Technic McLaren Formula 1 Race Car",
+      "model": "42141",
+      "origin": "US",
+      "weight_kg": 3.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "42141-1"
+      },
+      "kr": {
+        "q": "레고 42141",
+        "must": [
+          "42141"
+        ]
+      }
+    },
+    {
+      "key": "gun_mg_rx78",
+      "cat": "figure",
+      "name_ko": "반다이 MG 1/100 RX-78-2 건담 Ver.3.0",
+      "name_en": "Bandai MG 1/100 RX-78-2 Gundam Ver.3.0",
+      "model": "MG RX-78-2 Ver.3.0",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "figure",
+      "shop": {
+        "type": "shopify",
+        "host": "www.usagundamstore.com",
+        "q": "MG RX-78-2 Ver 3.0",
+        "must": [
+          "MG 1/100 RX-78-2",
+          "3.0"
+        ],
+        "exclude": [
+          "Decal",
+          "Effect",
+          "Wings"
+        ]
+      },
+      "kr": {
+        "q": "RX-78-2 버전 3.0",
+        "must": [
+          "RX-78-2",
+          "3.0"
+        ],
+        "exclude": [
+          "데칼",
+          "이펙트"
+        ]
+      }
+    },
+    {
+      "key": "gun_mg_fa_unicorn",
+      "cat": "figure",
+      "name_ko": "반다이 MG 1/100 풀아머 유니콘 건담 Ver.Ka",
+      "name_en": "Bandai MG 1/100 Full Armor Unicorn Gundam Ver.Ka",
+      "model": "MG Full Armor Unicorn Ver.Ka",
+      "origin": "US",
+      "weight_kg": 1.3,
+      "item_type": "figure",
+      "shop": {
+        "type": "shopify",
+        "host": "www.usagundamstore.com",
+        "q": "MG Full Armor Unicorn Ver.Ka",
+        "must": [
+          "Full Armor Unicorn",
+          "Ver.Ka"
+        ],
+        "exclude": [
+          "Decal",
+          "Effect",
+          "Wings"
+        ]
+      },
+      "kr": {
+        "q": "풀아머 유니콘 건담 Ver.Ka",
+        "must": [
+          "풀아머"
+        ]
+      }
+    },
+    {
+      "key": "gun_rg_rx78",
+      "cat": "figure",
+      "name_ko": "반다이 RG 1/144 RX-78-2 건담",
+      "name_en": "Bandai RG 1/144 RX-78-2 Gundam",
+      "model": "RG RX-78-2",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "figure",
+      "shop": {
+        "type": "shopify",
+        "host": "www.gundamplanet.com",
+        "q": "RG RX-78-2",
+        "must": [
+          "RG RX-78-2"
+        ],
+        "exclude": [
+          "Decal",
+          "Effect",
+          "Wings",
+          "Clear"
+        ]
+      },
+      "kr": {
+        "q": "RG RX-78-2",
+        "must": [
+          "RG",
+          "RX-78-2"
+        ],
+        "exclude": [
+          "데칼",
+          "이펙트"
+        ]
+      }
+    },
+    {
+      "key": "gun_pg_sf",
+      "cat": "figure",
+      "name_ko": "반다이 PG 1/60 스트라이크 프리덤 건담",
+      "name_en": "Bandai PG 1/60 Strike Freedom Gundam",
+      "model": "PG Strike Freedom",
+      "origin": "US",
+      "weight_kg": 3.5,
+      "item_type": "figure",
+      "shop": {
+        "type": "shopify",
+        "host": "www.gundamplanet.com",
+        "q": "PG Strike Freedom",
+        "must": [
+          "PG",
+          "Strike Freedom"
+        ],
+        "exclude": [
+          "MGEX"
+        ]
+      },
+      "kr": {
+        "q": "PG 스트라이크 프리덤",
+        "must": [
+          "PG",
+          "스트라이크프리덤"
+        ]
+      }
+    },
+    {
+      "key": "gun_mg_sf",
+      "cat": "figure",
+      "name_ko": "반다이 MG 1/100 스트라이크 프리덤 풀버스트",
+      "name_en": "Bandai MG 1/100 Strike Freedom Full Burst Mode",
+      "model": "MG Strike Freedom Full Burst",
+      "origin": "US",
+      "weight_kg": 1.2,
+      "item_type": "figure",
+      "shop": {
+        "type": "shopify",
+        "host": "www.gundamplanet.com",
+        "q": "MG Strike Freedom Full Burst",
+        "must": [
+          "Strike Freedom",
+          "Full Burst"
+        ],
+        "exclude": [
+          "MGEX"
+        ]
+      },
+      "kr": {
+        "q": "MG 스트라이크 프리덤",
+        "must": [
+          "MG",
+          "스트라이크프리덤"
+        ]
+      }
+    },
+    {
+      "key": "ami_ukc368",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 빅 하트 울 가디건",
+      "name_en": "Ami de Coeur wool cardigan",
+      "model": "UKC368.018.151",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "ami de coeur cardigan",
+        "must": [
+          "de coeur",
+          "cardigan"
+        ],
+        "code": "UKC368"
+      },
+      "kr": {
+        "q": "아미 UKC368",
+        "must": [
+          "UKC368"
+        ]
+      }
+    },
+    {
+      "key": "ami_hkc361",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 V넥 울 가디건",
+      "name_en": "Ami de Coeur V-neck wool cardigan",
+      "model": "HKC361.001.009",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "ami de coeur cardigan",
+        "must": [
+          "de coeur",
+          "cardigan"
+        ],
+        "code": "HKC361"
+      },
+      "kr": {
+        "q": "아미 HKC361",
+        "must": [
+          "HKC361"
+        ]
+      }
+    },
+    {
+      "key": "ami_fkc364",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 캐시미어 크루넥 가디건",
+      "name_en": "Ami de Coeur cashmere cardigan",
+      "model": "FKC364.005.001",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "ami de coeur cashmere cardigan",
+        "must": [
+          "cardigan"
+        ],
+        "code": "FKC364"
+      },
+      "kr": {
+        "q": "아미 FKC364",
+        "must": [
+          "FKC364"
+        ]
+      }
+    },
+    {
+      "key": "ami_hsw763",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 코튼 스웨트셔츠",
+      "name_en": "Ami de Coeur cotton sweatshirt",
+      "model": "HSW763.730.0951",
+      "origin": "EU",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "ami de coeur sweatshirt",
+        "must": [
+          "de coeur"
+        ],
+        "code": "HSW763"
+      },
+      "kr": {
+        "q": "아미 HSW763",
+        "must": [
+          "HSW763"
+        ]
+      }
+    },
+    {
+      "key": "ami_usw757",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 엠보스 스웨트셔츠",
+      "name_en": "Ami de Coeur embossed sweatshirt",
+      "model": "USW757.747.001",
+      "origin": "EU",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "embossed sweatshirt de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "USW757"
+      },
+      "kr": {
+        "q": "아미 USW757",
+        "must": [
+          "USW757"
+        ]
+      }
+    },
+    {
+      "key": "ami_usw796",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 집업 스웨트셔츠",
+      "name_en": "Ami de Coeur zipped sweatshirt",
+      "model": "USW796.JE0245.044",
+      "origin": "EU",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "zipped sweatshirt de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "USW796"
+      },
+      "kr": {
+        "q": "아미 USW796",
+        "must": [
+          "USW796"
+        ]
+      }
+    },
+    {
+      "key": "ami_hsw764",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 코튼 후디",
+      "name_en": "Ami de Coeur cotton hoodie",
+      "model": "HSW764.730.0951",
+      "origin": "EU",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "hoodie de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "HSW764"
+      },
+      "kr": {
+        "q": "아미 HSW764",
+        "must": [
+          "HSW764"
+        ]
+      }
+    },
+    {
+      "key": "ami_ubo006",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 울 비니",
+      "name_en": "Ami de Coeur wool beanie",
+      "model": "UBO006.018.0504",
+      "origin": "EU",
+      "weight_kg": 0.2,
+      "item_type": "accessory",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "beanie de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "UBO006"
+      },
+      "kr": {
+        "q": "아미 UBO006",
+        "must": [
+          "UBO006"
+        ]
+      }
+    },
+    {
+      "key": "ami_usf677",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 울 스카프",
+      "name_en": "Ami de Coeur wool scarf",
+      "model": "USF677.AW0047.001",
+      "origin": "EU",
+      "weight_kg": 0.3,
+      "item_type": "scarf",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "wool scarf de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "USF677"
+      },
+      "kr": {
+        "q": "아미 USF677",
+        "must": [
+          "USF677"
+        ]
+      }
+    },
+    {
+      "key": "ami_usf673",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 알파카 스카프",
+      "name_en": "Ami de Coeur alpaca scarf",
+      "model": "USF673.AW0004.A184",
+      "origin": "EU",
+      "weight_kg": 0.3,
+      "item_type": "scarf",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "alpaca scarf de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "USF673"
+      },
+      "kr": {
+        "q": "아미 USF673",
+        "must": [
+          "USF673"
+        ]
+      }
+    },
+    {
+      "key": "ami_ull707",
+      "cat": "lux",
+      "name_ko": "아미 마르셀 나일론 백",
+      "name_en": "Ami Marcel nylon bag",
+      "model": "ULL707.AW0001.001",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "marcel bag",
+        "must": [
+          "marcel"
+        ],
+        "code": "ULL707"
+      },
+      "kr": {
+        "q": "아미 ULL707",
+        "must": [
+          "ULL707"
+        ],
+        "exclude": [
+          "패디드"
+        ]
+      }
+    },
+    {
+      "key": "ami_ull718",
+      "cat": "lux",
+      "name_ko": "아미 파리 파리 탑핸들 백",
+      "name_en": "Ami Paris Paris top-handle bag",
+      "model": "ULL718.AL0208.0015",
+      "origin": "EU",
+      "weight_kg": 0.9,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "paris paris bag",
+        "must": [
+          "paris"
+        ],
+        "code": "ULL718"
+      },
+      "kr": {
+        "q": "아미 ULL718",
+        "must": [
+          "ULL718"
+        ]
+      }
+    },
+    {
+      "key": "im_pm0002fa",
+      "cat": "lux",
+      "name_ko": "이자벨마랑 스몰 옌키 백",
+      "name_en": "Isabel Marant Small Yenky bag",
+      "model": "PM0002FA",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.isabelmarant.com",
+        "vat_pct": 20,
+        "q": "yenky",
+        "must": [
+          "yenky"
+        ],
+        "code": "PM0002FA"
+      },
+      "kr": {
+        "q": "이자벨마랑 PM0002FA",
+        "must": [
+          "PM0002FA"
+        ]
+      }
+    },
+    {
+      "key": "im_pm0001fa",
+      "cat": "lux",
+      "name_ko": "이자벨마랑 옌키 백",
+      "name_en": "Isabel Marant Yenky bag",
+      "model": "PM0001FA",
+      "origin": "EU",
+      "weight_kg": 0.7,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.isabelmarant.com",
+        "vat_pct": 20,
+        "q": "yenky",
+        "must": [
+          "yenky"
+        ],
+        "code": "PM0001FA"
+      },
+      "kr": {
+        "q": "이자벨마랑 PM0001FA",
+        "must": [
+          "PM0001FA"
+        ]
+      }
+    },
+    {
+      "key": "im_pm0062fa",
+      "cat": "lux",
+      "name_ko": "이자벨마랑 옌키 집 백",
+      "name_en": "Isabel Marant Yenky Zipped bag",
+      "model": "PM0062FA",
+      "origin": "EU",
+      "weight_kg": 0.7,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.isabelmarant.com",
+        "vat_pct": 20,
+        "q": "yenky zipped",
+        "must": [
+          "yenky"
+        ],
+        "code": "PM0062FA"
+      },
+      "kr": {
+        "q": "이자벨마랑 PM0062FA",
+        "must": [
+          "PM0062FA"
+        ]
+      }
+    },
+    {
+      "key": "im_bk0010fa",
+      "cat": "lux",
+      "name_ko": "이자벨마랑 베켓 스니커즈",
+      "name_en": "Isabel Marant Bekett sneakers",
+      "model": "BK0010FA",
+      "origin": "EU",
+      "weight_kg": 1.1,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.isabelmarant.com",
+        "vat_pct": 20,
+        "q": "bekett",
+        "must": [
+          "bekett"
+        ],
+        "code": "BK0010FA"
+      },
+      "kr": {
+        "q": "이자벨마랑 BK0010FA",
+        "must": [
+          "BK0010FA"
+        ]
+      }
+    },
+    {
+      "key": "im_pu0080ha",
+      "cat": "lux",
+      "name_ko": "이자벨마랑 베니 울 스웨터",
+      "name_en": "Isabel Marant Benny sweater",
+      "model": "PU0080HA",
+      "origin": "EU",
+      "weight_kg": 0.6,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.isabelmarant.com",
+        "vat_pct": 20,
+        "q": "benny",
+        "must": [
+          "benny"
+        ],
+        "code": "PU0080HA"
+      },
+      "kr": {
+        "q": "이자벨마랑 PU0080HA",
+        "must": [
+          "PU0080HA"
+        ]
+      }
+    },
+    {
+      "key": "tb_mkc661a",
+      "cat": "lux",
+      "name_ko": "톰브라운 메리노 4바 인타르시아 가디건",
+      "name_en": "Thom Browne merino 4-bar cardigan",
+      "model": "MKC661A",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.thombrowne.com",
+        "q": "4-bar cardigan",
+        "must": [
+          "cardigan"
+        ],
+        "code": "MKC661A"
+      },
+      "kr": {
+        "q": "톰브라운 MKC661A",
+        "must": [
+          "MKC661A"
+        ]
+      }
+    },
+    {
+      "key": "tb_mkc594a",
+      "cat": "lux",
+      "name_ko": "톰브라운 페더 인타르시아 4바 가디건",
+      "name_en": "Thom Browne feather intarsia 4-bar cardigan",
+      "model": "MKC594A",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.thombrowne.com",
+        "q": "feather intarsia cardigan",
+        "must": [
+          "cardigan"
+        ],
+        "code": "MKC594A"
+      },
+      "kr": {
+        "q": "톰브라운 MKC594A",
+        "must": [
+          "MKC594A"
+        ]
+      }
+    },
+    {
+      "key": "tb_mka505a",
+      "cat": "lux",
+      "name_ko": "톰브라운 4바 피시 아이콘 니트",
+      "name_en": "Thom Browne 4-bar fish icon pullover",
+      "model": "MKA505A",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.thombrowne.com",
+        "q": "fish icon crew neck pullover",
+        "must": [
+          "pullover"
+        ],
+        "code": "MKA505A"
+      },
+      "kr": {
+        "q": "톰브라운 MKA505A",
+        "must": [
+          "MKA505A"
+        ]
+      }
+    },
+    {
+      "key": "si_l2s156100060",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 와펜 크루넥 맨투맨",
+      "name_en": "Stone Island compass fleece sweatshirt",
+      "model": "L2S156100060",
+      "origin": "UK",
+      "weight_kg": 1.0,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "stone island organic cotton fleece sweatshirt",
+        "must": [
+          "sweatshirt"
+        ],
+        "code": "L2S156100060"
+      },
+      "kr": {
+        "q": "스톤아일랜드 L2S156100060",
+        "must": [
+          "L2S156100060"
+        ]
+      }
+    },
+    {
+      "key": "si_l1s156100056",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 와플 크루넥 맨투맨",
+      "name_en": "Stone Island waffle crew sweatshirt",
+      "model": "L1S156100056",
+      "origin": "UK",
+      "weight_kg": 1.0,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "stone island waffle crew neck sweatshirt",
+        "must": [
+          "sweatshirt"
+        ],
+        "code": "L1S156100056"
+      },
+      "kr": {
+        "q": "스톤아일랜드 L1S156100056",
+        "must": [
+          "L1S156100056"
+        ]
+      }
+    },
+    {
+      "key": "si_l2s155100038",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 고스트 플러시 터틀넥",
+      "name_en": "Stone Island Ghost plush turtleneck",
+      "model": "L2S155100038",
+      "origin": "UK",
+      "weight_kg": 0.9,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "stone island ghost plush stitch jumper",
+        "must": [
+          "plush"
+        ],
+        "code": "L2S155100038"
+      },
+      "kr": {
+        "q": "스톤아일랜드 L2S155100038",
+        "must": [
+          "L2S155100038"
+        ]
+      }
+    },
+    {
+      "key": "si_l2s155100074",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 고스트 버진울 스웨터",
+      "name_en": "Stone Island Ghost virgin wool jumper",
+      "model": "L2S155100074",
+      "origin": "UK",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "stone island ghost light pure wool jumper",
+        "must": [
+          "wool"
+        ],
+        "code": "L2S155100074"
+      },
+      "kr": {
+        "q": "스톤아일랜드 L2S155100074",
+        "must": [
+          "L2S155100074"
+        ]
+      }
+    },
+    {
+      "key": "si_6100021",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 코튼 플리스 맨투맨",
+      "name_en": "Stone Island cotton fleece sweatshirt",
+      "model": "6100021",
+      "origin": "US",
+      "weight_kg": 1.0,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island fleece sweatshirt",
+        "must": [
+          "sweatshirt"
+        ],
+        "code": "6100021"
+      },
+      "kr": {
+        "q": "스톤아일랜드 6100021",
+        "must": [
+          "6100021"
+        ]
+      }
+    },
+    {
+      "key": "si_6100019",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 코튼 플리스 스웨트셔츠",
+      "name_en": "Stone Island cotton fleece crew",
+      "model": "6100019",
+      "origin": "US",
+      "weight_kg": 1.0,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island fleece crewneck",
+        "must": [
+          "fleece"
+        ],
+        "code": "6100019"
+      },
+      "kr": {
+        "q": "스톤아일랜드 6100019",
+        "must": [
+          "6100019"
+        ]
+      }
+    },
+    {
+      "key": "si_5100032",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 S.I. 고스트 코튼 캐시미어 맨투맨",
+      "name_en": "Stone Island S.I. Ghost cotton cashmere sweatshirt",
+      "model": "5100032",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island s.i. ghost sweatshirt",
+        "must": [
+          "ghost"
+        ],
+        "code": "5100032"
+      },
+      "kr": {
+        "q": "스톤아일랜드 5100032",
+        "must": [
+          "5100032"
+        ]
+      }
+    },
+    {
+      "key": "si_4100040",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 본디드 리넨 S.I. 고스트 자켓",
+      "name_en": "Stone Island bonded linen S.I. Ghost jacket",
+      "model": "4100040",
+      "origin": "US",
+      "weight_kg": 1.2,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island ghost jacket",
+        "must": [
+          "ghost"
+        ],
+        "code": "4100040"
+      },
+      "kr": {
+        "q": "스톤아일랜드 4100040",
+        "must": [
+          "4100040"
+        ]
+      }
+    },
+    {
+      "key": "si_1200020",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 울 나일론 플란넬 오버셔츠",
+      "name_en": "Stone Island wool nylon flannel overshirt",
+      "model": "1200020",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island wool nylon overshirt",
+        "must": [
+          "overshirt"
+        ],
+        "code": "1200020"
+      },
+      "kr": {
+        "q": "스톤아일랜드 1200020",
+        "must": [
+          "1200020"
+        ]
+      }
+    },
+    {
+      "key": "si_1200044",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 나일론 스메릴리아토 고스트 오버셔츠",
+      "name_en": "Stone Island nylon smerigliato ghost overshirt",
+      "model": "1200044",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island overshirt",
+        "must": [
+          "overshirt"
+        ],
+        "code": "1200044"
+      },
+      "kr": {
+        "q": "스톤아일랜드 1200044",
+        "must": [
+          "1200044"
+        ]
+      }
+    },
+    {
+      "key": "si_n100102",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 리브드 코튼 비니",
+      "name_en": "Stone Island ribbed organic cotton beanie",
+      "model": "N100102",
+      "origin": "US",
+      "weight_kg": 0.2,
+      "item_type": "accessory",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island beanie",
+        "must": [
+          "beanie"
+        ],
+        "code": "N100102"
+      },
+      "kr": {
+        "q": "스톤아일랜드 N100102",
+        "must": [
+          "N100102"
+        ]
+      }
+    },
+    {
+      "key": "mc_maya_825",
+      "cat": "lux",
+      "name_ko": "몽클레르 마야 다운 자켓",
+      "name_en": "Moncler Maya down jacket",
+      "model": "1A536.00.539ZD.825",
+      "origin": "UK",
+      "weight_kg": 1.4,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "moncler maya",
+        "must": [
+          "maya"
+        ],
+        "code": "1A536-00-539ZD-825"
+      },
+      "kr": {
+        "q": "몽클레르 1A536",
+        "must": [
+          "1A536"
+        ]
+      }
+    },
+    {
+      "key": "mc_maya_778",
+      "cat": "lux",
+      "name_ko": "몽클레르 마야 매트 다운 자켓",
+      "name_en": "Moncler Maya matte down jacket",
+      "model": "1A536.00.539ZD.778",
+      "origin": "UK",
+      "weight_kg": 1.4,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "moncler maya matte",
+        "must": [
+          "maya"
+        ],
+        "code": "1A536-00-539ZD-778"
+      },
+      "kr": {
+        "q": "몽클레르 1A536",
+        "must": [
+          "1A536"
+        ]
+      }
+    },
+    {
+      "key": "mc_ravenlock",
+      "cat": "lux",
+      "name_ko": "몽클레르 레이븐록 라이트 나일론 자켓",
+      "name_en": "Moncler Ravenlock light nylon jacket",
+      "model": "1A001.41.599Q0.999",
+      "origin": "UK",
+      "weight_kg": 1.2,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "moncler ravenlock",
+        "must": [
+          "ravenlock"
+        ],
+        "code": "1A001-41-599Q0-999"
+      },
+      "kr": {
+        "q": "몽클레르 1A001",
+        "must": [
+          "1A001"
+        ]
+      }
+    },
+    {
+      "key": "gg_gwf00117",
+      "cat": "lux",
+      "name_ko": "골든구스 볼스타 스니커즈",
+      "name_en": "Golden Goose Ball Star sneaker",
+      "model": "GWF00117.F006164.10238",
+      "origin": "UK",
+      "weight_kg": 1.2,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "golden goose ball star sneaker",
+        "must": [
+          "ball star"
+        ],
+        "code": "GWF00117"
+      },
+      "kr": {
+        "q": "골든구스 GWF00117",
+        "must": [
+          "GWF00117"
+        ]
+      }
+    },
+    {
+      "key": "cw_i033661",
+      "cat": "lux",
+      "name_ko": "칼하트 WIP 후디드 체이스 스웨트",
+      "name_en": "Carhartt WIP Hooded Chase Sweat",
+      "model": "I033661",
+      "origin": "UK",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "carhartt wip hooded chase sweat",
+        "must": [
+          "chase"
+        ],
+        "code": "I033661"
+      },
+      "kr": {
+        "q": "칼하트 I033661",
+        "must": [
+          "I033661"
+        ]
+      }
+    },
+    {
+      "key": "cw_i033664",
+      "cat": "lux",
+      "name_ko": "칼하트 WIP 후디드 체이스 자켓",
+      "name_en": "Carhartt WIP Hooded Chase Jacket",
+      "model": "I033664",
+      "origin": "UK",
+      "weight_kg": 0.9,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "carhartt wip hooded chase jacket",
+        "must": [
+          "chase"
+        ],
+        "code": "I033664"
+      },
+      "kr": {
+        "q": "칼하트 I033664",
+        "must": [
+          "I033664"
+        ]
+      }
+    },
+    {
+      "key": "ad_ih6843",
+      "cat": "lux",
+      "name_ko": "아디다스 삼바 OG 스니커즈",
+      "name_en": "adidas Samba OG sneaker",
+      "model": "IH6843",
+      "origin": "UK",
+      "weight_kg": 1.0,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "adidas samba og sneaker",
+        "must": [
+          "samba"
+        ],
+        "code": "IH6843"
+      },
+      "kr": {
+        "q": "아디다스 IH6843",
+        "must": [
+          "IH6843"
+        ]
+      }
+    },
+    {
+      "key": "sl_l47445300",
+      "cat": "lux",
+      "name_ko": "살로몬 XT-6 스니커즈",
+      "name_en": "Salomon XT-6 sneaker",
+      "model": "L47445300",
+      "origin": "UK",
+      "weight_kg": 1.0,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "salomon xt-6",
+        "must": [
+          "xt-6"
+        ],
+        "code": "L47445300"
+      },
+      "kr": {
+        "q": "살로몬 L47445300",
+        "must": [
+          "L47445300"
+        ]
+      }
+    },
+    {
+      "key": "nb_u2002rn",
+      "cat": "lux",
+      "name_ko": "뉴발란스 2002R 스니커즈",
+      "name_en": "New Balance 2002R sneaker",
+      "model": "U2002RN",
+      "origin": "UK",
+      "weight_kg": 1.1,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "vat_pct": 20,
+        "q": "new balance 2002r",
+        "must": [
+          "2002r"
+        ],
+        "code": "U2002RN"
+      },
+      "kr": {
+        "q": "뉴발란스 U2002RN",
+        "must": [
+          "U2002RN"
+        ]
+      }
+    },
+    {
+      "key": "bal_triples2",
+      "cat": "lux",
+      "name_ko": "발렌시아가 트리플 S.2 스니커즈",
+      "name_en": "Balenciaga Triple S.2 sneakers",
+      "model": "OLSSS2600173304",
+      "origin": "US",
+      "weight_kg": 1.6,
+      "item_type": "footwear",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "balenciaga triple s",
+        "must": [
+          "triple s"
+        ],
+        "code": "OLSSS2600173304"
+      },
+      "kr": {
+        "q": "발렌시아가 트리플",
+        "must": [
+          "트리플"
+        ]
+      }
+    },
+    {
+      "key": "bf_amber",
+      "cat": "lux",
+      "name_ko": "바이파 앰버 숄더백",
+      "name_en": "BY FAR Amber shoulder bag",
+      "model": "Amber",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.byfar.com",
+        "q": "amber shoulder bag",
+        "must": [
+          "amber"
+        ],
+        "code": ""
+      },
+      "kr": {
+        "q": "바이파 앰버",
+        "must": [
+          "앰버"
+        ]
+      }
+    },
+    {
+      "key": "mg_mini_bucket",
+      "cat": "lux",
+      "name_ko": "만수르가브리엘 미니 버킷백",
+      "name_en": "Mansur Gavriel Mini Bucket bag",
+      "model": "HMM010VC",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.mansurgavriel.com",
+        "q": "mini bucket bag",
+        "must": [
+          "mini"
+        ],
+        "code": ""
+      },
+      "kr": {
+        "q": "만수르가브리엘 버킷백",
+        "must": [
+          "HMM010VC"
+        ]
+      }
+    },
+    {
+      "key": "js_kante",
+      "cat": "lux",
+      "name_ko": "질샌더 칸테 숄더백",
+      "name_en": "Jil Sander Kante shoulder bag",
+      "model": "J08ZH0124P9453",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "jil sander kante shoulder bag",
+        "must": [
+          "kante"
+        ],
+        "code": "OLBAW2600185088"
+      },
+      "kr": {
+        "q": "질샌더 칸테",
+        "must": [
+          "칸테"
+        ]
+      }
+    },
+    {
+      "key": "js_linea",
+      "cat": "lux",
+      "name_ko": "질샌더 리네아 탑핸들 백",
+      "name_en": "Jil Sander Linea shoulder bag",
+      "model": "J08ZH0104P9453",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "bag",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "jil sander linea shoulder bag",
+        "must": [
+          "linea"
+        ],
+        "code": "OLBSS2600170553"
+      },
+      "kr": {
+        "q": "질샌더 리네아",
+        "must": [
+          "리네아"
+        ]
+      }
+    },
+    {
+      "key": "ami_usw803",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 코튼 후디 (자수)",
+      "name_en": "Ami Paris cotton hoodie with embroidery",
+      "model": "USW803.JE0273.A202",
+      "origin": "EU",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "hoodie de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "USW803"
+      },
+      "kr": {
+        "q": "아미 USW803",
+        "must": [
+          "USW803"
+        ]
+      }
+    },
+    {
+      "key": "ami_uts414",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 마리니에르 티셔츠",
+      "name_en": "Ami de Coeur mariniere T-shirt",
+      "model": "UTS414.JE0241.A202",
+      "origin": "EU",
+      "weight_kg": 0.35,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "mariniere t-shirt de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "UTS414"
+      },
+      "kr": {
+        "q": "아미 UTS414",
+        "must": [
+          "UTS414"
+        ]
+      }
+    },
+    {
+      "key": "ami_fkc401",
+      "cat": "lux",
+      "name_ko": "아미 드 꾀흐 반소매 울 가디건",
+      "name_en": "Ami de Coeur short-sleeve wool cardigan",
+      "model": "FKC401.KN0197.180",
+      "origin": "EU",
+      "weight_kg": 0.5,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "amiparis.com",
+        "vat_pct": 20,
+        "q": "short sleeve cardigan de coeur",
+        "must": [
+          "de coeur"
+        ],
+        "code": "FKC401"
+      },
+      "kr": {
+        "q": "아미 FKC401",
+        "must": [
+          "FKC401"
+        ]
+      }
+    },
+    {
+      "key": "si_5100076",
+      "cat": "lux",
+      "name_ko": "스톤아일랜드 고스트 라이트 울 폴로 셔츠",
+      "name_en": "Stone Island Ghost light wool polo shirt",
+      "model": "5100076",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.brownsfashion.com",
+        "q": "stone island polo shirt",
+        "must": [
+          "polo"
+        ],
+        "code": "5100076"
+      },
+      "kr": {
+        "q": "스톤아일랜드 5100076",
+        "must": [
+          "5100076"
+        ]
+      }
+    },
+    {
+      "key": "tb_mkh009a",
+      "cat": "lux",
+      "name_ko": "톰브라운 캐시미어 4바 비니",
+      "name_en": "Thom Browne cashmere 4-bar beanie",
+      "model": "MKH009A.00011.055",
+      "origin": "US",
+      "weight_kg": 0.2,
+      "item_type": "accessory",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.thombrowne.com",
+        "q": "beanie",
+        "must": [
+          "beanie"
+        ],
+        "code": "MKH009A"
+      },
+      "kr": {
+        "q": "톰브라운 비니",
+        "must": [
+          "비니"
+        ]
+      }
+    }
+  ]
+}

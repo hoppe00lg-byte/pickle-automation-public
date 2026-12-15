@@ -1,0 +1,43 @@
+{
+  "_readme": "영문판(en/resell.html) 기념카드 = 일본판 카드 매입(카드러쉬) → 미국 판매(PriceCharting Ungraded). 요율은 2026-11-28 기준 공개 약관.",
+  "fees": {
+    "ebay_fee_pct": 13.25,
+    "ebay_per_order_usd": 0.40,
+    "us_duty_pct": 12.5,
+    "clearance_usd": 3.0,
+    "ship_jp_usd": 7.6,
+    "ship_to_buyer_usd": 4.5,
+    "_notes": {
+      "ebay_fee_pct": "eBay 트레이딩카드 최종가치수수료 13.25%($7,500 이하 구간, 2026-11-20 재확인). 주문당 $0.40($10 초과).",
+      "us_duty_pct": "일본산 제품 Section 301 톱업(9903.05.49) — 2026-07-24부터 관세+톱업 합계 12.5%. 트레이딩카드 HS 9504.40의 MFN은 0%라 실제 12.5%가 붙는다.",
+      "clearance_usd": "소액 우편 통관·대행 수수료 추정치(우편 사전신고 DDP, 대행사 수수료).",
+      "ship_jp_usd": "일본→미국 소형 소포(추적) 약 ¥1,200 상당.",
+      "ship_to_buyer_usd": "미국 내 추적 배송 $4.50(무료배송 조건 판매 기준).",
+      "de_minimis": "2025-08-29부로 $800 Section 321 면세는 전 국가·전 운송수단에서 정지(2026-06-24 CBP 규정으로 무기한, 2027-07-01 폐지 예정). 그래서 면세 가정을 쓰지 않는다."
+    }
+  },
+  "extreme_roi_pct": 200,
+  "basis": {
+    "labels": {
+      "ko": "미국 시장가 기준 · 일본판 카드 매입(카드러쉬) → PriceCharting Ungraded/eBay 미국 판매",
+      "en": "US market basis · buys Japanese cards at Cardrush, sells at PriceCharting Ungraded / eBay",
+      "ja": "米国市場価格ベース · 日本版カードをカードラッシュで仕入れ、PriceCharting Ungraded/eBay で販売",
+      "zh": "美国市场价基准 · 在日本 Cardrush 买入日版卡，按 PriceCharting Ungraded/eBay 卖出"
+    },
+    "buy": "カードラッシュ 販売価格(税込) · 同一版コード・在庫あり・状態B/C除く",
+    "sell": "PriceCharting 'Ungraded' (eBay 落札実績の算定値) — 같은 일본판 세트의 같은 카드",
+    "channel": "eBay Trading Cards",
+    "feePct": 13.25,
+    "perOrderUsd": 0.4,
+    "dutyPct": 12.5,
+    "shipJpUsd": 7.6,
+    "shipToBuyerUsd": 4.5,
+    "clearanceUsd": 3.0,
+    "note": [
+      "PriceCharting 은 같은 카드의 eBay 체결 실적을 'Ungraded / Grade 7 / 8 / 9 / 9.5 / PSA 10' 으로 나눠 보여준다. 여기서는 감정품이 아닌 Ungraded 만 쓴다.",
+      "미국의 $800 소액 면세(Section 321)는 2025-08-29 부로 정지되었고 2026-06-24 부로 무기한 연장되었다(2027-07-01 폐지 예정). 일본산은 2026-07-24 부터 Section 301 톱업으로 관세 합계 12.5%가 적용되므로 계산에 넣었다.",
+      "eBay 트레이딩카드 수수료는 13.25%($7,500 이하) + 주문당 $0.40. 판매가는 PriceCharting Ungraded(실제 체결 기반)이라 '지금 그 값에 팔린다'는 뜻은 아니다.",
+      "유희왕 일본판(OCG)은 PriceCharting 커버리지가 없어 매칭에서 빠진다. 포켓몬·원피스 일본판만 다룬다."
+    ]
+  }
+}

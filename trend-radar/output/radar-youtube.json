@@ -1,0 +1,515 @@
+{
+ "generated_at": "2026-12-15T07:53:55.794457+09:00",
+ "elapsed_seconds": 112.2,
+ "criteria": {
+  "small_channel_max_subs": 50000,
+  "big_channel_max_subs": 500000,
+  "max_age_hours": 168,
+  "min_views": 500
+ },
+ "categories": {
+  "생활정보·지원금·절약": [
+   {
+    "title": "2027년 새로운 민생지원금 논의! 수급자 추가 지급부터 생계급여 영향까지 | 국민배당 | K보너스 | 기초생활수급자",
+    "url": "https://www.youtube.com/watch?v=OgPJlBfiAbY",
+    "channel": "행복더하기 TV",
+    "subscriber": 533,
+    "views": 7310,
+    "published": "6일 전",
+    "hours_ago": 144,
+    "duration": "9:26",
+    "views_per_sub": 13.71,
+    "views_per_hour": 50.8,
+    "score": 52.6,
+    "tier": "소형",
+    "category": "생활정보·지원금·절약"
+   },
+   {
+    "title": "(속보) 소상공인 350만원💰 라이브커머스 지원금 신청하세요🏆연말 추가 지원 공고 나왔습니다. 공문 설명! 이렇게 신청하세요!",
+    "url": "https://www.youtube.com/watch?v=7z9o5EtCpis",
+    "channel": "여의도 정보맨",
+    "subscriber": 339000,
+    "views": 47558,
+    "published": "5일 전",
+    "hours_ago": 120,
+    "duration": "10:13",
+    "views_per_sub": 0.14,
+    "views_per_hour": 396.3,
+    "score": 25.6,
+    "tier": "중형",
+    "category": "생활정보·지원금·절약"
+   },
+   {
+    "title": "프리랜서·노무제공자라면 주목! 놓치기 쉬운 정부 지원 혜택 알려드려요",
+    "url": "https://www.youtube.com/watch?v=ffYANd1zSn4",
+    "channel": "KTV 정책 K",
+    "subscriber": 205000,
+    "views": 6990,
+    "published": "6일 전",
+    "hours_ago": 144,
+    "duration": "3:02",
+    "views_per_sub": 0.03,
+    "views_per_hour": 48.5,
+    "score": 15.3,
+    "tier": "중형",
+    "category": "생활정보·지원금·절약"
+   }
+  ],
+  "은퇴·연금·재테크": [
+   {
+    "title": "노후 준비 잘한 사람의 공통점 1위, 70대가 \"요즘 가장 부럽더라\" | 아름다운 인생",
+    "url": "https://www.youtube.com/watch?v=TlyjFwL0-N0",
+    "channel": "고운빛인생",
+    "subscriber": 420,
+    "views": 35670,
+    "published": "1일 전",
+    "hours_ago": 24,
+    "duration": "9:54",
+    "views_per_sub": 84.93,
+    "views_per_hour": 1486.2,
+    "score": 91.7,
+    "tier": "소형",
+    "category": "은퇴·연금·재테크"
+   },
+   {
+    "title": "일본 노인들은 연금만으로 어떻게 버틸까? 한국 노인과 결정적으로 다른 10가지",
+    "url": "https://www.youtube.com/watch?v=3s-bgODzuS4",
+    "channel": "알리고",
+    "subscriber": 118,
+    "views": 54752,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "17:06",
+    "views_per_sub": 464.0,
+    "views_per_hour": 570.3,
+    "score": 82.1,
+    "tier": "소형",
+    "category": "은퇴·연금·재테크"
+   },
+   {
+    "title": "노후자금사연 월 450만원 연금 받는 전직 은행원 60대 부부도 무너지는 충격적인 현상황!",
+    "url": "https://www.youtube.com/watch?v=Zd4eutqMl94",
+    "channel": "세월의시나리오",
+    "subscriber": 1130,
+    "views": 34857,
+    "published": "5일 전",
+    "hours_ago": 120,
+    "duration": "55:22",
+    "views_per_sub": 30.85,
+    "views_per_hour": 290.5,
+    "score": 71.2,
+    "tier": "소형",
+    "category": "은퇴·연금·재테크"
+   },
+   {
+    "title": "\"IRP로 받았는데 늦었나?\" 55세 넘어 IRP로 받은 퇴직금 연금저축으로 옮겨 보니, '전액' 조건과 안 되는 계좌 | 30년 은행 지점장",
+    "url": "https://www.youtube.com/watch?v=gOCygbMxCMM",
+    "channel": "두번째명함 | 5060 현실 은퇴 자립 프로젝트",
+    "subscriber": 2800,
+    "views": 48588,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "20:56",
+    "views_per_sub": 17.35,
+    "views_per_hour": 506.1,
+    "score": 67.4,
+    "tier": "소형",
+    "category": "은퇴·연금·재테크"
+   },
+   {
+    "title": "은퇴한 60대, 실제 연금은 얼마 받을까? 63세·66세 부부·69세의 솔직한 노후 이야기",
+    "url": "https://www.youtube.com/watch?v=thP4E9sU_IM",
+    "channel": "인생도시락",
+    "subscriber": 1910,
+    "views": 30937,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "24:21",
+    "views_per_sub": 16.2,
+    "views_per_hour": 322.3,
+    "score": 65.0,
+    "tier": "소형",
+    "category": "은퇴·연금·재테크"
+   }
+  ],
+  "건강·시니어": [
+   {
+    "title": "땅콩, 제발 이렇게 드세요! 혈압·혈당 관리부터 혈관 건강까지 달라지는 놀라운 방법 | 건강에 좋은 음식",
+    "url": "https://www.youtube.com/watch?v=TNuTDLAUD0c",
+    "channel": "건강을 담은 식탁",
+    "subscriber": 1410,
+    "views": 94033,
+    "published": "3일 전",
+    "hours_ago": 72,
+    "duration": "24:34",
+    "views_per_sub": 66.69,
+    "views_per_hour": 1306.0,
+    "score": 86.9,
+    "tier": "소형",
+    "category": "건강·시니어"
+   },
+   {
+    "title": "아침 사과 그냥 먹지 마세요! 이렇게 먹으면 혈당 관리에 도움 되는 놀라운 방법 | 건강에 좋은 음식",
+    "url": "https://www.youtube.com/watch?v=H3ZJpFjjNnE",
+    "channel": "건강을 담은 식탁",
+    "subscriber": 1410,
+    "views": 77074,
+    "published": "5일 전",
+    "hours_ago": 120,
+    "duration": "24:25",
+    "views_per_sub": 54.66,
+    "views_per_hour": 642.3,
+    "score": 80.3,
+    "tier": "소형",
+    "category": "건강·시니어"
+   },
+   {
+    "title": "65세 이후 다리 힘이 약해진다면? 매일 집에서 하는 7가지 운동｜시니어 건강",
+    "url": "https://www.youtube.com/watch?v=De3HHcombwc",
+    "channel": "근육을 지키는 시간",
+    "subscriber": 1750,
+    "views": 37756,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "27:10",
+    "views_per_sub": 21.57,
+    "views_per_hour": 393.3,
+    "score": 69.5,
+    "tier": "소형",
+    "category": "건강·시니어"
+   },
+   {
+    "title": "겨울 무, 제발 이렇게 드세요! 밥보다 먼저 먹으면 혈당 관리에 도움 되는 놀라운 방법｜건강에 좋은 음식",
+    "url": "https://www.youtube.com/watch?v=pHvV1ZxJlGc",
+    "channel": "한 숟가락의 지혜",
+    "subscriber": 41,
+    "views": 862,
+    "published": "2일 전",
+    "hours_ago": 48,
+    "duration": "19:35",
+    "views_per_sub": 21.02,
+    "views_per_hour": 18.0,
+    "score": 63.6,
+    "tier": "소형",
+    "category": "건강·시니어"
+   },
+   {
+    "title": "아침 사과 그냥 먹지 마세요! 이렇게 먹으면 혈당 관리에 도움 되는 놀라운 방법  건강에",
+    "url": "https://www.youtube.com/watch?v=9w_5aMv6R64",
+    "channel": "한국 건강 비밀",
+    "subscriber": 36,
+    "views": 892,
+    "published": "3일 전",
+    "hours_ago": 72,
+    "duration": "24:25",
+    "views_per_sub": 24.78,
+    "views_per_hour": 12.4,
+    "score": 62.5,
+    "tier": "소형",
+    "category": "건강·시니어"
+   }
+  ],
+  "역사·미스터리": [
+   {
+    "title": "현대 기술로도 설명 안 된다... 세계에서 가장 미스터리한 고대 건축물 15선",
+    "url": "https://www.youtube.com/watch?v=WTGyI9TJd9c",
+    "channel": "미스터리 탐험",
+    "subscriber": 2840,
+    "views": 527225,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "27:09",
+    "views_per_sub": 185.64,
+    "views_per_hour": 5491.9,
+    "score": 89.5,
+    "tier": "소형",
+    "category": "역사·미스터리"
+   },
+   {
+    "title": "💤 잠 잘때 듣는｜중국역사 500년 대혼란, 춘추전국시대 총정리",
+    "url": "https://www.youtube.com/watch?v=nQeOM890U34",
+    "channel": "밤결담",
+    "subscriber": 341,
+    "views": 18259,
+    "published": "2일 전",
+    "hours_ago": 48,
+    "duration": "3:49:08",
+    "views_per_sub": 53.55,
+    "views_per_hour": 380.4,
+    "score": 85.1,
+    "tier": "소형",
+    "category": "역사·미스터리"
+   },
+   {
+    "title": "사기인가, 기적인가? 예수 부활 사건을 둘러싼 2,000년 역사 논쟁의 모든 것",
+    "url": "https://www.youtube.com/watch?v=SIVgBAsHjIw",
+    "channel": "역사와 종교",
+    "subscriber": 672,
+    "views": 42973,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "32:47",
+    "views_per_sub": 63.95,
+    "views_per_hour": 447.6,
+    "score": 81.3,
+    "tier": "소형",
+    "category": "역사·미스터리"
+   },
+   {
+    "title": "드라마 문무  정웅인이 연기한 김진주, 실제 기록 속 결말은 드라마보다 소름 돋습니다  삼국사기 미스터리",
+    "url": "https://www.youtube.com/watch?v=PJsdM4Dgq5E",
+    "channel": "세상 속 역사 이야기",
+    "subscriber": 178,
+    "views": 119933,
+    "published": "7일 전",
+    "hours_ago": 168,
+    "duration": "55:16",
+    "views_per_sub": 673.78,
+    "views_per_hour": 713.9,
+    "score": 76.4,
+    "tier": "소형",
+    "category": "역사·미스터리"
+   },
+   {
+    "title": "진시황릉은 왜 아직 닫혀 있을까? 수은과 병마용의 비밀 | 진시황릉 | 세계사",
+    "url": "https://www.youtube.com/watch?v=3ii3TgzqTWY",
+    "channel": "역사렌즈",
+    "subscriber": 5,
+    "views": 2313,
+    "published": "4일 전",
+    "hours_ago": 96,
+    "duration": "31:03",
+    "views_per_sub": 462.6,
+    "views_per_hour": 24.1,
+    "score": 71.9,
+    "tier": "소형",
+    "category": "역사·미스터리"
+   }
+  ],
+  "반려견·시츄": []
+ },
+ "shorts": {
+  "생활정보·지원금·절약": [
+   {
+    "video_id": "_f7J9q4-Gcg",
+    "title": "한국 한정 개꿀팁! 내년부터 그냥 주는 5가지",
+    "url": "https://www.youtube.com/shorts/_f7J9q4-Gcg",
+    "views": 220000,
+    "published": "",
+    "hours": 17,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "ago": "17시간 전"
+   },
+   {
+    "video_id": "Kek4Uf6d53E",
+    "title": "어르신들이 꼭 신청해야 하는 정부지원금 10가지! 몰라서 못 받으면 손해입니다#정부지원금 #65세이상 #노인복지혜택 #기초연금  #생계급여 #의료급여 #에너지바우처 #통신비감면",
+    "url": "https://www.youtube.com/shorts/Kek4Uf6d53E",
+    "views": 1207,
+    "published": "",
+    "hours": 96,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "생생건강",
+    "channel_id": "UCisXvpmu9-KnzY05ctZkrQg",
+    "ago": "4일 전"
+   }
+  ],
+  "은퇴·연금·재테크": [
+   {
+    "video_id": "QFQiKxTLtbU",
+    "title": "은퇴한 73세 前CEO가 친구 장례식을 더이상 안가는 이유는? #시니어 #노후준비",
+    "url": "https://www.youtube.com/shorts/QFQiKxTLtbU",
+    "views": 66202,
+    "published": "",
+    "hours": 48,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "아니모 인생기록관",
+    "channel_id": "UCQi6ZveFxKftWxiADk_o0BQ",
+    "ago": "2일 전"
+   },
+   {
+    "video_id": "Hzge3QDO6lY",
+    "title": "2026년 기초연금",
+    "url": "https://www.youtube.com/shorts/Hzge3QDO6lY",
+    "views": 49537,
+    "published": "",
+    "hours": 24,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "그시절 랭킹",
+    "channel_id": "UCPVuYVXniYPuL6dUDvk0FnA",
+    "ago": "1일 전"
+   }
+  ],
+  "건강·시니어": [
+   {
+    "video_id": "o0MAfXLLxiI",
+    "title": "돈 안 들이고 평생 건강 지키는 10가지 매일 습관  #시니어건강 #60대건강 #건강습관 #노후건강 #걷기운동 #전신순환 #근력운동 #생활습관",
+    "url": "https://www.youtube.com/shorts/o0MAfXLLxiI",
+    "views": 44659,
+    "published": "",
+    "hours": 23,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "인생 조언",
+    "channel_id": "UCdvy8zJAV-z2w55b1yYGQYA",
+    "ago": "23시간 전"
+   },
+   {
+    "video_id": "5aC-CB9bhP4",
+    "title": "100세 시대 뼈 건강 지키는 10가지 생활습관  #뼈건강 #생활습관 #건강정보 #중년건강 #시니어건강#식습관개선 #칼슘음식 #비타민D #건강관리 #60대건강",
+    "url": "https://www.youtube.com/shorts/5aC-CB9bhP4",
+    "views": 20119,
+    "published": "",
+    "hours": 48,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "인생 조언",
+    "channel_id": "UCdvy8zJAV-z2w55b1yYGQYA",
+    "ago": "2일 전"
+   }
+  ],
+  "역사·미스터리": [
+   {
+    "video_id": "w6SS4e2rhE0",
+    "title": "검은 바위를 긁자 드러난 60톤 쇳덩이의 정체",
+    "url": "https://www.youtube.com/shorts/w6SS4e2rhE0",
+    "views": 277030,
+    "published": "",
+    "hours": 24,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "이상한 기록",
+    "channel_id": "UCs4UDufo6-7tOZG9G0mGjPQ",
+    "ago": "1일 전"
+   },
+   {
+    "video_id": "MwFcGJ6fLno",
+    "title": "돌 캐던 농부가 찾아낸 204cm 여신상의 정체",
+    "url": "https://www.youtube.com/shorts/MwFcGJ6fLno",
+    "views": 59983,
+    "published": "",
+    "hours": 96,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "",
+    "channel": "이상한 기록",
+    "channel_id": "UCs4UDufo6-7tOZG9G0mGjPQ",
+    "ago": "4일 전"
+   }
+  ],
+  "반려견·시츄": [
+   {
+    "video_id": "gejtdRq4KSQ",
+    "title": "집에 강아지 데려오면 꼭 해야할 것",
+    "url": "https://www.youtube.com/shorts/gejtdRq4KSQ",
+    "views": 6769780,
+    "published": "",
+    "hours": 17520,
+    "duration": "shorts",
+    "seconds": 60,
+    "is_short": true,
+    "note": "최근 7일 내 없음 → 인기 쇼츠 참고",
+    "channel": "시은니야",
+    "channel_id": "UCxVaWNEWX2OKuQNeXfiwBPA",
+    "ago": "730일 전"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "source": "유튜브 검색 · 생활정보·지원금·절약",
+   "ok": true,
+   "items": 25,
+   "seconds": 3.84,
+   "detail": "25건(질의 3개, 실패 0)"
+  },
+  {
+   "source": "쇼츠 · 생활정보·지원금·절약",
+   "ok": true,
+   "items": 2,
+   "seconds": 1.23,
+   "detail": "쇼츠 40건 중 최근7일 2건"
+  },
+  {
+   "source": "유튜브 검색 · 은퇴·연금·재테크",
+   "ok": true,
+   "items": 60,
+   "seconds": 3.81,
+   "detail": "60건(질의 3개, 실패 0)"
+  },
+  {
+   "source": "쇼츠 · 은퇴·연금·재테크",
+   "ok": true,
+   "items": 9,
+   "seconds": 1.27,
+   "detail": "쇼츠 25건 중 최근7일 9건"
+  },
+  {
+   "source": "유튜브 검색 · 건강·시니어",
+   "ok": true,
+   "items": 60,
+   "seconds": 4.36,
+   "detail": "60건(질의 3개, 실패 0)"
+  },
+  {
+   "source": "쇼츠 · 건강·시니어",
+   "ok": true,
+   "items": 7,
+   "seconds": 1.42,
+   "detail": "쇼츠 25건 중 최근7일 7건"
+  },
+  {
+   "source": "유튜브 검색 · 역사·미스터리",
+   "ok": true,
+   "items": 52,
+   "seconds": 3.69,
+   "detail": "52건(질의 3개, 실패 0)"
+  },
+  {
+   "source": "쇼츠 · 역사·미스터리",
+   "ok": true,
+   "items": 9,
+   "seconds": 1.1,
+   "detail": "쇼츠 40건 중 최근7일 9건"
+  },
+  {
+   "source": "유튜브 검색 · 반려견·시츄",
+   "ok": true,
+   "items": 7,
+   "seconds": 3.4,
+   "detail": "7건(질의 3개, 실패 0)"
+  },
+  {
+   "source": "쇼츠 · 반려견·시츄",
+   "ok": true,
+   "items": 0,
+   "seconds": 1.04,
+   "detail": "쇼츠 30건 중 최근7일 0건"
+  },
+  {
+   "source": "구독자 수 조회",
+   "ok": true,
+   "items": 79,
+   "seconds": 0.0,
+   "detail": "호출 79회 · 고유 채널 79개"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07 08:41:47",
+  "results": [
+    {
+      "novel": "1253775",
+      "ep": 17,
+      "chars": 7300,
+      "problems": [
+        "분량 초과 7300자 > 6100자",
+        "금지어 '개인회생'",
+        "한자·중국어 섞임: 盡, 撑起, 名字, 名字的, 那我们"
+      ],
+      "path": "webnovel/1253775/ep017.md",
+      "models": [
+        "openai/gpt-oss-120b",
+        "qwen/qwen3.8-27b"
+      ],
+      "title": "이름으로 싸운다",
+      "seconds": 573
+    },
+    {
+      "novel": "1253781",
+      "error": "모든 모델 시도 실패: openai/gpt-oss-120b HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8kvevgveg4aay90n301f36z` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198533, Requested 2253. Please try again in 5m39.552s. Need more to"
+    },
+    {
+      "novel": "1253920",
+      "error": "모든 모델 시도 실패: openai/gpt-oss-120b HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8kvevgveg4aay90n301f36z` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198392, Requested 2073. Please try again in 3m20.88s. Need more tok"
+    },
+    {
+      "novel": "1254940",
+      "ep": 8,
+      "skipped": true,
+      "path": "/home/runner/work/pickle-automation/pickle-automation/webnovel/1254940/ep008.md"
+    },
+    {
+      "novel": "1254963",
+      "error": "모든 모델 시도 실패: openai/gpt-oss-120b HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8kvevgveg4aay90n301f36z` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198255, Requested 2415. Please try again in 4m49.44s. Need more tok"
+    }
+  ],
+  "failed": 3
+}
