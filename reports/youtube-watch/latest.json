@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-16T10:18:45+09:00",
+  "newCount": 2,
+  "newVideos": [
+    {
+      "video_id": "ApRPn-25t_0",
+      "title": "디노 AI 브라우저 이거 하나로 부업 종결 하세요 1편 블로그",
+      "published": "2026-12-15T13:39:40+00:00",
+      "url": "https://www.youtube.com/watch?v=ApRPn-25t_0",
+      "channel_id": "UC-ZoUZVfIsrlfd_Gaq5DBTg",
+      "channel_name": "디지털노마드"
+    },
+    {
+      "video_id": "OfIUzqR23O4",
+      "title": "북쪽에 머리 두고 자면 안 된다고요? 미국 풍수 글에선 왜 권하죠?",
+      "published": "2026-12-15T01:57:25+00:00",
+      "url": "https://www.youtube.com/shorts/OfIUzqR23O4",
+      "channel_id": "UC-ZoUZVfIsrlfd_Gaq5DBTg",
+      "channel_name": "디지털노마드"
+    }
+  ],
+  "failed": [],
+  "channels": {
+    "UC-ZoUZVfIsrlfd_Gaq5DBTg": {
+      "name": "디지털노마드",
+      "lastChecked": "2026-12-16T10:18:45+09:00"
+    }
+  }
+}
