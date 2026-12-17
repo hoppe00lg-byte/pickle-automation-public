@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-17T09:59:24+09:00",
+      "newCount": 1,
+      "videos": [
+        {
+          "video_id": "iN6jQk_sutc",
+          "title": "태양이 늙어갈 때, 지구의 마지막 세대는 어떤 하늘을 보게 될까? | 잠들기 전 우주 다큐",
+          "url": "https://www.youtube.com/watch?v=iN6jQk_sutc",
+          "published": "2026-12-16T15:09:51+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-16T10:18:45+09:00",
       "newCount": 2,
       "videos": [
