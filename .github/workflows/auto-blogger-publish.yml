@@ -53,8 +53,23 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check secrets
+        id: secrets
+        run: |
+          missing=""
+          for n in GROQ_API_KEY BLOGGER_CLIENT_ID BLOGGER_CLIENT_SECRET BLOGGER_REFRESH_TOKEN; do
+            if [ -z "${!n}" ]; then missing="$missing $n"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::notice::시크릿 미등록($missing ) — 이번 회차는 건너뜁니다. Settings → Secrets and variables → Actions 에 등록하면 다음 회차부터 정상 발행됩니다."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "시크릿 4종 확인 완료 (GROQ_API_KEY 길이 ${#GROQ_API_KEY})"
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout (site — 커버 이미지 호스팅, 선택)
-        if: ${{ env.SITE_REPO_TOKEN != '' }}
+        if: ${{ steps.secrets.outputs.ready == 'true' && env.SITE_REPO_TOKEN != '' }}
         uses: actions/checkout@v4
         with:
           repository: hoppe00lg-byte/hoppe00lg-byte.github.io
@@ -62,27 +77,24 @@ jobs:
           path: site
 
       - name: Set up Python
+        if: steps.secrets.outputs.ready == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Korean fonts + Pillow (커버 카드)
+        if: steps.secrets.outputs.ready == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-noto-cjk
           python3 -m pip install --quiet --disable-pip-version-check pillow
 
-      - name: Check secrets
-        run: |
-          for n in GROQ_API_KEY BLOGGER_CLIENT_ID BLOGGER_CLIENT_SECRET BLOGGER_REFRESH_TOKEN; do
-            if [ -z "${!n}" ]; then echo "::error::$n 시크릿이 없습니다(Settings → Secrets and variables → Actions)."; exit 1; fi
-          done
-          echo "시크릿 4종 확인 완료 (GROQ_API_KEY 길이 ${#GROQ_API_KEY})"
-
       - name: Show connected blogs
+        if: steps.secrets.outputs.ready == 'true'
         run: python3 scripts/auto_publish_blogger.py --list
 
       - name: Publish
+        if: steps.secrets.outputs.ready == 'true'
         run: |
           ARGS=""
           B="${{ github.event.inputs.blog }}"
@@ -93,7 +105,7 @@ jobs:
           python3 scripts/auto_publish_blogger.py ${ARGS}
 
       - name: Commit state / drafts
-        if: always()
+        if: always() && steps.secrets.outputs.ready == 'true'
         run: |
           git config user.name "pickle-blogger-bot"
           git config user.email "bot@insightbriefnews.com"
