@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T14:30:41+09:00",
+  "checkedAt": "2026-12-18T14:28:55+09:00",
   "days": 7,
   "queries": [
     "퀴즈 이벤트 상품권",
@@ -9,17 +9,7 @@
     "설문조사 참여 커피 상품권",
     "지자체 이벤트 응모 상품권"
   ],
-  "newCount": 1,
-  "items": [
-    {
-      "title": "[전북 임실군] 크리스마스 추첨 이벤트! 기부자 100명에게 모바일 상품권 1만원권 증정!",
-      "rawTitle": "[전북 임실군] 크리스마스 추첨 이벤트! 기부자 100명에게 모바일 상품권 1만원권 증정! - 고향사랑기부제 위기브",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oWHdTa21iU0VlbG9YVUdnQ2hoR2pfX0paQ1hVSmphNU9ZQXRXcU9hcmV6OGxtWnJZNktaRXFkMnlFNldFZTBIdXlubDlDdWptOWhnRE9ZOTJkUQ?oc=5",
-      "source": "고향사랑기부제 위기브",
-      "published": "Wed, 16 Dec 2026 05:18:42 GMT",
-      "query": "이벤트 응모 상품권 증정",
-      "score": 5
-    }
-  ],
+  "newCount": 0,
+  "items": [],
   "errors": []
 }
