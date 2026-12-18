@@ -2,6 +2,61 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-18T09:59:17+09:00",
+      "newCount": 7,
+      "videos": [
+        {
+          "video_id": "dBIprREvWMo",
+          "title": "AI로 블로그 쓰면 왜 다 저품질 걸릴까? 진짜 원인 2가지와 상위노출 공식 #shorts",
+          "url": "https://www.youtube.com/shorts/dBIprREvWMo",
+          "published": "2026-12-18T00:05:22+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "Bm43j4kZ2ZI",
+          "title": "AI는 더 빨라지는데 확인은 더 어려워집니다 | 전문가들이 특이점을 걱정하는 이유",
+          "url": "https://www.youtube.com/watch?v=Bm43j4kZ2ZI",
+          "published": "2026-12-17T22:57:10+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "6DKKB3j5b2g",
+          "title": "크레인 0대, 무게 300톤 고창 고인돌을 들어 올린 청동기 지렛대 공학",
+          "url": "https://www.youtube.com/shorts/6DKKB3j5b2g",
+          "published": "2026-12-17T15:18:57+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "G_aIVh9La6c",
+          "title": "기둥 없는 7,760톤 방패연 지붕, 상암 월드컵경기장은 어떻게 태풍을 버텨낼까?",
+          "url": "https://www.youtube.com/watch?v=G_aIVh9La6c",
+          "published": "2026-12-17T14:47:42+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "otD2yvUtysM",
+          "title": "디노 AI 브라우저 1개로 랭크매스 고득점 블로그·지식iN·스레드·사주까지",
+          "url": "https://www.youtube.com/watch?v=otD2yvUtysM",
+          "published": "2026-12-17T11:10:06+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "2V7V6qfrsqE",
+          "title": "피라미드는 정말 왕의 무덤이었을까? | 내부 구조와 장례 기록이 가리키는 것",
+          "url": "https://www.youtube.com/watch?v=2V7V6qfrsqE",
+          "published": "2026-12-17T10:12:03+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "HfUYG9-YR9g",
+          "title": "인생은 팔자쌤 처럼 디노와 콜라보 #팔자쌤사주연구소",
+          "url": "https://www.youtube.com/shorts/HfUYG9-YR9g",
+          "published": "2026-12-17T08:20:10+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-17T09:59:24+09:00",
       "newCount": 1,
       "videos": [
