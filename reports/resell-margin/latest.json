@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T06:27:19.233384+09:00",
+ "generated_at": "2026-12-19T08:21:59.236704+09:00",
  "fx": {
   "usd_krw": 1342.95,
   "jpy_krw": 8.3125,
@@ -37,9 +37,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 248,
+  "us": 250,
   "kr": 231,
-  "pairs": 15
+  "pairs": 16
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -131,6 +131,12 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
    "error": ""
   },
   {
@@ -354,12 +360,6 @@
    "http": 200,
    "objects": 10,
    "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
-   "error": ""
   }
  ],
  "items": [
@@ -493,6 +493,50 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": 15007,
    "roi_pct": 9.9,
+   "highlight": false
+  },
+  {
+   "sku": "HV5064-017",
+   "match": "model",
+   "kr_sku": "HV5064-014",
+   "name_us": "Nike P-6000",
+   "name_kr": "나이키 P-6000",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 57.97,
+   "us_full_price_usd": 95.0,
+   "kr_price_krw": 109000.0,
+   "us_url": "https://www.nike.com/us/t/HV5064-017",
+   "kr_url": "https://www.nike.com/kr/t/HV5064-014",
+   "domestic_basis": "Nike KR 동일모델(다른 색상)",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 57.97,
+   "currency": "USD",
+   "fx_rate": 1342.95,
+   "weight_kg": 1.2,
+   "buy_krw": 77851,
+   "card_fee_krw": 1168,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 268590,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 97519,
+   "domestic_price_krw": 109000,
+   "sell_price_krw": 109000,
+   "settlement_krw": 100550,
+   "sell_fee_krw": 5450,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": 3031,
+   "roi_pct": 3.1,
    "highlight": false
   },
   {
