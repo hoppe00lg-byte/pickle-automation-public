@@ -2,6 +2,33 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-19T09:58:50+09:00",
+      "newCount": 3,
+      "videos": [
+        {
+          "video_id": "-9788yt6vAs",
+          "title": "딸깍도 딸깍 나름! 아는만큼 보이는 자동화",
+          "url": "https://www.youtube.com/shorts/-9788yt6vAs",
+          "published": "2026-12-18T15:34:00+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "1ubBk1ZKKXk",
+          "title": "후버댐 콘크리트는 지금도 뜨거울까? 125년 걸릴 열을 어떻게 식혔을까?",
+          "url": "https://www.youtube.com/shorts/1ubBk1ZKKXk",
+          "published": "2026-12-18T09:24:46+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "G9QSRIRWWug",
+          "title": "인간 뇌가 죽음을 두려워하게 만든 3가지 생존 회로 — 공포를 삶의 연료로 바꾸는 심리 해법",
+          "url": "https://www.youtube.com/watch?v=G9QSRIRWWug",
+          "published": "2026-12-18T07:54:24+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-18T09:59:17+09:00",
       "newCount": 7,
       "videos": [
