@@ -2,6 +2,47 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-20T09:58:31+09:00",
+      "newCount": 5,
+      "videos": [
+        {
+          "video_id": "_jBTdJHCcSQ",
+          "title": "강원 산지에만 눈이 30cm 쌓이는 이유, 서쪽은 왜 비껴갈까요",
+          "url": "https://www.youtube.com/shorts/_jBTdJHCcSQ",
+          "published": "2026-12-19T16:37:46+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "dSmnNSmK-Tg",
+          "title": "발전기 4대에 100만 kW, 양양에서 밤에 물을 산 위로 올리는 까닭",
+          "url": "https://www.youtube.com/shorts/dSmnNSmK-Tg",
+          "published": "2026-12-19T12:41:20+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "tiZMqQjxr4Y",
+          "title": "바다가 밀려올 때만 전기를 만드는 발전소, 시화호는 왜 썰물에는 그냥 물을 버릴까요",
+          "url": "https://www.youtube.com/shorts/tiZMqQjxr4Y",
+          "published": "2026-12-19T12:22:40+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "FRauFxn6_2w",
+          "title": "철근 없이 2,000년 버틴 지붕, 로마 판테온의 소름 돋는 공학 설계 #shorts",
+          "url": "https://www.youtube.com/shorts/FRauFxn6_2w",
+          "published": "2026-12-19T11:43:20+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "HwWWVXmO9YU",
+          "title": "챗GPT 스카이 다이브 윈도우버전 출시 되었네요. 유튜브 영상과 블로그 글 써봣어요.",
+          "url": "https://www.youtube.com/watch?v=HwWWVXmO9YU",
+          "published": "2026-12-19T03:21:44+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-19T09:58:50+09:00",
       "newCount": 3,
       "videos": [
