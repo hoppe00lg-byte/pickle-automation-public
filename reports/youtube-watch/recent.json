@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-21T10:31:22+09:00",
+      "newCount": 1,
+      "videos": [
+        {
+          "video_id": "ujZWMkUraEw",
+          "title": "동업 절대 하지마세요. AI 에이전트 1인기업 하세요!",
+          "url": "https://www.youtube.com/watch?v=ujZWMkUraEw",
+          "published": "2026-12-20T16:32:31+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-20T09:58:31+09:00",
       "newCount": 5,
       "videos": [
