@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T14:48:15+09:00",
+  "checkedAt": "2026-12-22T14:36:56+09:00",
   "days": 7,
   "queries": [
     "퀴즈 이벤트 상품권",
@@ -9,10 +9,26 @@
     "설문조사 참여 커피 상품권",
     "지자체 이벤트 응모 상품권"
   ],
-  "newCount": 0,
-  "items": [],
-  "errors": [
-    "이벤트 응모 상품권 증정: HTTP Error 429: Too Many Requests",
-    "설문조사 참여 커피 상품권: HTTP Error 429: Too Many Requests"
-  ]
+  "newCount": 2,
+  "items": [
+    {
+      "title": "KB Pay 오늘의 퀴즈 정답 12월 22일, 선물은 KB Pay가 CU상품권 금액은?",
+      "rawTitle": "KB Pay 오늘의 퀴즈 정답 12월 22일, 선물은 KB Pay가 CU상품권 금액은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBya0dDNEstV2JONWI3b190bk1jS2pRS0FyekdKRTdXQUxnVjJFNTBLREstcmpGQ2NjcVpCR2ZfU2dyaE5mTW9fS3RTY3lvemZ3U1NHOFp3?oc=5",
+      "source": "위키트리",
+      "published": "Tue, 22 Dec 2026 01:50:00 GMT",
+      "query": "퀴즈 이벤트 상품권",
+      "score": 6
+    },
+    {
+      "title": "[전북 임실군] 임실愛 기부 이벤트! 기부 시 배달의민족 상품권 2만원권 추첨 증정",
+      "rawTitle": "[전북 임실군] 임실愛 기부 이벤트! 기부 시 배달의민족 상품권 2만원권 추첨 증정 - 고향사랑기부제 위기브",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JMlpRcDZ4OXRCMXZNcUxvbGU1b0VjYXduSkdRVjVOMVRET2lyNl9tWHdTYTlLc1otR25CU3U3aTI2UWkwRXdDSDVUY19VWk53bnd2bEFPbFJZdw?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "published": "Mon, 21 Dec 2026 01:55:48 GMT",
+      "query": "이벤트 응모 상품권 증정",
+      "score": 5
+    }
+  ],
+  "errors": []
 }
