@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-23T19:39:55+09:00",
+      "newCount": 1,
+      "videos": [
+        {
+          "video_id": "I9PQ5_33AcA",
+          "title": "대수면 이론 , 시니어는 그대로 — '탄광 속 카나리아'가 경고한 AI 격차",
+          "url": "https://www.youtube.com/watch?v=I9PQ5_33AcA",
+          "published": "2026-12-22T16:08:46+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-22T10:02:01+09:00",
       "newCount": 3,
       "videos": [
