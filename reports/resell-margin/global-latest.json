@@ -1,7 +1,7 @@
 {
  "kind": "global",
- "date": "2026-12-23",
- "generated_at": "2026-12-23T12:06:41.474325+09:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T08:41:14.938505+09:00",
  "fx": {
   "usd_krw": 1337.54,
   "jpy_krw": 8.2747,
@@ -872,7 +872,7 @@
    "scope": "overseas",
    "source": "www.nemoequipment.com",
    "http": 200,
-   "objects": 6,
+   "objects": 5,
    "error": ""
   },
   {
@@ -1977,7 +1977,7 @@
    "source": "www.endclothing.com",
    "http": 200,
    "objects": 10,
-   "error": ""
+   "error": "code_not_in_handle"
   },
   {
    "key": "si_l1s156100056",
