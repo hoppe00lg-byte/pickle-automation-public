@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T10:29:06.650746+09:00",
+ "generated_at": "2026-12-24T10:56:30.071592+09:00",
  "fx": {
   "usd_krw": 1338.19,
   "jpy_krw": 8.2699,
@@ -38,8 +38,8 @@
  },
  "counts": {
   "us": 248,
-  "kr": 221,
-  "pairs": 14
+  "kr": 228,
+  "pairs": 15
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -292,12 +292,6 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 3,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 0,
    "error": ""
   },
@@ -359,6 +353,12 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
    "error": ""
   }
  ],
@@ -889,6 +889,50 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": -14385,
    "roi_pct": -8.9,
+   "highlight": false
+  },
+  {
+   "sku": "IM2523-600",
+   "match": "exact",
+   "kr_sku": "IM2523-600",
+   "name_us": "Nike Blazy",
+   "name_kr": "나이키 블레이지",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 85.97,
+   "us_full_price_usd": 95.0,
+   "kr_price_krw": 129000.0,
+   "us_url": "https://www.nike.com/us/t/IM2523-600",
+   "kr_url": "https://www.nike.com/kr/t/IM2523-600",
+   "domestic_basis": "Nike KR 공식가",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 85.97,
+   "currency": "USD",
+   "fx_rate": 1338.19,
+   "weight_kg": 1.2,
+   "buy_krw": 115044,
+   "card_fee_krw": 1726,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 267638,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 135270,
+   "domestic_price_krw": 129000,
+   "sell_price_krw": 129000,
+   "settlement_krw": 119550,
+   "sell_fee_krw": 6450,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": -15720,
+   "roi_pct": -11.6,
    "highlight": false
   },
   {
