@@ -1,5 +1,5 @@
 {
-  "_readme": "해외직구(미국·일본) 품목 감시 목록. 여기에는 '무엇을 볼지'만 적는다 — 가격은 매 스캔마다 실제 조회한다. shop 은 해외 구매처(Shopify 공개 검색 / Brickset RRP), kr 은 국내 시세(에누리) 검색 조건. must 는 상품명에 반드시 있어야 하는 토큰(모델명 매칭), exclude 는 액세서리·다른 모델을 걸러내는 토큰.",
+  "_readme": "해외직구(미국·일본·유럽) 품목 감시 목록. 여기에는 '무엇을 볼지'만 적는다 — 가격은 매 스캔마다 실제 조회한다. shop 은 해외 구매처(Shopify 공개 검색 / Brickset RRP), kr 은 국내 시세(중고나라 web.joongna.com) 검색 조건. must 는 제목에 반드시 있어야 하는 토큰(모델명 매칭, '|' 로 다른 표기 허용), exclude 는 액세서리·다른 모델을 걸러내는 토큰. 2026-12-24: 에누리(403 차단) → 중고나라로 국내 시세 소스 교체.",
   "version": 3,
   "scan": {
     "kr_min_ratio": 0.35,
@@ -10,7 +10,15 @@
     "rrp_max_ratio": 1.6,
     "_rrp_max_ratio_note": "레고는 정가(RRP)만 조회되므로, 국내 등록가가 정가 환산액의 1.6배를 넘으면 단종·희소 프리미엄으로 보고 순위에서 뺀다.",
     "lux_max_ratio": 2.2,
-    "_lux_max_ratio_note": "명품·컨템은 이름으로 맞춘 품목이 있어, 국내 등록가가 해외가 환산액의 2.2배를 넘으면 다른 모델로 보고 뺀다."
+    "_lux_max_ratio_note": "명품·컨템은 이름으로 맞춘 품목이 있어, 국내 등록가가 해외가 환산액의 2.2배를 넘으면 다른 모델로 보고 뺀다.",
+    "kr_source": "web.joongna.com",
+    "_kr_source_note": "국내 시세 1순위 중고나라(2026-12-24). 모델명 일치 매물에서 삽니다·예약중·부속·가품을 빼고 중위값 이상치를 제거한 뒤 하위 25%(보수적)를 쓴다.",
+    "enuri_fallback": false,
+    "_enuri_fallback_note": "에누리는 2026-12-24 403 차단. true 로 켜면 중고나라 미매칭 품목의 마지막 보조로 부른다(기본 끔).",
+    "joongna_pages": 1,
+    "_joongna_pages_note": "중고나라 검색 페이지 수(한 페이지 50건). 최신순. 1이면 최근 50건 — 인기 품목도 통계에 충분하고 요청 수를 줄인다.",
+    "joongna_delay_sec": 5.0,
+    "_joongna_delay_note": "중고나라 요청 간격(초). CloudFront 가 짧은 간격의 반복 조회를 403 으로 막아 넉넉히 둔다(55초면 50건 → 1건당 5초). 403 이 한 번 나면 그 실행에서는 남은 중고나라 조회를 건너뛴다."
   },
   "items": [
     {
@@ -2650,6 +2658,1444 @@
         "q": "톰브라운 비니",
         "must": [
           "비니"
+        ]
+      }
+    },
+    {
+      "key": "sp_ti_single450",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 싱글 머그 450",
+      "name_en": "Snow Peak Ti-Single 450 Cup",
+      "model": "MG-143",
+      "origin": "US",
+      "weight_kg": 0.12,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "titanium single 450 cup",
+        "must": [
+          "Ti-Single 450"
+        ],
+        "exclude": [
+          "Anodized",
+          "HotLips",
+          "Lid",
+          "Stacking"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 티탄 싱글머그 450",
+        "must": [
+          "싱글머그|싱글 머그"
+        ],
+        "exclude": [
+          "더블",
+          "코르크",
+          "스티커"
+        ]
+      }
+    },
+    {
+      "key": "sp_ti_double450",
+      "cat": "camping",
+      "name_ko": "스노우피크 티타늄 더블 머그 450",
+      "name_en": "Snow Peak Ti-Double 450 Mug",
+      "model": "MG-153",
+      "origin": "US",
+      "weight_kg": 0.2,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "Ti-Double 450 Mug",
+        "must": [
+          "Ti-Double 450"
+        ],
+        "exclude": [
+          "Anodized",
+          "Set",
+          "Stacking"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 티탄 더블머그 450",
+        "must": [
+          "더블머그|더블 머그"
+        ],
+        "exclude": [
+          "싱글"
+        ]
+      }
+    },
+    {
+      "key": "sp_amenity_dome2",
+      "cat": "camping",
+      "name_ko": "스노우피크 아메니티 돔 2 텐트",
+      "name_en": "Snow Peak Amenity Dome 2",
+      "model": "SDE-002",
+      "origin": "US",
+      "weight_kg": 7.0,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "amenity dome 2",
+        "must": [
+          "Amenity Dome 2"
+        ],
+        "exclude": [
+          "Mat",
+          "Sheet"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 아메니티돔",
+        "must": [
+          "아메니티돔|어메니티돔"
+        ],
+        "exclude": [
+          "매트",
+          "시트"
+        ]
+      }
+    },
+    {
+      "key": "sp_landlock",
+      "cat": "camping",
+      "name_ko": "스노우피크 랜드락 텐트",
+      "name_en": "Snow Peak Land Lock Tent",
+      "model": "TP-671",
+      "origin": "US",
+      "weight_kg": 9.0,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.snowpeak.com",
+        "q": "land lock ivory",
+        "must": [
+          "Land Lock"
+        ],
+        "exclude": [
+          "Inner",
+          "Mat",
+          "Shield",
+          "Ground",
+          "T-Shirt",
+          "X"
+        ]
+      },
+      "kr": {
+        "q": "스노우피크 랜드락",
+        "must": [
+          "랜드락"
+        ],
+        "exclude": [
+          "프로",
+          "에어",
+          "매트",
+          "시트"
+        ]
+      }
+    },
+    {
+      "key": "helinox_tableone",
+      "cat": "camping",
+      "name_ko": "헬리녹스 테이블 원",
+      "name_en": "Helinox Table One",
+      "model": "Table One",
+      "origin": "US",
+      "weight_kg": 1.3,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.helinox.com",
+        "q": "table one",
+        "must": [
+          "Table One"
+        ],
+        "exclude": [
+          "Hard Top",
+          "Hardtop",
+          "Replacement",
+          "Silicone",
+          "Tactical",
+          "Zero"
+        ]
+      },
+      "kr": {
+        "q": "헬리녹스 테이블원",
+        "must": [
+          "테이블원|테이블 원"
+        ],
+        "exclude": [
+          "하드탑",
+          "호환",
+          "상판",
+          "콜라보",
+          "택티컬",
+          "슈프림",
+          "LMC"
+        ]
+      }
+    },
+    {
+      "key": "arcteryx_beta_gore",
+      "cat": "camping",
+      "name_ko": "아크테릭스 베타 고어텍스 자켓",
+      "name_en": "Arc'teryx Beta Gore-Tex Jacket",
+      "model": "X000010868-002291",
+      "origin": "UK",
+      "weight_kg": 0.5,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "arcteryx beta",
+        "must": [
+          "Beta",
+          "Gore-Tex"
+        ],
+        "exclude": [
+          "Beta SL",
+          "Beta AR",
+          "Insulated",
+          "Down",
+          "Skirt",
+          "Women"
+        ],
+        "code": "X000010868-002291",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "아크테릭스 베타 자켓",
+        "must": [
+          "아크테릭스",
+          "베타"
+        ],
+        "exclude": [
+          "인슐레이티드",
+          "구스",
+          "슬",
+          "에스엘",
+          "에이알",
+          "다운"
+        ]
+      }
+    },
+    {
+      "key": "arcteryx_atom_hoody",
+      "cat": "camping",
+      "name_ko": "아크테릭스 아톰 후디",
+      "name_en": "Arc'teryx Atom Hoody",
+      "model": "X000009452-002291",
+      "origin": "UK",
+      "weight_kg": 0.45,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "arcteryx atom",
+        "must": [
+          "Atom Hoody"
+        ],
+        "exclude": [
+          "Atom SL",
+          "Atom AR",
+          "Atom SV",
+          "Vest",
+          "Exclusive",
+          "Squamish",
+          "Toque",
+          "T-Shirt",
+          "Women"
+        ],
+        "code": "X000009452-002291",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "아크테릭스 아톰 후디",
+        "must": [
+          "아크테릭스",
+          "아톰",
+          "후디|후드"
+        ],
+        "exclude": [
+          "SL",
+          "AR",
+          "SV",
+          "베스트",
+          "조끼"
+        ]
+      }
+    },
+    {
+      "key": "sony_a7c2",
+      "cat": "camera",
+      "name_ko": "소니 A7C II 미러리스 카메라 (바디)",
+      "name_en": "Sony a7C II Mirrorless Camera (Black)",
+      "model": "ILCE-7CM2",
+      "origin": "US",
+      "weight_kg": 0.8,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.pictureline.com",
+        "q": "sony a7c ii mirrorless camera black",
+        "must": [
+          "a7C II",
+          "Black"
+        ],
+        "exclude": [
+          "Lens",
+          "28-60",
+          "Kit"
+        ]
+      },
+      "kr": {
+        "q": "소니 A7C2",
+        "must": [
+          "A7C2|A7C II"
+        ],
+        "exclude": [
+          "렌즈",
+          "세트",
+          "+",
+          "탐론",
+          "풀세트",
+          "확장그립",
+          "배터리",
+          "마운트"
+        ]
+      }
+    },
+    {
+      "key": "sony_fe35gm",
+      "cat": "camera",
+      "name_ko": "소니 FE 35mm F1.4 GM 렌즈",
+      "name_en": "Sony FE 35mm f1.4 GM Lens",
+      "model": "SEL35F14GM",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.pictureline.com",
+        "q": "sony fe 35mm f1.4 gm lens",
+        "must": [
+          "35mm f1.4 GM"
+        ],
+        "exclude": [
+          "Sigma",
+          "Leica",
+          "Canon"
+        ]
+      },
+      "kr": {
+        "q": "소니 FE 35mm F1.4 GM",
+        "must": [
+          "FE 35mm F1.4 GM|35.4GM|35.4 GM"
+        ],
+        "exclude": [
+          "14-35",
+          "아크레스트",
+          "+",
+          "A7C2",
+          "A7M3"
+        ]
+      }
+    },
+    {
+      "key": "sony_fe2470gm2",
+      "cat": "camera",
+      "name_ko": "소니 FE 24-70mm F2.8 GM II 렌즈",
+      "name_en": "Sony FE 24-70mm f2.8 GM II Lens",
+      "model": "SEL2470GM2",
+      "origin": "US",
+      "weight_kg": 0.9,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.pictureline.com",
+        "q": "sony fe 24-70mm f2.8 gm ii lens",
+        "must": [
+          "24-70mm",
+          "GM II"
+        ],
+        "exclude": [
+          "Canon",
+          "Sigma",
+          "Nikon"
+        ]
+      },
+      "kr": {
+        "q": "소니 24-70 GM2",
+        "must": [
+          "24-70",
+          "GM"
+        ],
+        "exclude": [
+          "A7C2",
+          "A7M3",
+          "A7IV",
+          "A7 IV",
+          "풀박",
+          "세트",
+          "+",
+          "일체"
+        ]
+      }
+    },
+    {
+      "key": "sony_fe50gm",
+      "cat": "camera",
+      "name_ko": "소니 FE 50mm F1.4 GM 렌즈",
+      "name_en": "Sony FE 50mm f1.4 GM Lens",
+      "model": "SEL50F14GM",
+      "origin": "US",
+      "weight_kg": 0.65,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.pictureline.com",
+        "q": "sony fe 50mm f1.4 gm lens",
+        "must": [
+          "50mm f1.4 GM"
+        ],
+        "exclude": [
+          "Sigma",
+          "Leica",
+          "Canon"
+        ]
+      },
+      "kr": {
+        "q": "소니 50.4 GM",
+        "must": [
+          "50.4GM|50MMF1.4GM|SEL50F14GM"
+        ],
+        "exclude": [
+          "1.2",
+          "A7M5",
+          "A7C2",
+          "+",
+          "세트"
+        ]
+      }
+    },
+    {
+      "key": "fuji_x100vi",
+      "cat": "camera",
+      "name_ko": "후지필름 X100VI",
+      "name_en": "Fujifilm X100VI",
+      "model": "X100VI",
+      "origin": "CA",
+      "weight_kg": 0.6,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.thecamerastore.com",
+        "q": "fujifilm x100vi camera",
+        "must": [
+          "X100VI"
+        ],
+        "exclude": [
+          "Case",
+          "Cage",
+          "Filter",
+          "Lens",
+          "Battery",
+          "Grip",
+          "SmallRig",
+          "Hand",
+          "PolarPro"
+        ]
+      },
+      "kr": {
+        "q": "후지필름 X100VI",
+        "must": [
+          "X100VI"
+        ],
+        "exclude": [
+          "케이스",
+          "필터",
+          "어댑터",
+          "그립",
+          "배터리"
+        ]
+      }
+    },
+    {
+      "key": "ricoh_gr3x_refurb",
+      "cat": "camera",
+      "name_ko": "리코 GR IIIx HDF (리퍼비시)",
+      "name_en": "Ricoh GR IIIx HDF Refurbished",
+      "model": "GR IIIx HDF",
+      "origin": "US",
+      "weight_kg": 0.35,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "us.ricoh-imaging.com",
+        "q": "GR IIIx HDF refurbished",
+        "must": [
+          "GR IIIX HDF",
+          "Refurbished"
+        ],
+        "exclude": [
+          "Case",
+          "Strap",
+          "Lens",
+          "Adapter",
+          "Cap"
+        ]
+      },
+      "kr": {
+        "q": "리코 GR3x",
+        "must": [
+          "GR3X|GR IIIX"
+        ],
+        "exclude": [
+          "HDF",
+          "어반",
+          "케이스",
+          "필터",
+          "어댑터"
+        ]
+      }
+    },
+    {
+      "key": "bushnell_tour_v6",
+      "cat": "golf",
+      "name_ko": "부쉬넬 투어 V6 거리측정기",
+      "name_en": "Bushnell Tour V6",
+      "model": "Tour V6",
+      "origin": "US",
+      "weight_kg": 0.4,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.bushnellgolf.com",
+        "q": "tour v6",
+        "must": [
+          "Tour V6"
+        ],
+        "exclude": [
+          "Shift",
+          "Replacement",
+          "Case",
+          "Battery",
+          "Eye Cup",
+          "Hybrid",
+          "V7"
+        ]
+      },
+      "kr": {
+        "q": "부쉬넬 투어 V6",
+        "must": [
+          "투어V6|투어 V6"
+        ],
+        "exclude": [
+          "시프트",
+          "쉬프트",
+          "V7",
+          "케이스"
+        ]
+      }
+    },
+    {
+      "key": "bushnell_pro_x3",
+      "cat": "golf",
+      "name_ko": "부쉬넬 프로 X3 거리측정기",
+      "name_en": "Bushnell Pro X3",
+      "model": "Pro X3",
+      "origin": "US",
+      "weight_kg": 0.45,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.bushnellgolf.com",
+        "q": "pro x3",
+        "must": [
+          "Pro X3"
+        ],
+        "exclude": [
+          "LINK",
+          "Replacement",
+          "Case",
+          "Battery",
+          "Eye Cup",
+          "Launch"
+        ]
+      },
+      "kr": {
+        "q": "부쉬넬 프로 X3",
+        "must": [
+          "프로X3|프로 X3|PRO X3"
+        ],
+        "exclude": [
+          "LINK",
+          "케이스",
+          "이어컵"
+        ]
+      }
+    },
+    {
+      "key": "titleist_gt3",
+      "cat": "golf",
+      "name_ko": "타이틀리스트 GT3 드라이버",
+      "name_en": "Titleist GT3 Driver",
+      "model": "GT3",
+      "origin": "US",
+      "weight_kg": 0.55,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.golfdiscount.com",
+        "q": "titleist gt3 driver",
+        "must": [
+          "GT3 Driver"
+        ],
+        "exclude": [
+          "Pre-Owned",
+          "Custom",
+          "GTS",
+          "GT2",
+          "GT4"
+        ]
+      },
+      "kr": {
+        "q": "타이틀리스트 GT3 드라이버",
+        "must": [
+          "타이틀리스트",
+          "GT3"
+        ],
+        "exclude": [
+          "헤드",
+          "유틸",
+          "페어웨이",
+          "커스텀"
+        ]
+      }
+    },
+    {
+      "key": "titleist_tsr3",
+      "cat": "golf",
+      "name_ko": "타이틀리스트 TSR3 드라이버",
+      "name_en": "Titleist TSR3 Driver",
+      "model": "TSR3",
+      "origin": "US",
+      "weight_kg": 0.55,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.golfdiscount.com",
+        "q": "titleist tsr3 driver",
+        "must": [
+          "TSR3 Driver"
+        ],
+        "exclude": [
+          "Pre-Owned",
+          "Custom",
+          "TSR1",
+          "TSR2",
+          "TSR4"
+        ]
+      },
+      "kr": {
+        "q": "타이틀리스트 TSR3",
+        "must": [
+          "타이틀리스트",
+          "TSR3"
+        ],
+        "exclude": [
+          "헤드",
+          "유틸",
+          "페어웨이",
+          "커스텀",
+          "TSR2",
+          "TSR1"
+        ]
+      }
+    },
+    {
+      "key": "scotty_newport2",
+      "cat": "golf",
+      "name_ko": "스카티 카메론 슈퍼 셀렉트 뉴포트 2 퍼터",
+      "name_en": "Scotty Cameron Super Select Newport 2 Putter",
+      "model": "Super Select Newport 2",
+      "origin": "US",
+      "weight_kg": 0.5,
+      "item_type": "default",
+      "shop": {
+        "type": "shopify",
+        "host": "www.golfdiscount.com",
+        "q": "scotty cameron super select newport 2",
+        "must": [
+          "Super Select Newport 2"
+        ],
+        "exclude": [
+          "Plus",
+          "Left",
+          "Long",
+          "2.5"
+        ]
+      },
+      "kr": {
+        "q": "스카티카메론 뉴포트2",
+        "must": [
+          "스카티",
+          "뉴포트2|뉴포트 2"
+        ],
+        "exclude": [
+          "테릴리움",
+          "T22",
+          "홀리데이",
+          "스튜디오",
+          "플러스"
+        ]
+      }
+    },
+    {
+      "key": "sony_wh1000xm6",
+      "cat": "electronics",
+      "name_ko": "소니 WH-1000XM6 무선 헤드폰",
+      "name_en": "Sony WH-1000XM6 Wireless Headphones",
+      "model": "WH-1000XM6",
+      "origin": "US",
+      "weight_kg": 0.3,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.audio46.com",
+        "q": "sony wh-1000xm6",
+        "must": [
+          "WH-1000XM6"
+        ],
+        "exclude": [
+          "Earpads",
+          "Cable",
+          "Open Box",
+          "Case",
+          "Cover"
+        ]
+      },
+      "kr": {
+        "q": "소니 WH-1000XM6",
+        "must": [
+          "WH1000XM6|WH-1000XM6"
+        ],
+        "exclude": [
+          "이어패드",
+          "케이블",
+          "케이스",
+          "커버"
+        ]
+      }
+    },
+    {
+      "key": "sony_wh1000xm5",
+      "cat": "electronics",
+      "name_ko": "소니 WH-1000XM5 무선 헤드폰",
+      "name_en": "Sony WH-1000XM5 Wireless Headphones",
+      "model": "WH-1000XM5",
+      "origin": "US",
+      "weight_kg": 0.25,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.headphones.com",
+        "q": "sony wh-1000xm6",
+        "must": [
+          "WH-1000XM5"
+        ],
+        "exclude": [
+          "WF-",
+          "Earpads",
+          "Cable",
+          "Case",
+          "Open Box"
+        ]
+      },
+      "kr": {
+        "q": "소니 WH-1000XM5",
+        "must": [
+          "WH1000XM5|WH-1000XM5"
+        ],
+        "exclude": [
+          "이어패드",
+          "케이블",
+          "케이스",
+          "WF"
+        ]
+      }
+    },
+    {
+      "key": "sennheiser_hd600",
+      "cat": "electronics",
+      "name_ko": "젠하이저 HD 600 유선 헤드폰",
+      "name_en": "Sennheiser HD 600 Headphones",
+      "model": "HD 600",
+      "origin": "US",
+      "weight_kg": 0.5,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.headphones.com",
+        "q": "sennheiser hd 600",
+        "must": [
+          "HD 600"
+        ],
+        "exclude": [
+          "Cable",
+          "Earpads",
+          "599",
+          "650",
+          "660"
+        ]
+      },
+      "kr": {
+        "q": "젠하이저 HD600",
+        "must": [
+          "HD600|HD 600"
+        ],
+        "exclude": [
+          "케이블",
+          "이어패드",
+          "앰프",
+          "HD650"
+        ]
+      }
+    },
+    {
+      "key": "sennheiser_hd660s2",
+      "cat": "electronics",
+      "name_ko": "젠하이저 HD 660S2 유선 헤드폰",
+      "name_en": "Sennheiser HD 660S2 Headphones",
+      "model": "HD 660S2",
+      "origin": "US",
+      "weight_kg": 0.5,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.headphones.com",
+        "q": "sennheiser hd 660s2",
+        "must": [
+          "HD 660S2"
+        ],
+        "exclude": [
+          "Cable",
+          "Earpads",
+          "600",
+          "650"
+        ]
+      },
+      "kr": {
+        "q": "젠하이저 HD660S2",
+        "must": [
+          "HD660S2|HD 660S2"
+        ],
+        "exclude": [
+          "케이블",
+          "이어패드",
+          "앰프"
+        ]
+      }
+    },
+    {
+      "key": "bose_qc_ultra2",
+      "cat": "electronics",
+      "name_ko": "보스 QuietComfort Ultra 2세대 헤드폰",
+      "name_en": "Bose QuietComfort Ultra 2nd Gen Headphones",
+      "model": "QuietComfort Ultra 2",
+      "origin": "US",
+      "weight_kg": 0.35,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.worldwidestereo.com",
+        "q": "bose quietcomfort ultra 2nd gen black",
+        "must": [
+          "QuietComfort Ultra",
+          "2nd Gen"
+        ],
+        "exclude": [
+          "Earbuds",
+          "Earphones",
+          "Case",
+          "Subwoofer",
+          "Soundbar",
+          "Lifestyle"
+        ]
+      },
+      "kr": {
+        "q": "보스 QC 울트라 2세대",
+        "must": [
+          "QC울트라|QC 울트라",
+          "2세대|울트라2"
+        ],
+        "exclude": [
+          "이어버드",
+          "이어폰",
+          "케이스",
+          "이어패드",
+          "알리"
+        ]
+      }
+    },
+    {
+      "key": "nintendo_switch2",
+      "cat": "electronics",
+      "name_ko": "닌텐도 스위치 2 본체",
+      "name_en": "Nintendo Switch 2 Console",
+      "model": "Switch 2",
+      "origin": "UK",
+      "weight_kg": 1.5,
+      "item_type": "electronics",
+      "shop": {
+        "type": "shopify",
+        "host": "www.thegamecollection.net",
+        "q": "nintendo switch 2 console",
+        "must": [
+          "Switch 2 Console"
+        ],
+        "exclude": [
+          "Bundle",
+          "Zelda",
+          "Duskbloods",
+          "Pokemon",
+          "Case",
+          "Screen",
+          "Sports",
+          "Ocarina",
+          "Mario",
+          "Hyrule",
+          "Xenoblade",
+          "Stellar",
+          "Indiana",
+          "Elder",
+          "Dusk",
+          "Switch Sports"
+        ]
+      },
+      "kr": {
+        "q": "닌텐도 스위치2",
+        "must": [
+          "스위치2|스위치 2"
+        ],
+        "exclude": [
+          "게임",
+          "타이틀",
+          "칩",
+          "케이스",
+          "독",
+          "프로콘",
+          "컨트롤러",
+          "세트",
+          "할로우"
+        ]
+      }
+    },
+    {
+      "key": "mk_fox_sweatshirt",
+      "cat": "lux",
+      "name_ko": "메종키츠네 폭스헤드 스웨트셔츠",
+      "name_en": "Maison Kitsuné Fox-Head Cotton Sweatshirt",
+      "model": "Fox Head Sweatshirt",
+      "origin": "US",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify",
+        "host": "www.italist.com",
+        "q": "maison kitsune fox head sweatshirt",
+        "must": [
+          "Kitsun",
+          "Fox",
+          "Sweatshirt"
+        ],
+        "exclude": [
+          "Zip",
+          "Hoodie",
+          "Cardigan",
+          "Sweater",
+          "Polo",
+          "Socks",
+          "Cap"
+        ]
+      },
+      "kr": {
+        "q": "메종키츠네 폭스 맨투맨",
+        "must": [
+          "메종키츠네",
+          "폭스"
+        ],
+        "exclude": [
+          "후드",
+          "가디건",
+          "니트",
+          "반팔",
+          "티셔츠",
+          "자켓",
+          "패딩",
+          "조끼",
+          "바지",
+          "에코백",
+          "볼캡",
+          "양말"
+        ]
+      }
+    },
+    {
+      "key": "mk_fox_cardigan",
+      "cat": "lux",
+      "name_ko": "메종키츠네 폭스헤드 울 가디건",
+      "name_en": "Maison Kitsuné Fox-Head Wool Cardigan",
+      "model": "Fox Head Wool Cardigan",
+      "origin": "US",
+      "weight_kg": 0.6,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify",
+        "host": "www.italist.com",
+        "q": "maison kitsune fox head cardigan",
+        "must": [
+          "Fox",
+          "Cardigan"
+        ],
+        "exclude": [
+          "Cotton",
+          "Sweatshirt",
+          "Sweater",
+          "T-Shirt",
+          "Polo"
+        ]
+      },
+      "kr": {
+        "q": "메종키츠네 폭스 가디건",
+        "must": [
+          "메종키츠네",
+          "폭스",
+          "가디건"
+        ],
+        "exclude": [
+          "후드",
+          "니트",
+          "반팔",
+          "티셔츠",
+          "조끼"
+        ]
+      }
+    },
+    {
+      "key": "stussy_8ball_hoodie",
+      "cat": "lux",
+      "name_ko": "스투시 8볼 후디",
+      "name_en": "Stüssy 8 Ball Hoodie",
+      "model": "8 BALL HOODIE",
+      "origin": "US",
+      "weight_kg": 0.8,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify",
+        "host": "www.stussy.com",
+        "q": "8 ball hoodie",
+        "must": [
+          "8 BALL HOODIE"
+        ],
+        "exclude": [
+          "ZIP",
+          "TEE",
+          "KIDS"
+        ]
+      },
+      "kr": {
+        "q": "스투시 8볼 후드",
+        "must": [
+          "스투시",
+          "8볼",
+          "후드"
+        ],
+        "exclude": [
+          "집업",
+          "후드집",
+          "티",
+          "맨투맨"
+        ]
+      }
+    },
+    {
+      "key": "stussy_8ball_tee",
+      "cat": "lux",
+      "name_ko": "스투시 8볼 티셔츠",
+      "name_en": "Stüssy 8 Ball Tee",
+      "model": "8 BALL TEE",
+      "origin": "US",
+      "weight_kg": 0.25,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify",
+        "host": "www.stussy.com",
+        "q": "8 ball tee",
+        "must": [
+          "8 BALL TEE"
+        ],
+        "exclude": [
+          "LONG",
+          "KIDS"
+        ]
+      },
+      "kr": {
+        "q": "스투시 8볼 티",
+        "must": [
+          "스투시",
+          "8볼"
+        ],
+        "exclude": [
+          "후드",
+          "집업",
+          "맨투맨",
+          "롱"
+        ]
+      }
+    },
+    {
+      "key": "cdg_play_heart_tee",
+      "cat": "lux",
+      "name_ko": "꼼데가르송 플레이 하트 로고 티셔츠",
+      "name_en": "Comme des Garçons Play Heart Logo T-Shirt",
+      "model": "AX-T070-051-1",
+      "origin": "UK",
+      "weight_kg": 0.25,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "comme des garcons play heart logo t shirt",
+        "must": [
+          "Play",
+          "Heart Logo"
+        ],
+        "exclude": [
+          "Long",
+          "Double",
+          "Basic",
+          "Red Heart",
+          "Hoodie",
+          "Sweatshirt",
+          "Cardigan"
+        ],
+        "code": "AX-T070-051-1",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "꼼데가르송 플레이 반팔",
+        "must": [
+          "꼼데가르송",
+          "플레이"
+        ],
+        "exclude": [
+          "가방",
+          "카드지갑",
+          "키링",
+          "신발",
+          "맨투맨",
+          "후드",
+          "가디건"
+        ]
+      }
+    },
+    {
+      "key": "cdg_play_red_heart_tee",
+      "cat": "lux",
+      "name_ko": "꼼데가르송 플레이 레드 하트 티셔츠",
+      "name_en": "Comme des Garçons Play Red Heart T-Shirt",
+      "model": "AX-T106-051-3",
+      "origin": "UK",
+      "weight_kg": 0.25,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "comme des garcons play red heart t shirt",
+        "must": [
+          "Play",
+          "Red Heart"
+        ],
+        "exclude": [
+          "Long",
+          "Double",
+          "Basic",
+          "Hoodie",
+          "Sweatshirt",
+          "Cardigan"
+        ],
+        "code": "AX-T106-051-3",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "꼼데가르송 플레이 반팔",
+        "must": [
+          "꼼데가르송",
+          "플레이"
+        ],
+        "exclude": [
+          "가방",
+          "카드지갑",
+          "키링",
+          "신발",
+          "맨투맨",
+          "후드",
+          "가디건"
+        ]
+      }
+    },
+    {
+      "key": "cdg_play_double_heart_tee",
+      "cat": "lux",
+      "name_ko": "꼼데가르송 플레이 더블 하트 티셔츠",
+      "name_en": "Comme des Garçons Play Double Heart T-Shirt",
+      "model": "P1T116-1",
+      "origin": "UK",
+      "weight_kg": 0.25,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "comme des garcons play double heart logo t shirt",
+        "must": [
+          "Play",
+          "Double Heart"
+        ],
+        "exclude": [
+          "Long",
+          "Basic",
+          "Hoodie",
+          "Sweatshirt",
+          "Cardigan"
+        ],
+        "code": "P1T116-1",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "꼼데가르송 플레이 반팔",
+        "must": [
+          "꼼데가르송",
+          "플레이"
+        ],
+        "exclude": [
+          "가방",
+          "카드지갑",
+          "키링",
+          "신발",
+          "맨투맨",
+          "후드",
+          "가디건"
+        ]
+      }
+    },
+    {
+      "key": "ourlegacy_base_sweatshirt",
+      "cat": "lux",
+      "name_ko": "아워레가시 베이스 스웨트셔츠",
+      "name_en": "Our Legacy Base Sweatshirt",
+      "model": "M2266BG",
+      "origin": "UK",
+      "weight_kg": 0.7,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "our legacy base sweatshirt",
+        "must": [
+          "Our Legacy",
+          "Base Sweatshirt"
+        ],
+        "exclude": [
+          "Zip",
+          "Hood"
+        ],
+        "code": "M2266BG",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "아워레가시 맨투맨",
+        "must": [
+          "아워레가시"
+        ],
+        "exclude": [
+          "후드",
+          "자켓",
+          "가디건",
+          "자켓",
+          "셔츠",
+          "팬츠",
+          "데님",
+          "가방",
+          "신발",
+          "모자"
+        ]
+      }
+    },
+    {
+      "key": "ourlegacy_every_check_shirt",
+      "cat": "lux",
+      "name_ko": "아워레가시 에브리 체크 셔츠",
+      "name_en": "Our Legacy Every Check Shirt",
+      "model": "M2262ESC-SCV",
+      "origin": "UK",
+      "weight_kg": 0.35,
+      "item_type": "apparel",
+      "shop": {
+        "type": "shopify_style",
+        "host": "www.endclothing.com",
+        "q": "our legacy every check shirt",
+        "must": [
+          "Our Legacy",
+          "Every Check Shirt"
+        ],
+        "exclude": [
+          "Box",
+          "Black"
+        ],
+        "code": "M2262ESC-SCV",
+        "vat_pct": 20
+      },
+      "kr": {
+        "q": "아워레가시 체크 셔츠",
+        "must": [
+          "아워레가시",
+          "체크"
+        ],
+        "exclude": [
+          "자켓",
+          "후드",
+          "맨투맨",
+          "가디건",
+          "팬츠",
+          "데님",
+          "가방",
+          "신발",
+          "모자"
+        ]
+      }
+    },
+    {
+      "key": "lego_10294",
+      "cat": "lego",
+      "name_ko": "레고 크리에이터 타이타닉",
+      "name_en": "LEGO Creator Expert Titanic",
+      "model": "10294",
+      "origin": "US",
+      "weight_kg": 8.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10294-1"
+      },
+      "kr": {
+        "q": "레고 10294",
+        "must": [
+          "10294"
+        ]
+      }
+    },
+    {
+      "key": "lego_10316",
+      "cat": "lego",
+      "name_ko": "레고 아이콘 반지의 제왕 리벤델",
+      "name_en": "LEGO Icons The Lord of the Rings: Rivendell",
+      "model": "10316",
+      "origin": "US",
+      "weight_kg": 6.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "10316-1"
+      },
+      "kr": {
+        "q": "레고 10316",
+        "must": [
+          "10316"
+        ]
+      }
+    },
+    {
+      "key": "lego_75355",
+      "cat": "lego",
+      "name_ko": "레고 스타워즈 UCS X-윙",
+      "name_en": "LEGO Star Wars UCS X-wing Starfighter",
+      "model": "75355",
+      "origin": "US",
+      "weight_kg": 4.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "75355-1"
+      },
+      "kr": {
+        "q": "레고 75355",
+        "must": [
+          "75355"
+        ]
+      }
+    },
+    {
+      "key": "lego_75252",
+      "cat": "lego",
+      "name_ko": "레고 스타워즈 UCS 임페리얼 스타 디스트로이어",
+      "name_en": "LEGO Star Wars UCS Imperial Star Destroyer",
+      "model": "75252",
+      "origin": "US",
+      "weight_kg": 8.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "75252-1"
+      },
+      "kr": {
+        "q": "레고 75252",
+        "must": [
+          "75252"
+        ]
+      }
+    },
+    {
+      "key": "lego_75290",
+      "cat": "lego",
+      "name_ko": "레고 스타워즈 모스 아이슬리 캔티나",
+      "name_en": "LEGO Star Wars Mos Eisley Cantina",
+      "model": "75290",
+      "origin": "US",
+      "weight_kg": 4.5,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "75290-1"
+      },
+      "kr": {
+        "q": "레고 75290",
+        "must": [
+          "75290"
+        ]
+      }
+    },
+    {
+      "key": "lego_21333",
+      "cat": "lego",
+      "name_ko": "레고 아이디어 빈센트 반 고흐 별이 빛나는 밤",
+      "name_en": "LEGO Ideas Vincent van Gogh - The Starry Night",
+      "model": "21333",
+      "origin": "US",
+      "weight_kg": 4.0,
+      "item_type": "default",
+      "shop": {
+        "type": "brickset",
+        "set": "21333-1"
+      },
+      "kr": {
+        "q": "레고 21333",
+        "must": [
+          "21333"
         ]
       }
     }

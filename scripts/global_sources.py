@@ -27,13 +27,18 @@ global_sources.py — 해외직구 품목 시세 수집기
   · 카드러쉬(일본)            www.cardrush-pokemon.jp · www.cardrush-op.jp · www.cardrush.jp
                               — 기념카드(포켓몬·원피스·유희왕)는 cards_scanner 담당
 
-국내(판매) 쪽
-  · 에누리 가격비교           www.enuri.com  — 검색 결과에 상품명(modelNo·모델명)·최저가·상품 URL 이
-    JSON 으로 들어 있다. 다나와(차단)·네이버 쇼핑(418)·쿠팡/11번가/G마켓(403·520)이 모두 막힌
-    해외 IP에서도 200 으로 응답하는 유일한 범용 가격비교 소스다. 명품·컨템포러리도 브랜드명+품번으로
-    검색하면 스타일 코드가 상품명에 박힌 매물이 나온다(예: '아미 HKC361', '몽클레르 1A536').
+국내(판매) 쪽 — 2026-12-24 에누리(403 차단)에서 중고나라로 교체
+  · 중고나라(1순위)          web.joongna.com — 검색 결과 HTML 의 RSC 페이로드에 매물 JSON
+    (seq·title·price·sortDate·state)이 그대로 들어 있다. 제목에 모델명(must)이 맞는 매물만
+    골라 삽니다·예약중·부속품·케이스·가품 문구를 걸러내고, 중위값 기준 이상치를 뺀 뒤
+    **하위 25%(보수적)** 를 국내 시세로 쓴다. 매물이 3건 이하면 중위값(낮은 쪽)을 쓴다.
+  · 에누리 가격비교(비활성)   www.enuri.com  — 2026-12-23 이후 GitHub Actions(해외 IP)와
+    국내 모두 403 이라 기본 경로에서 뺐다. global_config.json scan.enuri_fallback=true 일 때만
+    중고나라 미매칭 품목의 마지막 보조로 부른다.
+  · 번개장터(미사용)          m.bunjang.co.kr — 웹은 200 이지만 검색 데이터는
+    api.bunjang.co.kr/api/search/v8/web/search 로 오고, 이 API 는 CloudFront 403 이다.
 
-쓰지 않는 소스(실측에서 막힘): 다나와(안내 페이지만), 네이버 쇼핑(418), 쿠팡·G마켓·SSG(403),
+쓰지 않는 소스(실측에서 막힘): 다나와(403), 네이버 쇼핑(418), 쿠팡·G마켓·SSG(403),
 11번가(520), KREAM(500), 아마존 US/JP(로봇 차단), 라쿠텐·야후쇼핑(차단), LEGO 공식몰(403),
 요도바시·비카메라(연결 실패), 하비서치·아미아미(403). 명품 쪽은 코치·랄프로렌·마이클코어스·
 몽클레르·스톤아일랜드·질샌더·24S·루이비아로마·미스터포터·파페치(403), 토리버치·아크네·SSENSE·
@@ -52,6 +57,8 @@ from resell_sources import fetch
 UA_HOSTS_CACHE: dict[str, str] = {}
 _CATALOG_CACHE: dict[str, list[dict]] = {}
 _LAST_CALL: dict[str, float] = {}
+JOONGNA_MIN_INTERVAL = 2.0      # 중고나라 요청 간격(초) — global_scanner 가 설정값으로 덮어쓴다
+JOONGNA_BLOCKED = False         # 403 이 한 번 나면 이 실행에서는 더 치지 않는다(벽에 더 맞지 않게)
 
 
 def _pace(host: str, min_interval: float = 1.2) -> None:
@@ -72,8 +79,13 @@ def norm(s: str) -> str:
 
 
 def _has_all(text: str, tokens: list[str]) -> bool:
+    """tokens 의 모든 항목이 맞아야 한다. 토큰 안의 '|' 는 같은 뜻의 다른 표기(예: '아메니티돔|어메니티돔')."""
     t = norm(text)
-    return all(norm(tok) and norm(tok) in t for tok in tokens if tok)
+    for tok in tokens:
+        alts = [norm(a) for a in str(tok).split("|") if norm(a)]
+        if alts and not any(a in t for a in alts):
+            return False
+    return True
 
 
 def _has_none(text: str, tokens: list[str]) -> bool:
@@ -357,7 +369,132 @@ def brickset_rrp(set_no: str) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# 에누리 가격비교 — 국내 최저가
+# 중고나라 (web.joongna.com) — 국내 중고 시세 (2026-12-24 추가, 1순위)
+# ---------------------------------------------------------------------------
+JOONGNA_BASE = "https://web.joongna.com"
+JOONGNA_HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Referer": "https://web.joongna.com/",
+}
+# 시세 산출에서 뺄 매물 — 삽니다/구합니다 글, 예약중, 부속·가품·레플리카
+_JOONGNA_JUNK = ("삽니다", "삽니", "삽니다", "구합니다", "구해요", "구해봅니다", "매입", "대여", "렌탈",
+                 "위탁", "예약중", "레플", "레플리카", "미러급", "이미테이션", "짝퉁", "가품")
+
+_RSC_CHUNK_RE = re.compile(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', re.S)
+
+
+def _joongna_payload(html_text: str) -> dict | None:
+    """중고나라 검색 HTML 의 RSC 페이로드에서 totalSize·items 가 든 객체를 뽑는다."""
+    for chunk in _RSC_CHUNK_RE.findall(html_text):
+        try:
+            text = json.loads('"' + chunk + '"')
+        except Exception:
+            continue
+        idx = text.find('"totalSize"')
+        if idx < 0:
+            continue
+        start = text.rfind("{", 0, idx)
+        dec = json.JSONDecoder()
+        while start >= 0:
+            try:
+                obj, _ = dec.raw_decode(text[start:])
+                if isinstance(obj, dict) and isinstance(obj.get("items"), list):
+                    return obj
+            except Exception:
+                pass
+            start = text.rfind("{", 0, start)
+    return None
+
+
+def joongna_search(query: str, pages: int = 1, sort: str = "RECENT_SORT",
+                   min_interval: float | None = None) -> dict:
+    """중고나라 웹 검색. → {"items": [{seq, name, price, state, date, url}], "status"}
+
+    검색 페이지에 박힌 RSC 페이로드(매물 최대 50건/페이지)를 그대로 읽는다.
+    sort=RECENT_SORT 로 최신 매물부터 받고, 50건이 꽉 차면 다음 페이지를 한 번 더 본다.
+    403(CloudFront 차단)이 나면 이 실행에서는 남은 조회를 건넌다.
+    """
+    global JOONGNA_BLOCKED
+    items: list[dict] = []
+    seen: set = set()
+    status = {"source": "web.joongna.com", "http": 0, "objects": 0, "error": ""}
+    if JOONGNA_BLOCKED:
+        return {"items": items, "status": {**status, "http": 403, "error": "skipped_after_403"}}
+    for page in range(1, max(1, pages) + 1):
+        url = f"{JOONGNA_BASE}/search/{urllib.parse.quote(query)}"
+        params: dict = {}
+        if sort:
+            params["sort"] = sort
+        if page > 1:
+            params["page"] = page
+        if params:
+            url += "?" + urllib.parse.urlencode(params)
+        _pace("web.joongna.com", min_interval if min_interval is not None else JOONGNA_MIN_INTERVAL)
+        r = fetch(url, timeout=30, headers=JOONGNA_HEADERS)
+        status["http"] = r["code"] or status["http"]
+        if r["code"] != 200:
+            status["error"] = (r["error"] or f"http={r['code']}")[:80]
+            if r["code"] == 403:
+                JOONGNA_BLOCKED = True
+            break
+        obj = _joongna_payload(r["text"])
+        if not obj:
+            status["error"] = status["error"] or f"payload_not_found bytes={r['bytes']}"
+            break
+        got = obj.get("items") or []
+        for it in got:
+            seq = it.get("seq")
+            if not seq or seq in seen:
+                continue
+            seen.add(seq)
+            price = int(it.get("price") or 0)
+            title = re.sub(r"\s+", " ", html.unescape(str(it.get("title") or ""))).strip()
+            items.append({
+                "seq": seq, "name": title, "price": price, "state": it.get("state"),
+                "date": str(it.get("sortDate") or ""), "url": f"{JOONGNA_BASE}/product/{seq}",
+            })
+        if len(got) < 50:      # 한 페이지가 덜 찼으면 마지막 페이지다
+            break
+    status["objects"] = len(items)
+    return {"items": items, "status": status}
+
+
+def joongna_best(query: str, must: list[str], exclude: list[str] | None = None,
+                 pages: int = 1, min_interval: float | None = None) -> dict:
+    """모델명이 일치하는 중고나라 매물의 보수적 국내 시세.
+
+    · must 토큰이 모두 제목에 들어간 매물만 채택(토큰 안 '|' 는 다른 표기)
+    · 액세서리(필름·케이스·호환…)·삽니다/구합니다·예약중·가품·레플리카 제외
+    · 중위값의 1/5 미만·3배 초과 이상치(광고성 777원·부품가·번들 등)를 뺀다
+    · 매물이 4건 이상이면 **하위 25%**, 3건 이하면 중위값(낮은 쪽)을 국내 시세로 쓴다
+      (중고나라 등록가는 호가라 실제 체결가는 더 낮을 수 있어 보수적으로 본다)
+    """
+    res = joongna_search(query, pages=pages, min_interval=min_interval)
+    exclude = list(exclude or []) + list(ACCESSORY_WORDS) + list(_JOONGNA_JUNK)
+    hits = [it for it in res["items"]
+            if it["price"] > 0 and _has_all(it["name"], must) and _has_none(it["name"], exclude)]
+    out = {"found": False, "price": 0, "median": 0, "p25": 0, "name": "", "url": "",
+           "n": 0, "min": 0, "max": 0, "total": res["status"]["objects"], "status": res["status"]}
+    if not hits:
+        return out
+    prices = sorted(it["price"] for it in hits)
+    med_all = prices[len(prices) // 2]
+    kept = [it for it in hits if med_all * 0.2 <= it["price"] <= med_all * 3.0] or hits
+    kept.sort(key=lambda x: x["price"])
+    n = len(kept)
+    p25_idx = (n - 1) // 4
+    med_idx = (n - 1) // 2
+    pick = kept[p25_idx] if n >= 4 else kept[med_idx]
+    out.update({
+        "found": True, "price": pick["price"], "median": kept[med_idx]["price"],
+        "p25": kept[p25_idx]["price"], "name": pick["name"], "url": pick["url"],
+        "n": n, "min": kept[0]["price"], "max": kept[-1]["price"],
+    })
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 에누리 가격비교 — 국내 최저가 (2026-12-24 부터 403 차단, fallback 전용)
 # ---------------------------------------------------------------------------
 _ENURI_PAT = re.compile(
     r'\\"link\\":\\"/catalog/(\d+)\\",\\"name\\":\\"(.*?)\\",\\"condiName\\":\\"(.*?)\\",'
@@ -430,4 +567,4 @@ if __name__ == "__main__":  # 손으로 한 품목 확인
     must = (sys.argv[3].split(",") if len(sys.argv) > 3 else [])
     print(json.dumps(shopify_search(sys.argv[1], sys.argv[2], must), ensure_ascii=False, indent=1))
     time.sleep(0.5)
-    print(json.dumps(enuri_best(sys.argv[2], must), ensure_ascii=False, indent=1))
+    print(json.dumps(joongna_best(sys.argv[2], must), ensure_ascii=False, indent=1))
