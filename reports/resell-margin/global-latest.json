@@ -1,16 +1,16 @@
 {
  "kind": "global",
  "date": "2026-12-24",
- "generated_at": "2026-12-24T08:41:14.938505+09:00",
+ "generated_at": "2026-12-24T10:30:44.570166+09:00",
  "fx": {
-  "usd_krw": 1337.54,
-  "jpy_krw": 8.2747,
-  "EUR": 1431.5,
-  "GBP": 1710.76,
-  "CAD": 932.25,
-  "SEK": 127.24,
+  "usd_krw": 1338.19,
+  "jpy_krw": 8.2699,
+  "EUR": 1428.93,
+  "GBP": 1706.54,
+  "CAD": 931.25,
+  "SEK": 127.29,
   "source": "open.er-api.com",
-  "date": "Wed, 23 Dec 2026",
+  "date": "Thu, 24 Dec 2026",
   "live": true
  },
  "config": {
@@ -33,9 +33,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "items": 104,
+  "items": 143,
   "matched": 0,
-  "unmatched": 104,
+  "unmatched": 143,
   "positive": 0
  },
  "categories": {},
@@ -311,15 +311,15 @@
    "key": "lego_42143",
    "name_ko": "레고 테크닉 페라리 데이토나 SP3",
    "cat": "lego",
-   "reason": "국내 시세 미확인",
-   "detail": "검색어 레고 42143"
+   "reason": "해외 가격 미확인",
+   "detail": ""
   },
   {
    "key": "lego_10274",
    "name_ko": "레고 고스트버스터즈 엑토-1",
    "cat": "lego",
-   "reason": "국내 시세 미확인",
-   "detail": "검색어 레고 10274"
+   "reason": "해외 가격 미확인",
+   "detail": ""
   },
   {
    "key": "lego_75313",
@@ -374,15 +374,15 @@
    "key": "lego_10302",
    "name_ko": "레고 옵티머스 프라임",
    "cat": "lego",
-   "reason": "국내 시세 미확인",
-   "detail": "검색어 레고 10302"
+   "reason": "해외 가격 미확인",
+   "detail": ""
   },
   {
    "key": "lego_42141",
    "name_ko": "레고 테크닉 맥라렌 포뮬러 1",
    "cat": "lego",
-   "reason": "국내 시세 미확인",
-   "detail": "검색어 레고 42141"
+   "reason": "해외 가격 미확인",
+   "detail": ""
   },
   {
    "key": "gun_mg_rx78",
@@ -768,6 +768,279 @@
    "cat": "lux",
    "reason": "국내 시세 미확인",
    "detail": "검색어 톰브라운 비니"
+  },
+  {
+   "key": "sp_ti_single450",
+   "name_ko": "스노우피크 티타늄 싱글 머그 450",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스노우피크 티탄 싱글머그 450"
+  },
+  {
+   "key": "sp_ti_double450",
+   "name_ko": "스노우피크 티타늄 더블 머그 450",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스노우피크 티탄 더블머그 450"
+  },
+  {
+   "key": "sp_amenity_dome2",
+   "name_ko": "스노우피크 아메니티 돔 2 텐트",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스노우피크 아메니티돔"
+  },
+  {
+   "key": "sp_landlock",
+   "name_ko": "스노우피크 랜드락 텐트",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스노우피크 랜드락"
+  },
+  {
+   "key": "helinox_tableone",
+   "name_ko": "헬리녹스 테이블 원",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 헬리녹스 테이블원"
+  },
+  {
+   "key": "arcteryx_beta_gore",
+   "name_ko": "아크테릭스 베타 고어텍스 자켓",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 아크테릭스 베타 자켓"
+  },
+  {
+   "key": "arcteryx_atom_hoody",
+   "name_ko": "아크테릭스 아톰 후디",
+   "cat": "camping",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 아크테릭스 아톰 후디"
+  },
+  {
+   "key": "sony_a7c2",
+   "name_ko": "소니 A7C II 미러리스 카메라 (바디)",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 A7C2"
+  },
+  {
+   "key": "sony_fe35gm",
+   "name_ko": "소니 FE 35mm F1.4 GM 렌즈",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 FE 35mm F1.4 GM"
+  },
+  {
+   "key": "sony_fe2470gm2",
+   "name_ko": "소니 FE 24-70mm F2.8 GM II 렌즈",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 24-70 GM2"
+  },
+  {
+   "key": "sony_fe50gm",
+   "name_ko": "소니 FE 50mm F1.4 GM 렌즈",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 50.4 GM"
+  },
+  {
+   "key": "fuji_x100vi",
+   "name_ko": "후지필름 X100VI",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 후지필름 X100VI"
+  },
+  {
+   "key": "ricoh_gr3x_refurb",
+   "name_ko": "리코 GR IIIx HDF (리퍼비시)",
+   "cat": "camera",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 리코 GR3x"
+  },
+  {
+   "key": "bushnell_tour_v6",
+   "name_ko": "부쉬넬 투어 V6 거리측정기",
+   "cat": "golf",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 부쉬넬 투어 V6"
+  },
+  {
+   "key": "bushnell_pro_x3",
+   "name_ko": "부쉬넬 프로 X3 거리측정기",
+   "cat": "golf",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 부쉬넬 프로 X3"
+  },
+  {
+   "key": "titleist_gt3",
+   "name_ko": "타이틀리스트 GT3 드라이버",
+   "cat": "golf",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 타이틀리스트 GT3 드라이버"
+  },
+  {
+   "key": "titleist_tsr3",
+   "name_ko": "타이틀리스트 TSR3 드라이버",
+   "cat": "golf",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 타이틀리스트 TSR3"
+  },
+  {
+   "key": "scotty_newport2",
+   "name_ko": "스카티 카메론 슈퍼 셀렉트 뉴포트 2 퍼터",
+   "cat": "golf",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스카티카메론 뉴포트2"
+  },
+  {
+   "key": "sony_wh1000xm6",
+   "name_ko": "소니 WH-1000XM6 무선 헤드폰",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 WH-1000XM6"
+  },
+  {
+   "key": "sony_wh1000xm5",
+   "name_ko": "소니 WH-1000XM5 무선 헤드폰",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 소니 WH-1000XM5"
+  },
+  {
+   "key": "sennheiser_hd600",
+   "name_ko": "젠하이저 HD 600 유선 헤드폰",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 젠하이저 HD600"
+  },
+  {
+   "key": "sennheiser_hd660s2",
+   "name_ko": "젠하이저 HD 660S2 유선 헤드폰",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 젠하이저 HD660S2"
+  },
+  {
+   "key": "bose_qc_ultra2",
+   "name_ko": "보스 QuietComfort Ultra 2세대 헤드폰",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 보스 QC 울트라 2세대"
+  },
+  {
+   "key": "nintendo_switch2",
+   "name_ko": "닌텐도 스위치 2 본체",
+   "cat": "electronics",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 닌텐도 스위치2"
+  },
+  {
+   "key": "mk_fox_sweatshirt",
+   "name_ko": "메종키츠네 폭스헤드 스웨트셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 메종키츠네 폭스 맨투맨"
+  },
+  {
+   "key": "mk_fox_cardigan",
+   "name_ko": "메종키츠네 폭스헤드 울 가디건",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 메종키츠네 폭스 가디건"
+  },
+  {
+   "key": "stussy_8ball_hoodie",
+   "name_ko": "스투시 8볼 후디",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스투시 8볼 후드"
+  },
+  {
+   "key": "stussy_8ball_tee",
+   "name_ko": "스투시 8볼 티셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 스투시 8볼 티"
+  },
+  {
+   "key": "cdg_play_heart_tee",
+   "name_ko": "꼼데가르송 플레이 하트 로고 티셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 꼼데가르송 플레이 반팔"
+  },
+  {
+   "key": "cdg_play_red_heart_tee",
+   "name_ko": "꼼데가르송 플레이 레드 하트 티셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 꼼데가르송 플레이 반팔"
+  },
+  {
+   "key": "cdg_play_double_heart_tee",
+   "name_ko": "꼼데가르송 플레이 더블 하트 티셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 꼼데가르송 플레이 반팔"
+  },
+  {
+   "key": "ourlegacy_base_sweatshirt",
+   "name_ko": "아워레가시 베이스 스웨트셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 아워레가시 맨투맨"
+  },
+  {
+   "key": "ourlegacy_every_check_shirt",
+   "name_ko": "아워레가시 에브리 체크 셔츠",
+   "cat": "lux",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 아워레가시 체크 셔츠"
+  },
+  {
+   "key": "lego_10294",
+   "name_ko": "레고 크리에이터 타이타닉",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 10294"
+  },
+  {
+   "key": "lego_10316",
+   "name_ko": "레고 아이콘 반지의 제왕 리벤델",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 10316"
+  },
+  {
+   "key": "lego_75355",
+   "name_ko": "레고 스타워즈 UCS X-윙",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 75355"
+  },
+  {
+   "key": "lego_75252",
+   "name_ko": "레고 스타워즈 UCS 임페리얼 스타 디스트로이어",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 75252"
+  },
+  {
+   "key": "lego_75290",
+   "name_ko": "레고 스타워즈 모스 아이슬리 캔티나",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 75290"
+  },
+  {
+   "key": "lego_21333",
+   "name_ko": "레고 아이디어 빈센트 반 고흐 별이 빛나는 밤",
+   "cat": "lego",
+   "reason": "국내 시세 미확인",
+   "detail": "검색어 레고 21333"
   }
  ],
  "sources": [
@@ -782,10 +1055,10 @@
   {
    "key": "sp_cookset",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "http=403"
   },
   {
    "key": "sp_homecamp",
@@ -798,10 +1071,10 @@
   {
    "key": "sp_homecamp",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sp_trek900",
@@ -814,10 +1087,10 @@
   {
    "key": "sp_trek900",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sp_aurora",
@@ -830,10 +1103,10 @@
   {
    "key": "sp_aurora",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sp_gigapower",
@@ -846,10 +1119,10 @@
   {
    "key": "sp_gigapower",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "nemo_tensor_as",
@@ -862,10 +1135,10 @@
   {
    "key": "nemo_tensor_as",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "nemo_tensor_ex",
@@ -878,10 +1151,10 @@
   {
    "key": "nemo_tensor_ex",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "helinox_cot1",
@@ -894,10 +1167,10 @@
   {
    "key": "helinox_cot1",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "helinox_chair2",
@@ -910,10 +1183,10 @@
   {
    "key": "helinox_chair2",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "helinox_chair1",
@@ -926,10 +1199,10 @@
   {
    "key": "helinox_chair1",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "helinox_litecot",
@@ -942,10 +1215,10 @@
   {
    "key": "helinox_litecot",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ts_xlite",
@@ -958,10 +1231,10 @@
   {
    "key": "ts_xlite",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sts_spark",
@@ -974,10 +1247,10 @@
   {
    "key": "sts_spark",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sts_view",
@@ -990,10 +1263,10 @@
   {
    "key": "sts_view",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sp_trek1400",
@@ -1006,10 +1279,10 @@
   {
    "key": "sp_trek1400",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sp_barista",
@@ -1022,10 +1295,10 @@
   {
    "key": "sp_barista",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "kc_q13",
@@ -1038,10 +1311,10 @@
   {
    "key": "kc_q13",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "kc_q15",
@@ -1054,10 +1327,10 @@
   {
    "key": "kc_q15",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "kc_q11",
@@ -1070,10 +1343,10 @@
   {
    "key": "kc_q11",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "kc_k8pro",
@@ -1086,10 +1359,10 @@
   {
    "key": "kc_k8pro",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "kc_v6max",
@@ -1102,10 +1375,10 @@
   {
    "key": "kc_v6max",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "anker_737",
@@ -1118,10 +1391,10 @@
   {
    "key": "anker_737",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "anker_prime150",
@@ -1134,10 +1407,10 @@
   {
    "key": "anker_prime150",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "anker_space1",
@@ -1150,10 +1423,10 @@
   {
    "key": "anker_space1",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "baseus_bowie",
@@ -1166,10 +1439,10 @@
   {
    "key": "baseus_bowie",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "jp_liberty5",
@@ -1182,10 +1455,10 @@
   {
    "key": "jp_liberty5",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "jp_space2",
@@ -1198,10 +1471,10 @@
   {
    "key": "jp_space2",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "jp_prime150",
@@ -1214,10 +1487,10 @@
   {
    "key": "jp_prime150",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "zoji_sfcc15",
@@ -1230,10 +1503,10 @@
   {
    "key": "zoji_sfcc15",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "zoji_sfcc20",
@@ -1246,10 +1519,10 @@
   {
    "key": "zoji_sfcc20",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "zoji_sjtg08",
@@ -1262,10 +1535,10 @@
   {
    "key": "zoji_sjtg08",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10300",
@@ -1278,10 +1551,10 @@
   {
    "key": "lego_10300",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_75192",
@@ -1294,10 +1567,10 @@
   {
    "key": "lego_75192",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10307",
@@ -1310,10 +1583,10 @@
   {
    "key": "lego_10307",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_21318",
@@ -1326,10 +1599,10 @@
   {
    "key": "lego_21318",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_42115",
@@ -1342,10 +1615,10 @@
   {
    "key": "lego_42115",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10276",
@@ -1358,10 +1631,10 @@
   {
    "key": "lego_10276",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10305",
@@ -1374,42 +1647,42 @@
   {
    "key": "lego_10305",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_42143",
    "scope": "overseas",
    "source": "www.brickset.com",
-   "http": 200,
-   "objects": 1,
+   "http": 429,
+   "objects": 0,
    "error": ""
   },
   {
    "key": "lego_42143",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10274",
    "scope": "overseas",
    "source": "www.brickset.com",
-   "http": 200,
-   "objects": 1,
+   "http": 429,
+   "objects": 0,
    "error": ""
   },
   {
    "key": "lego_10274",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_75313",
@@ -1422,10 +1695,10 @@
   {
    "key": "lego_75313",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10297",
@@ -1438,10 +1711,10 @@
   {
    "key": "lego_10297",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10303",
@@ -1454,10 +1727,10 @@
   {
    "key": "lego_10303",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_42130",
@@ -1470,10 +1743,10 @@
   {
    "key": "lego_42130",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10271",
@@ -1486,10 +1759,10 @@
   {
    "key": "lego_10271",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10295",
@@ -1502,10 +1775,10 @@
   {
    "key": "lego_10295",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_21332",
@@ -1518,42 +1791,42 @@
   {
    "key": "lego_21332",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_10302",
    "scope": "overseas",
    "source": "www.brickset.com",
-   "http": 200,
-   "objects": 1,
+   "http": 429,
+   "objects": 0,
    "error": ""
   },
   {
    "key": "lego_10302",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "lego_42141",
    "scope": "overseas",
    "source": "www.brickset.com",
-   "http": 200,
-   "objects": 1,
+   "http": 429,
+   "objects": 0,
    "error": ""
   },
   {
    "key": "lego_42141",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gun_mg_rx78",
@@ -1566,10 +1839,10 @@
   {
    "key": "gun_mg_rx78",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gun_mg_fa_unicorn",
@@ -1582,10 +1855,10 @@
   {
    "key": "gun_mg_fa_unicorn",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gun_rg_rx78",
@@ -1598,10 +1871,10 @@
   {
    "key": "gun_rg_rx78",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gun_pg_sf",
@@ -1614,10 +1887,10 @@
   {
    "key": "gun_pg_sf",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gun_mg_sf",
@@ -1630,10 +1903,10 @@
   {
    "key": "gun_mg_sf",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_ukc368",
@@ -1646,10 +1919,10 @@
   {
    "key": "ami_ukc368",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_hkc361",
@@ -1662,10 +1935,10 @@
   {
    "key": "ami_hkc361",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_fkc364",
@@ -1678,10 +1951,10 @@
   {
    "key": "ami_fkc364",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_hsw763",
@@ -1694,10 +1967,10 @@
   {
    "key": "ami_hsw763",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_usw757",
@@ -1710,10 +1983,10 @@
   {
    "key": "ami_usw757",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_usw796",
@@ -1726,10 +1999,10 @@
   {
    "key": "ami_usw796",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_hsw764",
@@ -1742,10 +2015,10 @@
   {
    "key": "ami_hsw764",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_ubo006",
@@ -1758,10 +2031,10 @@
   {
    "key": "ami_ubo006",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_usf677",
@@ -1774,10 +2047,10 @@
   {
    "key": "ami_usf677",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_usf673",
@@ -1790,10 +2063,10 @@
   {
    "key": "ami_usf673",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_ull707",
@@ -1806,10 +2079,10 @@
   {
    "key": "ami_ull707",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_ull718",
@@ -1822,10 +2095,10 @@
   {
    "key": "ami_ull718",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "im_pm0002fa",
@@ -1838,10 +2111,10 @@
   {
    "key": "im_pm0002fa",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "im_pm0001fa",
@@ -1854,10 +2127,10 @@
   {
    "key": "im_pm0001fa",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "im_pm0062fa",
@@ -1870,10 +2143,10 @@
   {
    "key": "im_pm0062fa",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "im_bk0010fa",
@@ -1886,10 +2159,10 @@
   {
    "key": "im_bk0010fa",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "im_pu0080ha",
@@ -1902,10 +2175,10 @@
   {
    "key": "im_pu0080ha",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "tb_mkc661a",
@@ -1918,10 +2191,10 @@
   {
    "key": "tb_mkc661a",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "tb_mkc594a",
@@ -1934,10 +2207,10 @@
   {
    "key": "tb_mkc594a",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "tb_mka505a",
@@ -1950,10 +2223,10 @@
   {
    "key": "tb_mka505a",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_l2s156100060",
@@ -1966,10 +2239,10 @@
   {
    "key": "si_l2s156100060",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_l1s156100056",
@@ -1982,10 +2255,10 @@
   {
    "key": "si_l1s156100056",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_l2s155100038",
@@ -1998,10 +2271,10 @@
   {
    "key": "si_l2s155100038",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_l2s155100074",
@@ -2014,10 +2287,10 @@
   {
    "key": "si_l2s155100074",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_6100021",
@@ -2030,10 +2303,10 @@
   {
    "key": "si_6100021",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_6100019",
@@ -2046,10 +2319,10 @@
   {
    "key": "si_6100019",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_5100032",
@@ -2062,10 +2335,10 @@
   {
    "key": "si_5100032",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_4100040",
@@ -2078,10 +2351,10 @@
   {
    "key": "si_4100040",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_1200020",
@@ -2094,10 +2367,10 @@
   {
    "key": "si_1200020",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_1200044",
@@ -2110,10 +2383,10 @@
   {
    "key": "si_1200044",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_n100102",
@@ -2126,10 +2399,10 @@
   {
    "key": "si_n100102",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "mc_maya_825",
@@ -2142,10 +2415,10 @@
   {
    "key": "mc_maya_825",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "mc_maya_778",
@@ -2158,10 +2431,10 @@
   {
    "key": "mc_maya_778",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "mc_ravenlock",
@@ -2174,10 +2447,10 @@
   {
    "key": "mc_ravenlock",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "gg_gwf00117",
@@ -2190,10 +2463,10 @@
   {
    "key": "gg_gwf00117",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "cw_i033661",
@@ -2206,10 +2479,10 @@
   {
    "key": "cw_i033661",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "cw_i033664",
@@ -2222,10 +2495,10 @@
   {
    "key": "cw_i033664",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ad_ih6843",
@@ -2238,10 +2511,10 @@
   {
    "key": "ad_ih6843",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "sl_l47445300",
@@ -2254,10 +2527,10 @@
   {
    "key": "sl_l47445300",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "nb_u2002rn",
@@ -2270,10 +2543,10 @@
   {
    "key": "nb_u2002rn",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "bal_triples2",
@@ -2286,10 +2559,10 @@
   {
    "key": "bal_triples2",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "bf_amber",
@@ -2302,10 +2575,10 @@
   {
    "key": "bf_amber",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "mg_mini_bucket",
@@ -2318,10 +2591,10 @@
   {
    "key": "mg_mini_bucket",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "js_kante",
@@ -2334,10 +2607,10 @@
   {
    "key": "js_kante",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "js_linea",
@@ -2350,10 +2623,10 @@
   {
    "key": "js_linea",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_usw803",
@@ -2366,10 +2639,10 @@
   {
    "key": "ami_usw803",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_uts414",
@@ -2382,10 +2655,10 @@
   {
    "key": "ami_uts414",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "ami_fkc401",
@@ -2398,10 +2671,10 @@
   {
    "key": "ami_fkc401",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "si_5100076",
@@ -2414,10 +2687,10 @@
   {
    "key": "si_5100076",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
-   "error": ""
+   "error": "skipped_after_403"
   },
   {
    "key": "tb_mkh009a",
@@ -2430,10 +2703,634 @@
   {
    "key": "tb_mkh009a",
    "scope": "kr",
-   "source": "www.enuri.com",
+   "source": "web.joongna.com",
    "http": 403,
    "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sp_ti_single450",
+   "scope": "overseas",
+   "source": "www.snowpeak.com",
+   "http": 200,
+   "objects": 10,
    "error": ""
+  },
+  {
+   "key": "sp_ti_single450",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sp_ti_double450",
+   "scope": "overseas",
+   "source": "www.snowpeak.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sp_ti_double450",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sp_amenity_dome2",
+   "scope": "overseas",
+   "source": "www.snowpeak.com",
+   "http": 200,
+   "objects": 6,
+   "error": ""
+  },
+  {
+   "key": "sp_amenity_dome2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sp_landlock",
+   "scope": "overseas",
+   "source": "www.snowpeak.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sp_landlock",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "helinox_tableone",
+   "scope": "overseas",
+   "source": "www.helinox.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "helinox_tableone",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "arcteryx_beta_gore",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "arcteryx_beta_gore",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "arcteryx_atom_hoody",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "arcteryx_atom_hoody",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_a7c2",
+   "scope": "overseas",
+   "source": "www.pictureline.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sony_a7c2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_fe35gm",
+   "scope": "overseas",
+   "source": "www.pictureline.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sony_fe35gm",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_fe2470gm2",
+   "scope": "overseas",
+   "source": "www.pictureline.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sony_fe2470gm2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_fe50gm",
+   "scope": "overseas",
+   "source": "www.pictureline.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sony_fe50gm",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "fuji_x100vi",
+   "scope": "overseas",
+   "source": "www.thecamerastore.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "fuji_x100vi",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "ricoh_gr3x_refurb",
+   "scope": "overseas",
+   "source": "us.ricoh-imaging.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "ricoh_gr3x_refurb",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "bushnell_tour_v6",
+   "scope": "overseas",
+   "source": "www.bushnellgolf.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "bushnell_tour_v6",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "bushnell_pro_x3",
+   "scope": "overseas",
+   "source": "www.bushnellgolf.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "bushnell_pro_x3",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "titleist_gt3",
+   "scope": "overseas",
+   "source": "www.golfdiscount.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "titleist_gt3",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "titleist_tsr3",
+   "scope": "overseas",
+   "source": "www.golfdiscount.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "titleist_tsr3",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "scotty_newport2",
+   "scope": "overseas",
+   "source": "www.golfdiscount.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "scotty_newport2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_wh1000xm6",
+   "scope": "overseas",
+   "source": "www.audio46.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sony_wh1000xm6",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sony_wh1000xm5",
+   "scope": "overseas",
+   "source": "www.headphones.com",
+   "http": 200,
+   "objects": 2,
+   "error": ""
+  },
+  {
+   "key": "sony_wh1000xm5",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sennheiser_hd600",
+   "scope": "overseas",
+   "source": "www.headphones.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "sennheiser_hd600",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "sennheiser_hd660s2",
+   "scope": "overseas",
+   "source": "www.headphones.com",
+   "http": 200,
+   "objects": 9,
+   "error": ""
+  },
+  {
+   "key": "sennheiser_hd660s2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "bose_qc_ultra2",
+   "scope": "overseas",
+   "source": "www.worldwidestereo.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "bose_qc_ultra2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "nintendo_switch2",
+   "scope": "overseas",
+   "source": "www.thegamecollection.net",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "nintendo_switch2",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "mk_fox_sweatshirt",
+   "scope": "overseas",
+   "source": "www.italist.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "mk_fox_sweatshirt",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "mk_fox_cardigan",
+   "scope": "overseas",
+   "source": "www.italist.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "mk_fox_cardigan",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "stussy_8ball_hoodie",
+   "scope": "overseas",
+   "source": "www.stussy.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "stussy_8ball_hoodie",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "stussy_8ball_tee",
+   "scope": "overseas",
+   "source": "www.stussy.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "stussy_8ball_tee",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "cdg_play_heart_tee",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "cdg_play_heart_tee",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "cdg_play_red_heart_tee",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "cdg_play_red_heart_tee",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "cdg_play_double_heart_tee",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "cdg_play_double_heart_tee",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "ourlegacy_base_sweatshirt",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "ourlegacy_base_sweatshirt",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "ourlegacy_every_check_shirt",
+   "scope": "overseas",
+   "source": "www.endclothing.com",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "key": "ourlegacy_every_check_shirt",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_10294",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_10294",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_10316",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_10316",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_75355",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_75355",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_75252",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_75252",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_75290",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_75290",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
+  },
+  {
+   "key": "lego_21333",
+   "scope": "overseas",
+   "source": "www.brickset.com",
+   "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "key": "lego_21333",
+   "scope": "kr",
+   "source": "web.joongna.com",
+   "http": 403,
+   "objects": 0,
+   "error": "skipped_after_403"
   }
  ],
  "config_gcfg": {
@@ -2445,6 +3342,14 @@
   "rrp_max_ratio": 1.6,
   "_rrp_max_ratio_note": "레고는 정가(RRP)만 조회되므로, 국내 등록가가 정가 환산액의 1.6배를 넘으면 단종·희소 프리미엄으로 보고 순위에서 뺀다.",
   "lux_max_ratio": 2.2,
-  "_lux_max_ratio_note": "명품·컨템은 이름으로 맞춘 품목이 있어, 국내 등록가가 해외가 환산액의 2.2배를 넘으면 다른 모델로 보고 뺀다."
+  "_lux_max_ratio_note": "명품·컨템은 이름으로 맞춘 품목이 있어, 국내 등록가가 해외가 환산액의 2.2배를 넘으면 다른 모델로 보고 뺀다.",
+  "kr_source": "web.joongna.com",
+  "_kr_source_note": "국내 시세 1순위 중고나라(2026-12-24). 모델명 일치 매물에서 삽니다·예약중·부속·가품을 빼고 중위값 이상치를 제거한 뒤 하위 25%(보수적)를 쓴다.",
+  "enuri_fallback": false,
+  "_enuri_fallback_note": "에누리는 2026-12-24 403 차단. true 로 켜면 중고나라 미매칭 품목의 마지막 보조로 부른다(기본 끔).",
+  "joongna_pages": 1,
+  "_joongna_pages_note": "중고나라 검색 페이지 수(한 페이지 50건). 최신순. 1이면 최근 50건 — 인기 품목도 통계에 충분하고 요청 수를 줄인다.",
+  "joongna_delay_sec": 5.0,
+  "_joongna_delay_note": "중고나라 요청 간격(초). CloudFront 가 짧은 간격의 반복 조회를 403 으로 막아 넉넉히 둔다(55초면 50건 → 1건당 5초). 403 이 한 번 나면 그 실행에서는 남은 중고나라 조회를 건너뛴다."
  }
 }
