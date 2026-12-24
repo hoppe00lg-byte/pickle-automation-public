@@ -28,10 +28,15 @@ global_sources.py — 해외직구 품목 시세 수집기
                               — 기념카드(포켓몬·원피스·유희왕)는 cards_scanner 담당
 
 국내(판매) 쪽 — 2026-12-24 에누리(403 차단)에서 중고나라로 교체
-  · 중고나라(1순위)          web.joongna.com — 검색 결과 HTML 의 RSC 페이로드에 매물 JSON
-    (seq·title·price·sortDate·state)이 그대로 들어 있다. 제목에 모델명(must)이 맞는 매물만
-    골라 삽니다·예약중·부속품·케이스·가품 문구를 걸러내고, 중위값 기준 이상치를 뺀 뒤
-    **하위 25%(보수적)** 를 국내 시세로 쓴다. 매물이 3건 이하면 중위값(낮은 쪽)을 쓴다.
+  · 중고나라 검색 API (1순위)  search-api.joongna.com/v3/search/all (POST, 헤더 Os-Type: WEB)
+    본문 {searchWord, page, quantity, sort, keywordSource, actionDetailType, transactionId} → JSON.
+    웹 화면(web.joongna.com)은 CloudFront 가 GitHub Actions 러너와 국내에서 403 을 주지만
+    이 API 는 Os-Type: WEB 헤더만 붙이면 200/JSON 이 와서 스캐너의 기본 경로로 쓴다.
+    제목에 모델명(must)이 맞는 매물만 골라 삽니다·예약중·부속품·케이스·가품·키워드도배 문구를
+    걸러내고, 중위값 기준 이상치를 뺀 뒤 **하위 25%(보수적)** 를 국내 시세로 쓴다.
+    매물이 3건 이하면 중위값(낮은 쪽)을 쓴다.
+  · 중고나라 웹 HTML (폴백)    web.joongna.com/search/<kw> 의 RSC 페이로드(seq·title·price·sortDate)
+    API 가 실패할 때만 부른다. 403 이면 그 실행에서는 남은 HTML 조회를 건너뛴다.
   · 에누리 가격비교(비활성)   www.enuri.com  — 2026-12-23 이후 GitHub Actions(해외 IP)와
     국내 모두 403 이라 기본 경로에서 뺐다. global_config.json scan.enuri_fallback=true 일 때만
     중고나라 미매칭 품목의 마지막 보조로 부른다.
@@ -372,13 +377,22 @@ def brickset_rrp(set_no: str) -> dict:
 # 중고나라 (web.joongna.com) — 국내 중고 시세 (2026-12-24 추가, 1순위)
 # ---------------------------------------------------------------------------
 JOONGNA_BASE = "https://web.joongna.com"
+JOONGNA_API_URL = "https://search-api.joongna.com/v3/search/all"
+JOONGNA_API_HEADERS = {
+    "Content-Type": "application/json",
+    "Os-Type": "WEB",              # 이 헤더가 없으면 nginx 403 (실측)
+    "Accept": "application/json, text/plain, */*",
+    "Origin": "https://web.joongna.com",
+    "Referer": "https://web.joongna.com/",
+}
 JOONGNA_HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Referer": "https://web.joongna.com/",
 }
 # 시세 산출에서 뺄 매물 — 삽니다/구합니다 글, 예약중, 부속·가품·레플리카
 _JOONGNA_JUNK = ("삽니다", "삽니", "삽니다", "구합니다", "구해요", "구해봅니다", "매입", "대여", "렌탈",
-                 "위탁", "예약중", "레플", "레플리카", "미러급", "이미테이션", "짝퉁", "가품")
+                 "위탁", "예약중", "레플", "레플리카", "미러급", "이미테이션", "짝퉁", "가품",
+                 "한섬", "타임시스템", "타임 시스템", "최고급", "파격가", "사기성")
 
 _RSC_CHUNK_RE = re.compile(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', re.S)
 
@@ -406,20 +420,68 @@ def _joongna_payload(html_text: str) -> dict | None:
     return None
 
 
+def _joongna_add(raw_items: list, seen: set, out: list) -> None:
+    for it in raw_items:
+        seq = it.get("seq")
+        if not seq or seq in seen:
+            continue
+        seen.add(seq)
+        price = int(it.get("price") or 0)
+        title = re.sub(r"\s+", " ", html.unescape(str(it.get("title") or ""))).strip()
+        out.append({
+            "seq": seq, "name": title, "price": price, "state": it.get("state"),
+            "date": str(it.get("sortDate") or ""), "url": f"{JOONGNA_BASE}/product/{seq}",
+        })
+
+
 def joongna_search(query: str, pages: int = 1, sort: str = "RECENT_SORT",
                    min_interval: float | None = None) -> dict:
-    """중고나라 웹 검색. → {"items": [{seq, name, price, state, date, url}], "status"}
+    """중고나라 검색 → {"items": [{seq, name, price, state, date, url}], "status"}
 
-    검색 페이지에 박힌 RSC 페이로드(매물 최대 50건/페이지)를 그대로 읽는다.
-    sort=RECENT_SORT 로 최신 매물부터 받고, 50건이 꽉 차면 다음 페이지를 한 번 더 본다.
-    403(CloudFront 차단)이 나면 이 실행에서는 남은 조회를 건넌다.
+    1순위: 검색 API  POST https://search-api.joongna.com/v3/search/all
+      본문 {searchWord, page(0부터), quantity, sort, keywordSource, actionDetailType, transactionId}
+      헤더 Os-Type: WEB 이 없으면 nginx 가 403 을 준다 — 이 헤더를 넣어야 200/JSON 이 온다.
+      웹 화면(web.joongna.com)이 CloudFront 에서 403 을 주는 환경에서도 이 API 는 열린다.
+    2순위(폴백): web.joongna.com/search/<kw> 의 RSC 페이로드(매물 최대 50건/페이지).
+      403(CloudFront 차단)이 나면 이 실행에서는 남은 HTML 조회를 건넌다.
     """
     global JOONGNA_BLOCKED
     items: list[dict] = []
     seen: set = set()
     status = {"source": "web.joongna.com", "http": 0, "objects": 0, "error": ""}
+    interval = min_interval if min_interval is not None else JOONGNA_MIN_INTERVAL
+    api_ok = False
+    api_err = ""
+    for page in range(0, max(1, pages)):
+        _pace("search-api.joongna.com", interval)
+        body = json.dumps({
+            "searchWord": query, "page": page, "quantity": 50, "sort": sort,
+            "keywordSource": "INPUT_KEYWORD", "actionDetailType": "NONE", "transactionId": "",
+        }).encode("utf-8")
+        r = fetch(JOONGNA_API_URL, want_json=True, timeout=25, headers=JOONGNA_API_HEADERS,
+                  data=body, method="POST")
+        if r["code"] != 200:
+            api_err = (r["error"] or f"api_http={r['code']}")[:60]
+            break
+        try:
+            data = (json.loads(r["text"]) or {}).get("data") or {}
+        except Exception:
+            api_err = f"api_json_fail bytes={r['bytes']}"
+            break
+        api_ok = True
+        status["http"] = 200
+        got = data.get("items") or []
+        _joongna_add(got, seen, items)
+        if len(got) < 40:      # 한 페이지가 덜 찼으면 마지막 페이지다
+            break
+    if api_ok:
+        status["objects"] = len(items)
+        return {"items": items, "status": status}
+
+    # --- 폴백: 웹 검색 HTML 의 RSC 페이로드 ---
     if JOONGNA_BLOCKED:
-        return {"items": items, "status": {**status, "http": 403, "error": "skipped_after_403"}}
+        status.update({"http": 403, "error": (f"api={api_err} · html=skipped_after_403")[:80]})
+        return {"items": items, "status": status}
     for page in range(1, max(1, pages) + 1):
         url = f"{JOONGNA_BASE}/search/{urllib.parse.quote(query)}"
         params: dict = {}
@@ -429,31 +491,22 @@ def joongna_search(query: str, pages: int = 1, sort: str = "RECENT_SORT",
             params["page"] = page
         if params:
             url += "?" + urllib.parse.urlencode(params)
-        _pace("web.joongna.com", min_interval if min_interval is not None else JOONGNA_MIN_INTERVAL)
+        _pace("web.joongna.com", interval)
         r = fetch(url, timeout=30, headers=JOONGNA_HEADERS)
         status["http"] = r["code"] or status["http"]
         if r["code"] != 200:
-            status["error"] = (r["error"] or f"http={r['code']}")[:80]
+            html_err = (r["error"] or f"http={r['code']}")[:40]
+            status["error"] = (f"api={api_err} · html={html_err}")[:80]
             if r["code"] == 403:
                 JOONGNA_BLOCKED = True
             break
         obj = _joongna_payload(r["text"])
         if not obj:
-            status["error"] = status["error"] or f"payload_not_found bytes={r['bytes']}"
+            status["error"] = (f"api={api_err} · payload_not_found bytes={r['bytes']}")[:80]
             break
         got = obj.get("items") or []
-        for it in got:
-            seq = it.get("seq")
-            if not seq or seq in seen:
-                continue
-            seen.add(seq)
-            price = int(it.get("price") or 0)
-            title = re.sub(r"\s+", " ", html.unescape(str(it.get("title") or ""))).strip()
-            items.append({
-                "seq": seq, "name": title, "price": price, "state": it.get("state"),
-                "date": str(it.get("sortDate") or ""), "url": f"{JOONGNA_BASE}/product/{seq}",
-            })
-        if len(got) < 50:      # 한 페이지가 덜 찼으면 마지막 페이지다
+        _joongna_add(got, seen, items)
+        if len(got) < 50:
             break
     status["objects"] = len(items)
     return {"items": items, "status": status}
@@ -502,8 +555,9 @@ _ENURI_PAT = re.compile(
 _ENURI_PAT2 = re.compile(
     r'"link":"/catalog/(\d+)","name":"(.*?)","condiName":"(.*?)","priceInfo":\{"price":(\d+)')
 
-ACCESSORY_WORDS = ("필름", "케이스", "커버", "보호", "호환", "강화유리", "파우치", "스트랩",
+ACCESSORY_WORDS = ("케이스", "커버", "보호", "호환", "강화유리", "파우치", "스트랩",
                    "거치대", "브라켓", "케이블", "어댑터", "리필", "교체용")
+# ("필름"은 뺐다 — "후지필름" 같은 브랜드명에 걸린다. 카메라 액세서리는 품목별 exclude로 막는다)
 
 
 def enuri_search(query: str) -> dict:

@@ -32,7 +32,8 @@ NIKE_CHANNEL = "d9a5bc42-4b9c-4976-858a-f159cf99c647"
 # HTTP
 # ---------------------------------------------------------------------------
 def fetch(url: str, *, want_json: bool = False, timeout: int = 25,
-          headers: dict | None = None, retries: int = 2) -> dict:
+          headers: dict | None = None, retries: int = 2,
+          data: bytes | None = None, method: str | None = None) -> dict:
     h = {
         "User-Agent": UA,
         "Accept": "application/json, text/plain, */*" if want_json else
@@ -48,7 +49,8 @@ def fetch(url: str, *, want_json: bool = False, timeout: int = 25,
     for attempt in range(retries + 1):
         started = time.time()
         try:
-            req = urllib.request.Request(url, headers=h)
+            req = urllib.request.Request(url, data=data, headers=h,
+                                         method=method or ("POST" if data is not None else None))
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
                 enc = (resp.headers.get("Content-Encoding") or "").lower()
