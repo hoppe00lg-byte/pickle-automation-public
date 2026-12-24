@@ -96,6 +96,7 @@ def fetch_kr(item: dict, enuri_fallback: bool = False, joongna_pages: int = 1,
 def scan(items: list[dict], cfg: dict, verbose: bool = True) -> dict:
     gcfg = cfg.get("scan") or {}
     min_ratio = float(gcfg.get("kr_min_ratio", 0.35))
+    min_ratio_jn = float(gcfg.get("kr_min_ratio_joongna", 0.1))
     max_rrp_ratio = float(gcfg.get("rrp_max_ratio", 1.6))
     lux_max_ratio = float(gcfg.get("lux_max_ratio", 2.5))
     ov_delay = float(gcfg.get("overseas_delay_sec", 0.5))
@@ -154,10 +155,12 @@ def scan(items: list[dict], cfg: dict, verbose: bool = True) -> dict:
             if verbose:
                 print(f"{head} 국내가 {kr['price']:,}원 — 단종 프리미엄으로 제외", flush=True)
             continue
-        if ratio < min_ratio:
+        # 중고나라(중고 시세)는 신품 해외가보다 낮게 나오는 게 정상이라 하한을 따로 쓴다.
+        min_ratio_use = min_ratio_jn if kr.get("source") == "joongna" else min_ratio
+        if ratio < min_ratio_use:
             unmatched.append({"key": item["key"], "name_ko": item["name_ko"], "cat": item["cat"],
                               "reason": "국내가 비정상(모델 불일치 의심)",
-                              "detail": f"{kr['price']:,}원 / 해외가 환산 {m['buy_krw']:,}원"})
+                              "detail": f"{kr['price']:,}원 / 해외가 환산 {m['buy_krw']:,}원 (기준 {min_ratio_use:.2f})"})
             if verbose:
                 print(f"{head} 국내가 {kr['price']:,}원 — 모델 불일치 의심으로 제외", flush=True)
             continue

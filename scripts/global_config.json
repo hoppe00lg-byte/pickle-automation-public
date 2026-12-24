@@ -18,7 +18,9 @@
     "joongna_pages": 1,
     "_joongna_pages_note": "중고나라 검색 페이지 수(한 페이지 50건). 최신순. 1이면 최근 50건 — 인기 품목도 통계에 충분하고 요청 수를 줄인다.",
     "joongna_delay_sec": 1.2,
-    "_joongna_delay_note": "중고나라 요청 간격(초). 1순위는 검색 API(search-api.joongna.com/v3/search/all, 헤더 Os-Type: WEB) — 웹 HTML(web.joongna.com)은 CloudFront 가 GitHub Actions 러너에서도 403 을 준다. API 가 실패하면 HTML 폴백을 시도하고, 403 이면 그 실행에서는 남은 HTML 조회를 건너뛴다."
+    "_joongna_delay_note": "중고나라 요청 간격(초). 1순위는 검색 API(search-api.joongna.com/v3/search/all, 헤더 Os-Type: WEB) — 웹 HTML(web.joongna.com)은 CloudFront 가 GitHub Actions 러너에서도 403 을 준다. API 가 실패하면 HTML 폴백을 시도하고, 403 이면 그 실행에서는 남은 HTML 조회를 건너뛴다.",
+    "kr_min_ratio_joongna": 0.1,
+    "_kr_min_ratio_joongna_note": "중고나라 시세는 중고값이라 신품 해외가 환산의 10%만 넘으면 같은 모델로 본다(신품 가격비교 소스인 에누리 기준 0.35와 따로). 10% 미만이면 광고성 글·부품·다른 모델로 보고 뺀다."
   },
   "items": [
     {
