@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T19:00:02.602605+09:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T01:21:00.246340+09:00",
  "fx": {
   "usd_krw": 1334.69,
   "jpy_krw": 8.2421,
@@ -38,8 +38,8 @@
  },
  "counts": {
   "us": 249,
-  "kr": 232,
-  "pairs": 17
+  "kr": 234,
+  "pairs": 16
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -214,12 +214,6 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 2,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 0,
    "error": ""
   },
@@ -360,6 +354,12 @@
    "http": 200,
    "objects": 3,
    "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 4,
+   "error": ""
   }
  ],
  "items": [
@@ -405,50 +405,6 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": 15829,
    "roi_pct": 10.5,
-   "highlight": false
-  },
-  {
-   "sku": "FD0731-601",
-   "match": "model",
-   "kr_sku": "FD0731-201",
-   "name_us": "Nike SB Zoom Blazer Mid",
-   "name_kr": "나이키 SB 줌 블레이저 미드",
-   "product_type": "FOOTWEAR",
-   "us_price_usd": 64.97,
-   "us_full_price_usd": 90.0,
-   "kr_price_krw": 119000.0,
-   "us_url": "https://www.nike.com/us/t/FD0731-601",
-   "kr_url": "https://www.nike.com/kr/t/FD0731-201",
-   "domestic_basis": "Nike KR 동일모델(다른 색상)",
-   "domestic_source": "api.nike.com(KR)",
-   "price_local": 64.97,
-   "currency": "USD",
-   "fx_rate": 1334.69,
-   "weight_kg": 1.2,
-   "buy_krw": 86715,
-   "card_fee_krw": 1301,
-   "intl_shipping_krw": 18500,
-   "customs_limit_usd": 200.0,
-   "customs_limit_krw": 266938,
-   "customs_duty_rate_pct": 13.0,
-   "customs_taxable": false,
-   "customs_duty_krw": 0,
-   "customs_individual_tax_krw": 0,
-   "customs_education_tax_krw": 0,
-   "customs_individual_tax_threshold_krw": 2000000,
-   "customs_vat_krw": 0,
-   "customs_fee_krw": 0,
-   "customs_total_krw": 0,
-   "invested_krw": 106516,
-   "domestic_price_krw": 119000,
-   "sell_price_krw": 119000,
-   "settlement_krw": 110050,
-   "sell_fee_krw": 5950,
-   "domestic_shipping_krw": 3000,
-   "inspection_fee_krw": 0,
-   "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": 3534,
-   "roi_pct": 3.3,
    "highlight": false
   },
   {
