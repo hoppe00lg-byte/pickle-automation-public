@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T00:34:56.233801+09:00",
+ "generated_at": "2026-12-27T04:14:20.276755+09:00",
  "fx": {
   "usd_krw": 1335.39,
   "jpy_krw": 8.2486,
@@ -37,8 +37,8 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 249,
-  "kr": 232,
+  "us": 251,
+  "kr": 234,
   "pairs": 16
  },
  "musinsa": {
@@ -358,7 +358,7 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 2,
+   "objects": 4,
    "error": ""
   }
  ],
