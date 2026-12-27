@@ -2,6 +2,54 @@
   "version": 1,
   "items": [
     {
+      "checkedAt": "2026-12-27T14:33:27+09:00",
+      "newCount": 6,
+      "videos": [
+        {
+          "video_id": "1Pv10RXO4sg",
+          "title": "30분 만에 그은 38선, 747일 만에 기울어진 248km 휴전선 — 1953년 경계를 가른 결정적 기준",
+          "url": "https://www.youtube.com/watch?v=1Pv10RXO4sg",
+          "published": "2026-12-26T23:42:07+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "pVeIK6qqWFo",
+          "title": "500년째 적중률 0%인 종말 예언, 인류는 왜 매년 또 속아 넘어갈까?",
+          "url": "https://www.youtube.com/watch?v=pVeIK6qqWFo",
+          "published": "2026-12-26T15:37:31+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "u8YGgTSYfuw",
+          "title": "우주가 가짜일 확률, 진짜 계산한 천문학자",
+          "url": "https://www.youtube.com/shorts/u8YGgTSYfuw",
+          "published": "2026-12-26T13:16:40+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "j14o3q0mprQ",
+          "title": "AI가 스스로 꺼지지 않으려고 인간을 속인 날",
+          "url": "https://www.youtube.com/watch?v=j14o3q0mprQ",
+          "published": "2026-12-26T08:05:29+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "bnB-25K1suc",
+          "title": "42만 원, 차를 사도 못 굴리는 테슬라 사이버캡 유지비 구조",
+          "url": "https://www.youtube.com/watch?v=bnB-25K1suc",
+          "published": "2026-12-25T10:29:54+00:00",
+          "channel_name": "디지털노마드"
+        },
+        {
+          "video_id": "cTPULQb-QlE",
+          "title": "2026년 성탄절 이브, 기가팩토리에서 텅 빈 차가 혼자 달려왔다 — 테슬라 사이버캡 첫 무인 인도의 숨은 조건",
+          "url": "https://www.youtube.com/watch?v=cTPULQb-QlE",
+          "published": "2026-12-25T08:07:27+00:00",
+          "channel_name": "디지털노마드"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-23T19:39:55+09:00",
       "newCount": 1,
       "videos": [
