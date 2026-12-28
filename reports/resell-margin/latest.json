@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T11:40:19.174073+09:00",
+ "generated_at": "2026-12-28T19:59:24.464498+09:00",
  "fx": {
   "usd_krw": 1333.8,
   "jpy_krw": 8.2374,
@@ -37,9 +37,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 251,
-  "kr": 216,
-  "pairs": 15
+  "us": 252,
+  "kr": 209,
+  "pairs": 14
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -328,6 +328,12 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
+   "objects": 3,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
    "objects": 0,
    "error": ""
   },
@@ -353,12 +359,6 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
    "error": ""
   }
  ],
@@ -762,7 +762,7 @@
   {
    "sku": "II7405-004",
    "match": "model",
-   "kr_sku": "II7405-402",
+   "kr_sku": "II7405-201",
    "name_us": "Nike Free Metcon 7",
    "name_kr": "나이키 프리 메트콘 7",
    "product_type": "FOOTWEAR",
@@ -770,7 +770,7 @@
    "us_full_price_usd": 120.0,
    "kr_price_krw": 159000.0,
    "us_url": "https://www.nike.com/us/t/II7405-004",
-   "kr_url": "https://www.nike.com/kr/t/II7405-402",
+   "kr_url": "https://www.nike.com/kr/t/II7405-201",
    "domestic_basis": "Nike KR 동일모델(다른 색상)",
    "domestic_source": "api.nike.com(KR)",
    "price_local": 94.97,
@@ -933,50 +933,6 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": -11299,
    "roi_pct": -9.3,
-   "highlight": false
-  },
-  {
-   "sku": "HF7000-112",
-   "match": "model",
-   "kr_sku": "HF7000-601",
-   "name_us": "Nike Vomero 5",
-   "name_kr": "나이키 보메로 5",
-   "product_type": "FOOTWEAR",
-   "us_price_usd": 56.97,
-   "us_full_price_usd": 70.0,
-   "kr_price_krw": 89000.0,
-   "us_url": "https://www.nike.com/us/t/HF7000-112",
-   "kr_url": "https://www.nike.com/kr/t/HF7000-601",
-   "domestic_basis": "Nike KR 동일모델(다른 색상)",
-   "domestic_source": "api.nike.com(KR)",
-   "price_local": 56.97,
-   "currency": "USD",
-   "fx_rate": 1333.8,
-   "weight_kg": 1.2,
-   "buy_krw": 75987,
-   "card_fee_krw": 1140,
-   "intl_shipping_krw": 18500,
-   "customs_limit_usd": 200.0,
-   "customs_limit_krw": 266760,
-   "customs_duty_rate_pct": 13.0,
-   "customs_taxable": false,
-   "customs_duty_krw": 0,
-   "customs_individual_tax_krw": 0,
-   "customs_education_tax_krw": 0,
-   "customs_individual_tax_threshold_krw": 2000000,
-   "customs_vat_krw": 0,
-   "customs_fee_krw": 0,
-   "customs_total_krw": 0,
-   "invested_krw": 95627,
-   "domestic_price_krw": 89000,
-   "sell_price_krw": 89000,
-   "settlement_krw": 81550,
-   "sell_fee_krw": 4450,
-   "domestic_shipping_krw": 3000,
-   "inspection_fee_krw": 0,
-   "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": -14077,
-   "roi_pct": -14.7,
    "highlight": false
   },
   {
