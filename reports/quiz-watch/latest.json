@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T22:12:11+09:00",
+  "checkedAt": "2026-12-30T21:25:11+09:00",
   "days": 7,
   "queries": [
     "퀴즈 이벤트 상품권",
@@ -12,6 +12,6 @@
   "newCount": 0,
   "items": [],
   "errors": [
-    "지자체 이벤트 응모 상품권: HTTP Error 429: Too Many Requests"
+    "'O/X 퀴즈' 이벤트 상품권: HTTP Error 429: Too Many Requests"
   ]
 }
