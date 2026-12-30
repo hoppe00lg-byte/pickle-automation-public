@@ -1,464 +1,30 @@
 {
- "generated_at": "2026-12-29T12:58:55.223879+09:00",
- "elapsed_seconds": 39.5,
+ "generated_at": "2026-12-30T11:12:12.085451+09:00",
+ "elapsed_seconds": 41.0,
  "items": [
   {
-   "category": "코인·생활재테크",
-   "score": 91.0,
-   "main_keyword": "연말정산",
-   "niche_keywords": [
-    "연말정산 환급금 조회",
-    "연말정산 계산기"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": 100,
-   "news_coverage": 14,
-   "headlines": [
-    {
-     "title": "부양가족 소득요건 100만→300만원, 부모님 국민연금 연 812만원까지 공제 가능 추산…올해 연말정산은 아직",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VbjNnVktLdUlONFBaX2FPUWJ6NkRXa3pvek9XeHZuVURIQmYyQjBrVlRVdmZvWU11LWl2NUhBY1ZPMUtkaHhXN0MwdExUOEtZc21kX0pvZW1vbXFxNDF5WXA5bFhzYk5VV01PTUVDNU9PSEU?oc=5",
-     "source": "경제시그널",
-     "published": "2026-12-24T08:00:00+09:00"
-    },
-    {
-     "title": "2026 연말정산 인적공제 부양가족 나이 소득 기준 총정리",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOX0kzMG43R3Ayekx4dEZjRTZPQjJTT09ZcG5xSHpmUnJGNi11a1dISXJJdzhfSVk5SkJ5U3A1UFNRRjNiUmlheFlxQQ?oc=5",
-     "source": "재경일보",
-     "published": "2026-12-24T08:44:00+09:00"
-    },
-    {
-     "title": "기부금 연말정산 세액 공제 한도?",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyeUx4RE5CUzdXMUNsV09UYU5SbG5mWko4T255S282c0hCRDBaMjlPakdCamloYjZrRU9qLTl1SDhMZHVfM2x2UmhoLVVrSVZFaHVqZFdFdDQteFNqOWdqWjV5Slc?oc=5",
-     "source": "bnt뉴스",
-     "published": "2026-12-28T12:32:17+09:00"
-    },
-    {
-     "title": "연말정산 부양가족 조건… 연금 받는 부모님도 150만원 공제받으려면",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RMzQ1YTI1dktKOXJDZ0QwbFJXdHE4TFBzczQ5VTdXSWpybnF0aWVqb3NySUtWY3d4SlRwOGt3MWRNM1Z6cHNXdVZ6UEotSkZhUmR3T0tNVDlOeDFEazZwVkdZUS16OTVUdHZr?oc=5",
-     "source": "https://www.diarypoint.com/",
-     "published": "2026-12-23T15:13:00+09:00"
-    },
-    {
-     "title": "연말정산 1월 15일 간소화 개통, 자녀 있으면 카드공제 한도 최대 400만원…올해 8세 아이 세액공제는 빠진다",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3eDdWNjJoX29QTmRpSEl6aHhvZEMtVUU0eG9tXzRkeWFrTWpPMjVPcTVBaG0tMEhoT2J1YWIwVVg0TWV0TTh4Tjl4Ni1WQThjZXQwMVBQMFRuNDgxUHFIVHoyY2xmd3hSTUVBczR1Z0dTbWM?oc=5",
-     "source": "경제시그널",
-     "published": "2026-12-27T08:00:00+09:00"
-    }
-   ]
-  },
-  {
    "category": "블록브리핑(코인·거시)",
-   "score": 73.0,
-   "main_keyword": "비트코인",
-   "niche_keywords": [
-    "비트코인 하락이유",
-    "비트코인 도미넌스"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 46,
-   "headlines": [
-    {
-     "title": "비트코인, 4만5500달러 부근서 상승세 주춤…향후 시세 전망",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWZiYWJFWFZQSzB1WEw1anYxcWVlZ09sT2lhcUF5TmdHSVRuRFdGTHZBS2xRY3VoTGVHb1EwVHBsQzV4bDJTZXBaRXhSY1ZkRy1LWC05VGI0NUZvMV9vVmh5NTJJVzNzRUNlXzNrUVRlQU5FNkduMFU4Q0VrajUzaXU1MlM3bDRZUXN4UTF0dGlIYVo5bXFtM2taU2QyS3hfckt4d1RQVURfdVJXLU1SeGFEOTFiT2RWamRBRElCZw?oc=5",
-     "source": "CoinDesk",
-     "published": "2026-12-22T14:21:53+09:00"
-    },
-    {
-     "title": "비트코인, 내년 말 8만달러 회복 전망",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94UHBMWllscUFkYnNNWTVzWDJldlVvNEEwQzVrZGZYM2tES2JpazdJX2s2cFJud1F4dFQxalRScG1tbl9ZMUFhVDdwMVBMZ041R3M3MkFrT29OMVRsbldMSNIBZkFVX3lxTE9yRm9SLWlhend4WThUdU1QTEhtbE9kZ05Bamkxb0VVTXZQM1BabUdTempjd0RDVFl6R0JRZGZQMlpfOXluUURnaHhOQUUyakJCVnZ2aExGRmNaWjNmejVCVVF5SkFOdw?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-29T02:36:20+09:00"
-    },
-    {
-     "title": "106억달러 규모 만기 임박…비트코인 트레이더들, 3만5000달러까지 하락 대비해 헤지 유지",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTdkTjJTQnpWMG1YUVpZZmtVSTlucEZSRU5aVi11aEFsbG5qSi05ckplTU1IUi1qU2VOQV9jWWtJX29rUWY2SERscGc2V09CUmJKUW9vcGtTN0FvV0lBWHVHMU9nR001SVlpeTNPaUFHekNVNks4NFV1ZDJ3RlZVUGpBMXpmN1M3aDRXbkNNb2NCNUtOckVqY0kzYmlwSkwxQ21JbHlmUG5IczBDaUpaVVhoekcwUm82bG05VGxhOFNHaUZHd0Zn?oc=5",
-     "source": "CoinDesk",
-     "published": "2026-12-23T20:05:30+09:00"
-    },
-    {
-     "title": "비트코인 가격 전망: 수요 회복 조짐에 BTC 45,000달러 유지",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0NkdDlLVDRvNXJPTld0UTB1Y2Mtc2lXbzNIYW1OV19FalRKSGlOY0s3RzdjRmZrU3BrazJKaG5BV1JReEo4UHJSandVT1d6VDZMMTJsR2ZhV2pldVhKUk1SeFpUWmV2YVQ5RXlockxCUEFnRXJrUms1Vkh1b29NeWhMc0tSdmhheXpJUzlCa3BROFdxVU80NVVHNWNKT0lNTk5lTFM3TWFXUzdxTFNiWHNZaDdPWnIxaElCWE4yRGpwUGw4NjJkcHppVEV1UQ?oc=5",
-     "source": "www.tmgm.com",
-     "published": "2026-12-23T01:05:38+09:00"
-    },
-    {
-     "title": "비트코인 시세, 크리스마스 이브에 4만9000달러 근처…ETF에 1980만 달러 순유입",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRTgwMWZyTEdJbnhtbnlIaXhDazduSTBHMG5Lc1B2TWFKYThRQlpFV2tDN0RUV3JSOG9zN0pZOTFxTWVjNy04VFdxVVBvVFhUVGZXMHpvZzRvOFpWSUpKaU9ENXgzaGwtN1hURXZQOFFPWEZlWTFJ?oc=5",
-     "source": "FinanceFeeds",
-     "published": "2026-12-25T03:00:14+09:00"
-    }
-   ]
-  },
-  {
-   "category": "코인·생활재테크",
-   "score": 73.0,
-   "main_keyword": "국민연금",
-   "niche_keywords": [
-    "국민연금 납부액 조회",
-    "국민연금 조기수령"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 16,
-   "headlines": [
-    {
-     "title": "2027년 달라지는 제도 | 월급과 세금, 지원금 이렇게 바뀌어요",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5MUI1TGM1QW80Y2xZWS00NDVFVkJxS3RBbXExZ28tNmxqTksyWHlIS3l1djFIY1ZUblpza0NNdGY0VnVXTzBtaU90T0JhNXBvOFlhTF85ajNySXFYR2RDem1GSTF0amg0clBnRHNXdw?oc=5",
-     "source": "KB Think",
-     "published": "2026-12-24T08:00:00+09:00"
-    },
-    {
-     "title": "[2027년 달라지는 것들①] 국민연금 더 내고 월세 공제 더 받는다",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vVndBc2t1QXZZUVhsYkhPd3cwaTZBdU1hRzRISFhDekFOZ2doNFliNGxtTjhoUE5BV1cwMXA5NDNITW9NSVRBZHVmYUhPZW1qeUNFRmRPVGtKa1dhdjE2RWZpdGJXd9IBakFVX3lxTFBNcmt1dXBNcTlGWHpUcVRTcDZOQW9Rd2VDX2xYUnozcVNGZXVRcEU2bzNGQXFqVlJoUk9pQXlJZ2hoX1BqU1BXMHlCVXM3am5tNVdlUm1KajRmcWlDNklFZG54alRNQVpnUUE?oc=5",
-     "source": "센트럴경제",
-     "published": "2026-12-28T16:48:43+09:00"
-    },
-    {
-     "title": "2027년 세금·월급·연금·복지 혜택 이렇게 달라집니다",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjNqdlNRNlphWHA2cG9MckRPZkFLQ2ZSVmtfQWV1VXpxblE2dEF0b2VBZk05dzJtTnhFUHk0TzNjZjVlUHdBM2R2cGttc24wS18tZjJnWkQ3aENRYm1PcUVCZDRtcjFFcXp5RTM4Z01rNVc4bUVFeDlyenVyLTVKSTQ2UFcxaGNucTdYSkFmUnlMY1VjbThCdDk1ZlVYdTQ?oc=5",
-     "source": "데일리바이트",
-     "published": "2026-12-25T00:01:13+09:00"
-    },
-    {
-     "title": "2027년 새해 달라지는 제도, 최저임금·아동수당·월세공제",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40SmJYRWFhRFlEUEkxTFdTNC1qbnBEOW5DWjdGOFZ1bTdwZlIwc1Bmdkl2SXdwVWYzeHZJTjBEcDBCTnNpdEVRdFU0X1BYNW5sdW9aZ05Lc1RyRG5WOGp3NTdyaldsUEs1dGtj?oc=5",
-     "source": "https://www.diarypoint.com/",
-     "published": "2026-12-26T06:36:00+09:00"
-    },
-    {
-     "title": "국민연금 5년치 추납, 해 넘기면 90만원 더 낸다",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Vdm1xVk1BN0JrWXcyLUlSMUxZanVlbjEyemp2cEdITm43eFRTRVdzUHBrSS1wS2dPS3p6QTJ2aEgwR2JFaG5SY3E0ZVdRYXFJUkpKMFpLU2g3ejQ1V2VVUWQwZThaVkdmMmpV?oc=5",
-     "source": "대한데일리",
-     "published": "2026-12-26T14:57:40+09:00"
-    }
-   ]
-  },
-  {
-   "category": "코인·생활재테크",
-   "score": 73.0,
-   "main_keyword": "숨은 환급금",
-   "niche_keywords": [
-    "숨은 환급금 찾기 수수료",
-    "숨은 환급금 조회병원비"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 7,
-   "headlines": [
-    {
-     "title": "숨은 환급금 찾고 출산지원금 자동 신청…새해 알뜰혜택 3선",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BYVVpWGFDSFBReEJ5RFJaZGNmMG05bl9zbUlLUTFKNDFScTA2LWdsUzlNNmVISXEzTTQ4N1NYemtVZi0wN2pMbDNhU0p0dHhCQUl5ZzEzT2trdE3SAWBBVV95cUxNLUZkdEhHVzRCMjdFTEhieUpFNnVmVUhXUXJkNmZjTXEzQ25pTVROTEYwUVp6LXpRNUczSVhpZjk3dWN0VDRmNWI4cWxJUEVIR2Q5Vk9kVU9xNUJQVTZJNm4?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-29T10:00:04+09:00"
-    },
-    {
-     "title": "숨은 환급금 조회부터 출산지원금 자동신청까지…새해 알뜰혜택 3선",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBST3ZWVGc0Wng5aUhBc2xsQ0Fyd2RNN1RvRV9lSnd1b3AyXzByZDhnY0ZPOEVTaHNuXzl3djY5dE1EeWNHbVJEbjFoeHQzM0pnWGlPTXVncTRGR0JHR1FIX1NraXFFUDhPS1Vj?oc=5",
-     "source": "BBS불교방송",
-     "published": "2026-12-29T11:14:01+09:00"
-    },
-    {
-     "title": "숨은 환급금 찾고 출산지원금 자동신청…새해 알뜰혜택 받아볼까",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDc3d0pBdkVzTUR1aUhIdG5BY2syRHFlalBzblc2WC1sUm92RUhyazEzd1lraV9RSU4xM0JUTDMwUVp3ZkN4NVlvMkhmRVRpaFRNc3p3?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-29T11:07:34+09:00"
-    },
-    {
-     "title": "출산지원금·연말정산·세금환급금…새해 우리 가족이 챙겨야 할 혜택은?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CekRmT3RoeWIwR1RmQndwMVE0aG1ORi1yRng4bTMwdjgwT0NCbFV5MkVlX0RHaDZzSDYwei1rakJfQ0JFc0llcFRPVWRPbi1iN3BEUy1QLTFYdUlud2xZVlFyRkJQYlFK?oc=5",
-     "source": "키즈맘",
-     "published": "2026-12-29T10:04:21+09:00"
-    },
-    {
-     "title": "알아두면 유용한 공공서비스는…은행 앱서 숨은 세금 찾고, 출산 축하금은 자동 신청",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLXNOYUg1b1lmZUJleXNrOHZZVGNaQVpFSkpKdVVSTkYxdTJPSEUya2syMTdpWG1feU1leTJQdUxwaGtENDNPQ1JOMzZub0FJOHJFMTJR?oc=5",
-     "source": "헤럴드경제",
-     "published": "2026-12-29T11:09:07+09:00"
-    }
-   ]
-  },
-  {
-   "category": "여행",
-   "score": 73.0,
-   "main_keyword": "항공권",
-   "niche_keywords": [
-    "항공권가격비교사이트",
-    "항공권예약"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 14,
-   "headlines": [
-    {
-     "title": "\"새해 여행도 일본으로\"…오사카, 해외 항공권 예약 1위",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tUnpNQXZTWXE4MXFSWWJWVjEwZWJyNVc5UFNHVlZTTnF1U3dDU1E2alVCT3ozcEZxbXhsSTFmaWpFSEREbkVRNS0tZk1FLWM0aUtuaV9oeGR5WUwwdUVvYw?oc=5",
-     "source": "뉴스1",
-     "published": "2026-12-28T14:06:08+09:00"
-    },
-    {
-     "title": "2027년 상반기 항공권 예약 분석... 오사카 12.1% 1위, 1~2월 출발 85.1% 집중",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QZW9jWkpvcWF3YUROZjRPellSMWtWcjVOcnlqU0VSUnNrV1N5dkVtcmI5a2d0X2xUV0NSaTRVazhnbVRpR0NPN2djSF9SbHFnUThtT0VLM2Vpd2dfUnFTQmZXMjhJcEdBUmc?oc=5",
-     "source": "퍼블릭뉴스통신",
-     "published": "2026-12-28T17:54:02+09:00"
-    },
-    {
-     "title": "오사카 항공권 예약 1위…엔화 822원대 타고 1~2월 출발에 85.1% 몰렸다",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGNTNhcUVKZmhGd2xJdmpPMkZJTlVMUi1hZjRtMjdOVVFOUU1LeHVuOERFMUczWWF2akFiVlNmRUdZeWZ0ejdtYWhjcDY4N0cwTTFnR0RFZHo3bHZDMlozckYtcmxHOXBjR1hV?oc=5",
-     "source": "www.diarypoint.com",
-     "published": "2026-12-29T08:15:00+09:00"
-    },
-    {
-     "title": "한겨울 해외여행 준비하는 분들 주목… 일본행 항공권 9만 원대부터",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VOC0wSldfTGdtektHemQ0SXVqTkFITWtWQm40QWlLcFlSYWZVRlpMTzBwQU9udno0ZlR2YUpqTHRic1BHYzBWWFdSN05GU2gxVDRPTDlB?oc=5",
-     "source": "위키트리",
-     "published": "2026-12-23T15:38:00+09:00"
-    },
-    {
-     "title": "에어부산, 연말 항공권 특가… 일본 노선 9만원대부터",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZMmhfckpHVjlHVTRoMzFvb1hyUHFJdE5hdURXaG00bDl1aUE1REt2eUlLMENoSXVtRTRZeGZSb1FWamFZeUloVm5pbmFLa3F3bEFUM2NqcjBxdEFnZHZsTg?oc=5",
-     "source": "아시아경제",
-     "published": "2026-12-23T13:30:36+09:00"
-    }
-   ]
-  },
-  {
-   "category": "여행",
-   "score": 71.2,
-   "main_keyword": "해외여행",
-   "niche_keywords": [
-    "해외여행지순위",
-    "해외여행필수영어"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 13,
-   "headlines": [
-    {
-     "title": "트리니티항공, 노선 다변화로 연말·연초 해외여행 수요 잡는다",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeXRxRzg5N1ZWeXc0LV9fa0xsSk9SSVRVbnFGYzlXVFltYWlOUi1UZnVfakJheU95dHZNNmc2aGRNeEs1WktrQTltRXR5ZkFwQllpVElEZ1hTYkh3TndsdVNUVFF3QWRfNEZqV1A2RDk?oc=5",
-     "source": "위키리크스한국",
-     "published": "2026-12-22T17:25:06+09:00"
-    },
-    {
-     "title": "겨울방학 해외여행 필수품 ‘보조배터리’, 비행기에 몇 개까지 가져갈 수 있을까?",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9WeEhXMHhfRTB2ZHU4ZG5sbGFxMGp3cjVOXzZfOTNGVXJrbF9LLXVBTWRVVGxLVmpzRFlmaG1xMA?oc=5",
-     "source": "사회적경제뉴스",
-     "published": "2026-12-28T20:03:00+09:00"
-    },
-    {
-     "title": "2027년 여행 경비 아끼려면?…항공권 예약 시기가 중요",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYS1TaXM5NUVzTkpmNDF5MjBkOVBEdW9Qa285Zk5oV1NoanQ2d0x1cTBwcDA4U1h0QUJraDd0b1lhRVFiSzJTc0ExdFhwdC04ZWhwQXc5eVkzSzZfQUlEZXk3bUg?oc=5",
-     "source": "라디오코리아",
-     "published": "2026-12-26T07:48:31+09:00"
-    },
-    {
-     "title": "투어비스, 2027년 상반기 해외여행 예약",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERGVvQi1UQl9Fb2JGeTJoekxJdGF2NF9PaklELU9rMFhpNnBfX0R4UmJwS2ZWenBEMFFjN2c3d09YcTcxX3hlUVJoRDVtYVFQamtfelNHZjhGa1BQU0ZxbXVEZzN6a0h0N0xhajh1QXM?oc=5",
-     "source": "트래블데일리",
-     "published": "2026-12-28T22:52:34+09:00"
-    },
-    {
-     "title": "[달라진 해외여행 지도③] 달랏 3박 숙박비 26만원 절약…항공료 차이 1인당 13만원이 분기점",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlhLZzBDV0NDa0lhVWo5cnBXMlJoNUx3TThDVmJkcXFMTlVic3FEZHZyNkVPd2hQSVNtVDJjTVBJMnVUTEV6Qk01aWI3NzlBTUN2dmliY29qQlZ4c2lmUWtDMFBUakV1dXlNTDdiNkZPNG9TaE9Qb25aZkVQWm1EUVFn?oc=5",
-     "source": "글로벌이코노믹",
-     "published": "2026-12-29T03:00:00+09:00"
-    }
-   ]
-  },
-  {
-   "category": "코인·생활재테크",
-   "score": 69.3,
-   "main_keyword": "지원금",
-   "niche_keywords": [
-    "청년 안경지원금 방법",
-    "2027 민생지원금"
-   ],
-   "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 5,
-   "headlines": [
-    {
-     "title": "1월 돈 일정 10가지, 최저임금 1만700원·혼인지원금 100만원…월세 공제 1400만원은 1월에 낸 돈부터",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FdGYxMzdRWXFsSXZ3MWt6TUdGRDVJR25la3BDc05nQktURUZrMHdDQk1HbVlucFg4aFhvYWd3dDJjMHNwTHcyTGJuOUdQV2ZJT3gzTG15NDlwQ0JUZ1FfdFZIeHM1cVYwTjdLT1B1Q0xnTEE?oc=5",
-     "source": "경제시그널",
-     "published": "2026-12-26T08:00:00+09:00"
-    },
-    {
-     "title": "놓친 세금 돌려받고 정부 지원금 자동 신청…공공서비스 편리해진다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZDdqa1hvdTJDVjhkMngtRFlOeXJvM1BfbUJOV2VfandnTERhOFdjSHRGM0dWdTZ0elVDQWVUaW9rZFZTZ0NXc2FrclZIS3hPS0djX1dn?oc=5",
-     "source": "지디넷코리아",
-     "published": "2026-12-29T10:29:09+09:00"
-    },
-    {
-     "title": "놓친 세금 환급금부터 정부 지원금까지…생활밀착형 공공서비스 확대",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSDdmN0hTTTRvWGJwMU1nbGJpY2NyOF9ydjQ5TW1kMjlKdzdfMXlyMzBteG4xR1FteU5MSVZDTkZMS1FoRk1iOTNvNDFMakI5RWhlTndBUkZ3MTBzMTVjdWl4THEyTUxsSzVRTg?oc=5",
-     "source": "서울뉴스통신",
-     "published": "2026-12-29T10:30:00+09:00"
-    },
-    {
-     "title": "놓친 세금 찾고 지원금도 챙기고…새해 달라지는 공공서비스",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGJOOUpqX1NaUWtOalpPdGZUTlF2MjR5T2ZPRXpMZTUwSDM5RjZvUnhjSUJCb3QyTUNaREtpbzQ4S2pUb1RWMkxGMzFEMVFtRnR2aXFfYV9PZFhFRkp2QW55V3BXdGZxVTRNTE1NTm1iNVpqT2pRSWxuV1hDNmItXw?oc=5",
-     "source": "이데일리",
-     "published": "2026-12-29T10:00:05+09:00"
-    },
-    {
-     "title": "행안부 세금 환급·지원금 혜택 선정",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KMjNJbklmUWtqdG4wbFB1SkNHUDVvb2JUa29UWDlKajVqOWxXZTZMZmpOdTJsQ3dkUVpRZTZIZXNzcU9TVExVUzI5dw?oc=5",
-     "source": "재경일보",
-     "published": "2026-12-29T10:08:44+09:00"
-    }
-   ]
-  },
-  {
-   "category": "글로벌·문화(영문)",
-   "score": 67.2,
-   "main_keyword": "south korea",
-   "niche_keywords": [
-    "seoul south korea",
-    "korea hit record"
-   ],
-   "niche_source": "기사 제목 반복 표현(영문) + 보완",
-   "trend_traffic": null,
-   "news_coverage": 179,
-   "headlines": [
-    {
-     "title": "12 Biggest Things That Surprise Foreigners Visiting South Korea",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVF4dHp6bUFDTzFSNmJfX19BdjF6VEVmMkdaWjZFSDNjc0hySTlYaFpHSVdvUmMzUnF2QjdQOUZvdlNZTnh1QVRRa3dfck9UWTFPVnRIcTdJVVFlTEt5c1p3aWlUOVJNUmlOVEItalNwRm1oemR3X05jV3pmaXVFSW9DWWlrYmZlM3dxYjRSQnp4M3ZpNDhoejB4cnNITnNLS1ZzZm9n?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-19T22:30:00+09:00"
-    },
-    {
-     "title": "Foreign Workers in South Korea Reach Record 1.18 Million",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFl0M002SnJEVXJ3M1FHREs0dXA1TUViNS1lZHdodlhwTkRLSjZYb0J2X3ZLQ0R6cjQxc1RzdF9MckxQdVVDbVRTWUkwclJvSzNXUzFmd1pXQThvdmM0WERiSHBzMzdFUmpRRUVvNzA1QjhDWFJiQTNUT1huam1lbFdHa2ZkTUZzRXJKMkd3?oc=5",
-     "source": "조선일보",
-     "published": "2026-12-21T13:24:23+09:00"
-    },
-    {
-     "title": "Foreign students in South Korea surpass 500,000 amid K-culture boom",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWltVlBqQTBwbjZCYnFHWFRBek9ldnYxX1hINk9mUGFSZmtfeDhhdy03QjB0cmRoZlhTYVBCNklHTDA0SHoxSXJyOW9GcnRYdUpldGNMendfZ2xZdWUycjQxY1QxWXI0bUJzcHNXT0c2YUQ2TTFJWWFlbUs3cUZRVDFmNGsycWR0bEdySTZicWlXM2xNLUFSWXhOSjMyLXR2NnfSAaIBQVVfeXFMTmd2UjBDcEpKNW4zbHF3LVJjbDhINjFZcXVBUFVaNUkxa09JWnhHNlBvdDlKYnVpUnpGZkh0Z0NoQ2ZWZ05RaFhjdWNHNWFpS0hxdWMyWFdhYUdSZTRBM1FmWmRtRFVPYzNnMWZMR1B5OEpaSnZZTDVLMEx5Vzdrcl9iNVlTVnJPbzNwc3lsTFlhTGV1NTBuTFNselF2R01vNURR?oc=5",
-     "source": "Qazinform",
-     "published": "2026-09-10T16:00:00+09:00"
-    },
-    {
-     "title": "Iranian Cultural Week held at Hankuk University of Foreign Studies in South Korea",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0pUVjRlaVNiM1prSTBfT3hBS1BWRzlDaHozcUtxYnUxOEFVVTZWdWRrYjJta1NPQ1AzaGt4WHVhX1JFdy1aZmZRM05MdW1mNHF4UVV2bmw4bUg5VlllSGh5U3JOWk1TNFhDbl81N2NwcmpmOTNiNDJMckZqU1AwNEpXdWlXWGEyV2N5THBKaXlEd05iN2hKNWZsX3ZXTng4b1Fya0tQOVRMUQ?oc=5",
-     "source": "Tehran Times",
-     "published": "2026-11-15T17:00:00+09:00"
-    },
-    {
-     "title": "For foreigners in South Korea, getting hired is only the start",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTU1ak44NjlEMURMLWRwS3B5MjZ5NmMtSFBkN0plNEo4RW9PU1ZSX0FZcm1jc3Z4MVF4TTZYNEtZVTJ1cFNSM1BfcFdqWWF0bjkzeUwtSVJzYXVKbVpjb05nZHIwMkt2YVRodjhINXZoQVBhWl9pWmpFQXR5MFVvXzhWN3VBSFpfQXVRcHFMVmU?oc=5",
-     "source": "Asia News Network",
-     "published": "2026-10-05T16:00:00+09:00"
-    }
-   ]
-  },
-  {
-   "category": "글로벌·문화(영문)",
-   "score": 67.2,
-   "main_keyword": "crypto market",
-   "niche_keywords": [
-    "market today dec",
-    "crypto news bitcoin"
-   ],
-   "niche_source": "기사 제목 반복 표현(영문) + 보완",
-   "trend_traffic": null,
-   "news_coverage": 65,
-   "headlines": [
-    {
-     "title": "At year-end awards, foreign creators reflect on building a life in Korea",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xdzJxY0hQTHROQzBDSGtRWlpSVVl3SVlUV2FEQl9QYTlyQjE5T2EzVlZLcXFXUXVsUUlFdUlvTEt6Zi1sck5Ed2Zjb0lpZEgyMnJEaS02Yw?oc=5",
-     "source": "The Korea Herald",
-     "published": "2026-12-17T22:39:11+09:00"
-    },
-    {
-     "title": "Tourist arrivals to Korea jump as spending tops 10 trillion won",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSU00aDBrdHFtSWZHQzRVbDhGbllnMzIyQjZheHp6RkxxYWN5MjdHSWQ2ZmxROVgwUmZNM1BzNW55eVJUbEdPbDlSck5TQlZEaXFpNjhDd2tad0pKc2dXZXhpYkwwaUJiSHVMUmIyWWJRNmhsMlk0TWlWQXR1RUg0bXpUaDFTcElOOGIwdmtkdXd1bDg2VGQ1Mnh6RFhkUlFFektoUFpXQXJ5YlJOWkx0ZjhPNA?oc=5",
-     "source": "Korea JoongAng Daily",
-     "published": "2026-07-28T16:00:00+09:00"
-    },
-    {
-     "title": "Highway congestion builds on Chuseok as S. Koreans travel to hometowns",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR2EtSWN4YTZ6VHNubkhEWnhTS2F1NVBEZW53bDlSZUpodlpQZWZnaEZmdzVZdlFOb3BkaHVmc2NlN3ZlNkxIVTdrSW9ETEQxOXRCSGJodk1DZw?oc=5",
-     "source": "Yonhap News Agency",
-     "published": "2026-09-25T16:00:00+09:00"
-    },
-    {
-     "title": "Tourist arrivals to Korea jump as spending tops 10 trillion won",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSU00aDBrdHFtSWZHQzRVbDhGbllnMzIyQjZheHp6RkxxYWN5MjdHSWQ2ZmxROVgwUmZNM1BzNW55eVJUbEdPbDlSck5TQlZEaXFpNjhDd2tad0pKc2dXZXhpYkwwaUJiSHVMUmIyWWJRNmhsMlk0TWlWQXR1RUg0bXpUaDFTcElOOGIwdmtkdXd1bDg2VGQ1Mnh6RFhkUlFFektoUFpXQXJ5YlJOWkx0ZjhPNA?oc=5",
-     "source": "Korea JoongAng Daily",
-     "published": "2026-07-28T16:00:00+09:00"
-    },
-    {
-     "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-27T06:56:03+09:00"
-    }
-   ]
-  },
-  {
-   "category": "글로벌·문화(영문)",
-   "score": 65.5,
-   "main_keyword": "incheon seoul",
-   "niche_keywords": [
-    "ultimate guide incheon",
-    "incheon seoul sister"
-   ],
-   "niche_source": "기사 제목 반복 표현(영문) + 보완",
-   "trend_traffic": null,
-   "news_coverage": 10,
-   "headlines": [
-    {
-     "title": "Korean swimming culture explained: Guide to local pools and etiquette",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTDR2M3JMQWFJY05MNzZkc29FTzdvR1JzZmdJWlFOc3pDNzJoY2xoaXgxN0RNVDdYZ2RlYWZSX0lyTll2UWFDQ2ZWZE1lTktfNmhjdEk2WnA1dkR5cHNtNHhrNzVKTEY1eXdtcWVzMkhDN2hrSklibW1PSGU4aEhhbFhlQ3pLb2xTTEdSaTBJVTl1N2hlaElTd3Eza19XWk80SGwtUzh2dFhNcS1TX09YeHhnbklQY2tDbVBud0VhSkw1Tk9WcXlB0gHMAUFVX3lxTE5tN1JmR2pBeWNSVmQxenM1dEI4aF9nZ3VOZ0llLWw5V2R6aU10cHBhM2V0SktlQUNQMUlkRjJ3ZUJWcUI2NGM5TUdHN21vUkM1WW54aHZPMWQwWERWNXludl8xeXJVOWc3c2lrQlVnc3J4d25fejljZExkWDJYMGtvaEZuR0ZMSUFNeUlDN0t0UEtFeUpYNHdxSW15QVIxMWtDM0pQNm1PMkx2OC0yb3ZQZmowNjJMVEl6SDIzV21fbjJRM2o2YlFOc01aTw?oc=5",
-     "source": "The Korea Times",
-     "published": "2026-06-25T16:00:00+09:00"
-    },
-    {
-     "title": "K-culture lifts Korea's global image to record high: survey",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEk3NkxKNDFHRkp4WHFUN1phVE43YWlVZnlDSmJ5bnM3YUtuNDQ5X29rVHlTOWpuVk96akNQYmw4SnpFaVE1czl2TWsxTW85QXRVbGN4ZWdOYU5vS1doSnAzY1JhUHk2aUNpNy1Xd19RbWo4V3ppdVltWUFzdVNmajNKUURHQzNXclFxLU9uSmpDWnZHbkFRdUZvc3BiM0ZYWXRhdnNEaDhyRmp0cjVKa1dB0gG3AUFVX3lxTE95Z3VOZzA2MWFrSHBleVl1S0VHVHR6ZWJqNGo1a1pEOE5tUXRhSFU4ZUxGM1NhdFNGQXhyRHZnZVB2ZF9obVRRcDdHeHBMbU1wM1pGQnBfQ2U3bDhBNGpMbUZYZEU3ellvVXlDMTRnRE1XaWdETGZac2tOMkUzRXdqajMwLUZISjdzWnJ3LTdlZWRTRFI2Q3c0dVlhcWxMaE0zQ0JQdWo0dDdUQ0J4eEd6a2lIOGVLWQ?oc=5",
-     "source": "The Korea Times",
-     "published": "2026-01-20T17:00:00+09:00"
-    },
-    {
-     "title": "From Mockery to Pride: 'National Pride' Trend Mirrors Korea's Global Rise",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkhMeUI4NnlubWJTWWU1N1FCVUM4NnMzTW9ieTFtNWg0elItaUlmZkgyX090NDB5a2NqRklrUjl6RFBRd3lEai1LSHdkZ0tLVC1ablVEOWRsSFdQOFF1dXRMNFFia0U0Q2VkRzBwM2U2MUFpNFFoMlZhOURKLVV3QXRkbmpJeUtP?oc=5",
-     "source": "조선일보",
-     "published": "2025-11-08T17:00:00+09:00"
-    },
-    {
-     "title": "S. Korea to introduce new K-culture training, workation visas",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzczljdUgxNTg2eHI4TWhTT2UzSTBHblJ6S1hGOEZVcXNOaWUzTWxreWo5eXhIeEFZX3BpYXQ5UGtxQkVXNFpWSXhldzlxY05pTzFqaHo1cjJzQQ?oc=5",
-     "source": "Yonhap News Agency",
-     "published": "2024-06-17T16:00:00+09:00"
-    },
-    {
-     "title": "Diljit Dosanjh Enjoys Snowfall And Korean Food In Seoul Ahead Of Aura India Tour Finale | See Pics",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMFZuODhOYU9ZVnVGSFpYTV9JTlNhVk90c2F0aW8wbFM0dnNhcTk1T1RKSGo5UG5OMUR4RjJ3VEhCRW1VTFRtRkdwb0E2SlJZUTVoYWw1YlVtcXlWMk5EeEN4MlVyQ3dmUTVNNURfZThFZ3JuOHNFNFVVTU5vTkxMSzJLYWdxTDQ2cVNIZjh0Q044Y2JieFpHNi16NDg5aEtrUElIWWV6NXFqMDJJVC03SFVoakhfRXo0ZlpmYmllYTJ2UnZXZjE5bWVHYndhOW1TQUxWSmdLNWhxQmvSAegBQVVfeXFMTXcxTjBuQWNjMFVGN2tzTVQ0TU9Mc0YweUMtTXpFQW5ZRFBING41WW82S0pTSUhGNUx6U0hVc0k5OUFTSmtpYi15TjlPb3VESllIZ3RLR1dhUmhMNWROQThlNERmZEt0TUUwNk0yWVpnSXZ0VHYwdm5hcXluQ2JMXzdkZFFFMDc0N3VycDFFQWJPSzlyYlBhbkZsTEpvLUZPSFdNc3hUdzNKRTEyMl8yVXJoSzR4VjBpT2R5RFVYbGtvU2Y5TXEzc21obnB3QUJONDNmb21VaDVGaldKc1BtMEdIcWdnUV9KTw?oc=5",
-     "source": "Outlook India",
-     "published": "2026-12-28T17:19:07+09:00"
-    }
-   ]
-  },
-  {
-   "category": "블록브리핑(코인·거시)",
-   "score": 63.1,
+   "score": 91.8,
    "main_keyword": "트럼프",
    "niche_keywords": [
     "트럼프 이재명",
     "트럼프 김정은"
    ],
    "niche_source": "네이버 자동완성",
-   "trend_traffic": null,
-   "news_coverage": 4,
+   "trend_traffic": 500,
+   "news_coverage": 5,
    "headlines": [
     {
      "title": "뉴욕｜산타랠리 남은 6거래일…연준의 금리와 트럼프의 펜에 달렸다",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82OGZuZXRValEyUTk1TFpFSkYwZzFWX1RPRFhmTS1nN3dFNUoyc2FNU2lwdmwwZlNQR3lNVEFlcm5sMzd3WmpHdDM2X1VjZTljc1gxZ0VZYTYtRjNQRXdUSzFBbDZUc0VaN3c?oc=5",
      "source": "OBC 뉴스",
      "published": "2026-12-28T08:07:53+09:00"
+    },
+    {
+     "title": "미국 기업 내년 가격 4.4% 인상 전망, 트럼프 압박에도 연준 추가 긴축에 한국 증시 부담",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HU0RHMEhEZXpiVk00SDBYMURiWmtlVG05Yk1wNVNZUzI0bThhUWxVUHlEM2hHQ3F3WVc0WDJZX2x2SW1QUmlNY1hlS0VsVjF5bEFMUWx3cw?oc=5",
+     "source": "허프포스트코리아",
+     "published": "2026-12-29T16:39:58+09:00"
     },
     {
      "title": "도널드 트럼프, 연준 금리인상 후 2.3조 달러 증시 충격 탓",
@@ -482,7 +48,391 @@
   },
   {
    "category": "블록브리핑(코인·거시)",
-   "score": 54.0,
+   "score": 73.0,
+   "main_keyword": "비트코인",
+   "niche_keywords": [
+    "비트코인 하락이유",
+    "비트코인 갤러리"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 46,
+   "headlines": [
+    {
+     "title": "비트코인 시세…크리스마스 랠리에 급등하며 5만달러 돌파",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONU9WUTlGbV8yWDRLTEJ4dVRrWUR4S0NRVkdDaTBFbWw0SGhHczJycGhLUDNQenUzSWN1MlVGZVVhRHZ0a180enNaU01UdUtDQU9LdHlrREtwaU1wd3g1YlFKWktOVlVsaEtJVWc5UFJULTBfYmpGT2RKdW1lb1FwZFBBTU45QnhxSHFOWUlxTWpyTGhOdzQyVW1KUGZOU28tb01SVXhyTDl5bXpZLUNwbFlTR3k0UQ?oc=5",
+     "source": "CoinDesk",
+     "published": "2026-12-25T20:21:34+09:00"
+    },
+    {
+     "title": "비트코인, 내년 말 8만달러 회복 전망",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94UHBMWllscUFkYnNNWTVzWDJldlVvNEEwQzVrZGZYM2tES2JpazdJX2s2cFJud1F4dFQxalRScG1tbl9ZMUFhVDdwMVBMZ041R3M3MkFrT29OMVRsbldMSNIBZkFVX3lxTE9yRm9SLWlhend4WThUdU1QTEhtbE9kZ05Bamkxb0VVTXZQM1BabUdTempjd0RDVFl6R0JRZGZQMlpfOXluUURnaHhOQUUyakJCVnZ2aExGRmNaWjNmejVCVVF5SkFOdw?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-29T02:36:20+09:00"
+    },
+    {
+     "title": "2026년, 2027년, 2028~2030년 및 향후 비트코인(BTC) 가격 전망·예측",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODd3Z3hHWmV0UlZxTElGekRsb1VCbnFHVldIdkJJY3d1eGRONXRrQjRnNFdPZGFPVXhHZHQ3ZnJJNUpaRkdFX2F4VzM1a2JmeTdYWmxQNnVYT0g5Y291ZzJfVmR0OTJNVUVTZGpEVFFyaGpfUVhNbWxaVEtVRjc3U1dJcmtMRXVI?oc=5",
+     "source": "LiteFinance",
+     "published": "2026-12-23T17:00:00+09:00"
+    },
+    {
+     "title": "1만 달러에서 133만 달러까지: 2026년 가장 파격적인 비트코인 가격 전망",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNXY3FWZC1IRjZjbmR5eEJldnB4VEhwWThLT2FmcnZSQ3kzUkZYbThnNE9CLTkwRW1vLXZPb0otZnd5VjQ5b0RSZ2M0Q3BocERqVjdvSUNsd0J0Y0ZWajljdm1mcEY3UnBfbmV4SEQwYjl4Rks3MnphSFpoVEY1aWh0dlhFUS1yVy1aekhCdGM0QTQ1RTZSZ296RzhwUWhZM01saVpoa3k4bDFPWmx3MFctUXEyUktHYmo5Z0t2eVdfVy1Ld0lLNy10eVFuWGtBd1l2UzVn?oc=5",
+     "source": "Bitcoin News",
+     "published": "2026-12-27T09:07:33+09:00"
+    },
+    {
+     "title": "비트코인 가격 전망: BTC가 2022년 가격 패턴을 반복하고 강세 다이버전스를 보인다고 마이클 반 데 포페가 밝혀",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUE1KSWIxN3hqdkFFSnFXN1c5XzM2UzQtX0tlcWs5SFU0QjF4MmpMM19zYTRSd3BjWVFVSFBjd2FFbGs3SUR2UEpIQmlNZk5Wd1VGdnVRdE1fZTJZVFBpVnBXRnVXUFVaT2UyMVZPblZ5RTJDZ011QXFPNXI4YzNuT040RG9TYnVJUVNJT0x3aEpFdw?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-25T23:36:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "코인·생활재테크",
+   "score": 73.0,
+   "main_keyword": "연말정산",
+   "niche_keywords": [
+    "연말정산 환급금 조회",
+    "연말정산 계산기"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 17,
+   "headlines": [
+    {
+     "title": "부양가족 소득요건 100만→300만원, 부모님 국민연금 연 812만원까지 공제 가능 추산…올해 연말정산은 아직",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VbjNnVktLdUlONFBaX2FPUWJ6NkRXa3pvek9XeHZuVURIQmYyQjBrVlRVdmZvWU11LWl2NUhBY1ZPMUtkaHhXN0MwdExUOEtZc21kX0pvZW1vbXFxNDF5WXA5bFhzYk5VV01PTUVDNU9PSEU?oc=5",
+     "source": "경제시그널",
+     "published": "2026-12-24T08:00:00+09:00"
+    },
+    {
+     "title": "기부금 연말정산 세액 공제 한도?",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyeUx4RE5CUzdXMUNsV09UYU5SbG5mWko4T255S282c0hCRDBaMjlPakdCamloYjZrRU9qLTl1SDhMZHVfM2x2UmhoLVVrSVZFaHVqZFdFdDQteFNqOWdqWjV5Slc?oc=5",
+     "source": "bnt뉴스",
+     "published": "2026-12-28T12:32:17+09:00"
+    },
+    {
+     "title": "연금계좌, 언제 얼마나 넣어야 세액공제 유리?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0Q09LaEs5LXJOZDk0bGhSaHg4eWxkS2VtaVo2ekxkZXVDRFNScDlQUVRLNFJpSWxoRjhtM3pmYUVGRkxaOTlnRlBHYzN4VnM0SkNQSUw2WnhsT1kwM0lmazJUZmY2M0h6U2dQUnZieWFUaXdLaEFkV3J30gF6QVVfeXFMUHlTQW1tbkVOMVVySU9NWXBxZ3FNaE5SZnpPeGFjbjZqUmE5ZDdpT0NzLUFwc0ZrLUhNc2N0UXdLNW5nd0VRNkVCVXMwR296YUtMSlVyQmpmdXF0aWJVVEpZSkNkYVQtQ3JLcUFfRklESzZoVDVZZmo5TUE?oc=5",
+     "source": "MBC 뉴스",
+     "published": "2026-12-28T12:14:26+09:00"
+    },
+    {
+     "title": "연말정산 절세 마지막 기회…연금저축·IRP 세액공제 얼마나 받나",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JMlBRX0MtZkZQaXpTUDFWRmdlLTczOC03TFJIZTM4bklFV2thcmJZSHpqVFRLck44RkU0VFpQNXdrSERqY3JURHFIMURHU2hVMFc1WmVyNFY3Ti1ETFNSV24yWTRzMXZRWmhqcw?oc=5",
+     "source": "뉴시안",
+     "published": "2026-12-29T13:20:00+09:00"
+    },
+    {
+     "title": "한국세무사회, '2026 연말정산 세무' 발간",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUaXNGWDZDR1l0cDNwYzBZbDhsSTc5MlBNV1pYQmg5YWU2RlY3VzlGSHo2cXZlVkJLTDJjU1pZMDhLWVRPQTVCc1pZdXpJMDZ5RDVUZUpzeDhvODNDR0RvMHdOMGE?oc=5",
+     "source": "한국세정신문",
+     "published": "2026-12-30T09:06:03+09:00"
+    }
+   ]
+  },
+  {
+   "category": "코인·생활재테크",
+   "score": 73.0,
+   "main_keyword": "국민연금",
+   "niche_keywords": [
+    "국민연금 납부액 조회",
+    "국민연금 조기수령"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 15,
+   "headlines": [
+    {
+     "title": "2027년 달라지는 제도 | 월급과 세금, 지원금 이렇게 바뀌어요",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5MUI1TGM1QW80Y2xZWS00NDVFVkJxS3RBbXExZ28tNmxqTksyWHlIS3l1djFIY1ZUblpza0NNdGY0VnVXTzBtaU90T0JhNXBvOFlhTF85ajNySXFYR2RDem1GSTF0amg0clBnRHNXdw?oc=5",
+     "source": "KB Think",
+     "published": "2026-12-24T08:00:00+09:00"
+    },
+    {
+     "title": "[2027년 달라지는 것들①] 국민연금 더 내고 월세 공제 더 받는다",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vVndBc2t1QXZZUVhsYkhPd3cwaTZBdU1hRzRISFhDekFOZ2doNFliNGxtTjhoUE5BV1cwMXA5NDNITW9NSVRBZHVmYUhPZW1qeUNFRmRPVGtKa1dhdjE2RWZpdGJXd9IBakFVX3lxTFBNcmt1dXBNcTlGWHpUcVRTcDZOQW9Rd2VDX2xYUnozcVNGZXVRcEU2bzNGQXFqVlJoUk9pQXlJZ2hoX1BqU1BXMHlCVXM3am5tNVdlUm1KajRmcWlDNklFZG54alRNQVpnUUE?oc=5",
+     "source": "센트럴경제",
+     "published": "2026-12-28T16:48:43+09:00"
+    },
+    {
+     "title": "2027년 세금·월급·연금·복지 혜택 이렇게 달라집니다",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjNqdlNRNlphWHA2cG9MckRPZkFLQ2ZSVmtfQWV1VXpxblE2dEF0b2VBZk05dzJtTnhFUHk0TzNjZjVlUHdBM2R2cGttc24wS18tZjJnWkQ3aENRYm1PcUVCZDRtcjFFcXp5RTM4Z01rNVc4bUVFeDlyenVyLTVKSTQ2UFcxaGNucTdYSkFmUnlMY1VjbThCdDk1ZlVYdTQ?oc=5",
+     "source": "데일리바이트",
+     "published": "2026-12-25T00:01:13+09:00"
+    },
+    {
+     "title": "“군대·육아로 빈 기간이 있다면”.. 국민연금 추납, 60세 전에 신청해야 하는 이유",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVUWZSbnFPQUtQY0Z4R1JYWHNnNVpLcWxNR3dFd25GLUJVUFMxNkRMSkxvMWREWTdnLXB2V2c5Q00xczFaX1E?oc=5",
+     "source": "Daum",
+     "published": "2026-12-27T15:25:32+09:00"
+    },
+    {
+     "title": "국민연금 5년치 추납, 해 넘기면 90만원 더 낸다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Vdm1xVk1BN0JrWXcyLUlSMUxZanVlbjEyemp2cEdITm43eFRTRVdzUHBrSS1wS2dPS3p6QTJ2aEgwR2JFaG5SY3E0ZVdRYXFJUkpKMFpLU2g3ejQ1V2VVUWQwZThaVkdmMmpV?oc=5",
+     "source": "대한데일리",
+     "published": "2026-12-26T14:57:40+09:00"
+    }
+   ]
+  },
+  {
+   "category": "코인·생활재테크",
+   "score": 71.2,
+   "main_keyword": "지원금",
+   "niche_keywords": [
+    "청년 안경지원금 방법",
+    "2027 민생지원금"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 17,
+   "headlines": [
+    {
+     "title": "1월 돈 일정 10가지, 최저임금 1만700원·혼인지원금 100만원…월세 공제 1400만원은 1월에 낸 돈부터",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FdGYxMzdRWXFsSXZ3MWt6TUdGRDVJR25la3BDc05nQktURUZrMHdDQk1HbVlucFg4aFhvYWd3dDJjMHNwTHcyTGJuOUdQV2ZJT3gzTG15NDlwQ0JUZ1FfdFZIeHM1cVYwTjdLT1B1Q0xnTEE?oc=5",
+     "source": "경제시그널",
+     "published": "2026-12-26T08:00:00+09:00"
+    },
+    {
+     "title": "놓친 세금 돌려받고 정부 지원금 자동 신청…공공서비스 편리해진다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZDdqa1hvdTJDVjhkMngtRFlOeXJvM1BfbUJOV2VfandnTERhOFdjSHRGM0dWdTZ0elVDQWVUaW9rZFZTZ0NXc2FrclZIS3hPS0djX1dn?oc=5",
+     "source": "지디넷코리아",
+     "published": "2026-12-29T10:29:09+09:00"
+    },
+    {
+     "title": "숨은 환급금 찾고 지원금 자동 신청…새해 더 편리해지는 공공 서비스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZ3Y3Q1FlSW9SSWVJck9CUUI3MXl4cjVfRGM3RnNkdy11MmFTNVhKRHp2MnVaRl8xNlFjaGNqWlhBMUpYSlZyNkptVFdtQnR1MWt6ZDQ0dlBQNTQ?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2026-12-29T14:24:00+09:00"
+    },
+    {
+     "title": "놓친 세금 찾고 지원금도 챙기고…새해 달라지는 공공서비스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVi1KU0hIR1BXS3dUSVlFTmhzVWxGN1Y3TkZBODlyUm9BQzJlWlNNUGxWZTZtR0EzUG1ZRERqcmJtZGNPZjE4SlIzNG4tY0RydE13dFBGNW5UQ2VBcWowZDQxOVBJX1NMODZj?oc=5",
+     "source": "이데일리",
+     "published": "2026-12-29T10:00:05+09:00"
+    },
+    {
+     "title": "숨은 환급금 찾고 출산지원금 자동 신청…새해 알뜰혜택 3선",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BYVVpWGFDSFBReEJ5RFJaZGNmMG05bl9zbUlLUTFKNDFScTA2LWdsUzlNNmVISXEzTTQ4N1NYemtVZi0wN2pMbDNhU0p0dHhCQUl5ZzEzT2trdE3SAWBBVV95cUxNLUZkdEhHVzRCMjdFTEhieUpFNnVmVUhXUXJkNmZjTXEzQ25pTVROTEYwUVp6LXpRNUczSVhpZjk3dWN0VDRmNWI4cWxJUEVIR2Q5Vk9kVU9xNUJQVTZJNm4?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-29T10:00:04+09:00"
+    }
+   ]
+  },
+  {
+   "category": "여행",
+   "score": 71.2,
+   "main_keyword": "항공권",
+   "niche_keywords": [
+    "항공권가격비교사이트",
+    "항공권예약"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 28,
+   "headlines": [
+    {
+     "title": "한겨울 해외여행 준비하는 분들 주목… 일본행 항공권 9만 원대부터",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VOC0wSldfTGdtektHemQ0SXVqTkFITWtWQm40QWlLcFlSYWZVRlpMTzBwQU9udno0ZlR2YUpqTHRic1BHYzBWWFdSN05GU2gxVDRPTDlB?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-23T15:38:00+09:00"
+    },
+    {
+     "title": "에어부산, 연말 항공권 특가… 일본 노선 9만원대부터",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS2RMbVVlS3ZwdUpmT2xmQXFMTUlHaWEtRlJCLU5lQ3EtQkdnU1M2OEtoNVBVaVdxdzdnTG9jV3FTYzN0aGI5NEVrR2VkMXJ0ZnBLQ21XSkg4THVETkVjbVl2a0dFYlFsT3FTa1pidVNwNjd3U2tnYkR6M0lyZW4ya1VB?oc=5",
+     "source": "아시아경제",
+     "published": "2026-12-23T13:00:00+09:00"
+    },
+    {
+     "title": "\"새해 여행도 일본으로\"…오사카, 해외 항공권 예약 1위",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tUnpNQXZTWXE4MXFSWWJWVjEwZWJyNVc5UFNHVlZTTnF1U3dDU1E2alVCT3ozcEZxbXhsSTFmaWpFSEREbkVRNS0tZk1FLWM0aUtuaV9oeGR5WUwwdUVvYw?oc=5",
+     "source": "뉴스1",
+     "published": "2026-12-28T14:06:08+09:00"
+    },
+    {
+     "title": "2027년 상반기 항공권 예약 분석... 오사카 12.1% 1위, 1~2월 출발 85.1% 집중",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QZW9jWkpvcWF3YUROZjRPellSMWtWcjVOcnlqU0VSUnNrV1N5dkVtcmI5a2d0X2xUV0NSaTRVazhnbVRpR0NPN2djSF9SbHFnUThtT0VLM2Vpd2dfUnFTQmZXMjhJcEdBUmc?oc=5",
+     "source": "퍼블릭뉴스통신",
+     "published": "2026-12-28T17:54:02+09:00"
+    },
+    {
+     "title": "오사카 항공권 예약 1위…엔화 822원대 타고 1~2월 출발에 85.1% 몰렸다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGNTNhcUVKZmhGd2xJdmpPMkZJTlVMUi1hZjRtMjdOVVFOUU1LeHVuOERFMUczWWF2akFiVlNmRUdZeWZ0ejdtYWhjcDY4N0cwTTFnR0RFZHo3bHZDMlozckYtcmxHOXBjR1hV?oc=5",
+     "source": "https://www.diarypoint.com/",
+     "published": "2026-12-29T08:15:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "여행",
+   "score": 71.2,
+   "main_keyword": "해외여행",
+   "niche_keywords": [
+    "해외여행지순위",
+    "해외여행필수영어"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 14,
+   "headlines": [
+    {
+     "title": "겨울방학 해외여행 필수품 ‘보조배터리’, 비행기에 몇 개까지 가져갈 수 있을까?",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9WeEhXMHhfRTB2ZHU4ZG5sbGFxMGp3cjVOXzZfOTNGVXJrbF9LLXVBTWRVVGxLVmpzRFlmaG1xMA?oc=5",
+     "source": "사회적경제뉴스",
+     "published": "2026-12-28T20:03:00+09:00"
+    },
+    {
+     "title": "2027년 여행 경비 아끼려면?…항공권 예약 시기가 중요",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYS1TaXM5NUVzTkpmNDF5MjBkOVBEdW9Qa285Zk5oV1NoanQ2d0x1cTBwcDA4U1h0QUJraDd0b1lhRVFiSzJTc0ExdFhwdC04ZWhwQXc5eVkzSzZfQUlEZXk3bUg?oc=5",
+     "source": "라디오코리아",
+     "published": "2026-12-26T07:48:31+09:00"
+    },
+    {
+     "title": "투어비스, 2027년 상반기 해외여행 예약",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERGVvQi1UQl9Fb2JGeTJoekxJdGF2NF9PaklELU9rMFhpNnBfX0R4UmJwS2ZWenBEMFFjN2c3d09YcTcxX3hlUVJoRDVtYVFQamtfelNHZjhGa1BQU0ZxbXVEZzN6a0h0N0xhajh1QXM?oc=5",
+     "source": "트래블데일리",
+     "published": "2026-12-28T22:52:34+09:00"
+    },
+    {
+     "title": "올해도 일본, 내년엔 짧게 자주…한국인 해외여행 결산 보니",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rd2YzZUlJeGdMVlRmOFV1VkZaYlpwQjFDalNZSXBRLTlUQ0FuUElvdG9aT1BsbC1sNTlTOXFSZEVaVFFPVzgtYTlrSTRzNXEteVgyNg?oc=5",
+     "source": "매일경제",
+     "published": "2026-12-26T11:42:46+09:00"
+    },
+    {
+     "title": "[달라진 해외여행 지도③] 달랏 3박 숙박비 26만원 절약…항공료 차이 1인당 13만원이 분기점",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlhLZzBDV0NDa0lhVWo5cnBXMlJoNUx3TThDVmJkcXFMTlVic3FEZHZyNkVPd2hQSVNtVDJjTVBJMnVUTEV6Qk01aWI3NzlBTUN2dmliY29qQlZ4c2lmUWtDMFBUakV1dXlNTDdiNkZPNG9TaE9Qb25aZkVQWm1EUVFn?oc=5",
+     "source": "글로벌이코노믹",
+     "published": "2026-12-29T03:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "글로벌·문화(영문)",
+   "score": 67.2,
+   "main_keyword": "south korea",
+   "niche_keywords": [
+    "seoul south korea",
+    "korea hit record"
+   ],
+   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "trend_traffic": null,
+   "news_coverage": 151,
+   "headlines": [
+    {
+     "title": "At year-end awards, foreign creators reflect on building a life in Korea",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xdzJxY0hQTHROQzBDSGtRWlpSVVl3SVlUV2FEQl9QYTlyQjE5T2EzVlZLcXFXUXVsUUlFdUlvTEt6Zi1sck5Ed2Zjb0lpZEgyMnJEaS02Yw?oc=5",
+     "source": "The Korea Herald",
+     "published": "2026-12-17T22:39:11+09:00"
+    },
+    {
+     "title": "Foreign Workers in South Korea Reach Record 1.18 Million",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFl0M002SnJEVXJ3M1FHREs0dXA1TUViNS1lZHdodlhwTkRLSjZYb0J2X3ZLQ0R6cjQxc1RzdF9MckxQdVVDbVRTWUkwclJvSzNXUzFmd1pXQThvdmM0WERiSHBzMzdFUmpRRUVvNzA1QjhDWFJiQTNUT1huam1lbFdHa2ZkTUZzRXJKMkd3?oc=5",
+     "source": "조선일보",
+     "published": "2026-12-21T13:24:23+09:00"
+    },
+    {
+     "title": "Iranian Cultural Week held at Hankuk University of Foreign Studies in South Korea",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0pUVjRlaVNiM1prSTBfT3hBS1BWRzlDaHozcUtxYnUxOEFVVTZWdWRrYjJta1NPQ1AzaGt4WHVhX1JFdy1aZmZRM05MdW1mNHF4UVV2bmw4bUg5VlllSGh5U3JOWk1TNFhDbl81N2NwcmpmOTNiNDJMckZqU1AwNEpXdWlXWGEyV2N5THBKaXlEd05iN2hKNWZsX3ZXTng4b1Fya0tQOVRMUQ?oc=5",
+     "source": "Tehran Times",
+     "published": "2026-11-15T17:00:00+09:00"
+    },
+    {
+     "title": "For foreigners in South Korea, getting hired is only the start",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTU1ak44NjlEMURMLWRwS3B5MjZ5NmMtSFBkN0plNEo4RW9PU1ZSX0FZcm1jc3Z4MVF4TTZYNEtZVTJ1cFNSM1BfcFdqWWF0bjkzeUwtSVJzYXVKbVpjb05nZHIwMkt2YVRodjhINXZoQVBhWl9pWmpFQXR5MFVvXzhWN3VBSFpfQXVRcHFMVmU?oc=5",
+     "source": "Asia News Network",
+     "published": "2026-10-05T16:00:00+09:00"
+    },
+    {
+     "title": "South Korea beats foreign student target, but struggles to keep them",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0hCbWNDZWdDNXdZdnJHVG1jNEV6SWdlVlV4dy1XNWgyanJKYWxUZTBKdkpRQjZiZmEzak04N09YMWxkY3R1QzJiR2VINF9FRGIzWTE0M3BsTE95T2tEdHNxZWRTV2lvTWpBVmd6MWRvTzR4X2NIVHNlMWNjdWlwRUpWVEpzblhoTHFTdndWbS1ZWVp5VmllNkRLMFZlTHZQUUptY3NyYW1kamtWa2VSTUdTTE1MWmUzRlRMVkdPUVdVenPSAcMBQVVfeXFMTkMwQW15MFg1d1NLRG5CbUlreHNGbjI1dGQwQWtLcXY2RzMxc0ZUU0dXMko0eFZ5RjF5S0Uwbl9lYWxraTBFeUNwb2hMeGtOd3ZOVWY0Nm9ta2Jfa08zMXFaSW44WTdTQ2VzWWFDTlhWREUzdFR2VXNucXRjSXhRczdEMU5LVVJpSFdSa05mTlBhR2M1Z29sd1d3SVpveWxnRUNwbUhtWVhlbTRRZE1OQ2R3bm9LRE5JR0YzOUplVjFVSGc0?oc=5",
+     "source": "South China Morning Post",
+     "published": "2026-09-21T16:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "글로벌·문화(영문)",
+   "score": 67.2,
+   "main_keyword": "crypto market",
+   "niche_keywords": [
+    "market today dec",
+    "crypto security"
+   ],
+   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "trend_traffic": null,
+   "news_coverage": 70,
+   "headlines": [
+    {
+     "title": "What it’s like to live and work in Seoul",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOFVjN1VxWTlabFozV1lUVTBiRmhLTm5aR0hHd3RIaEpKSi1mVjY5NjNoV0c2Rm9vZW1KcTNGeEwtdWk4Wk1WVU1SZld3WDdzam4zOGd3WWpianFuaGJ5X1VqLTA2VnFVVlk1S2tPdjJVa25jdWpxOHNBTmpLVGhQcWtfVEV3RHl0?oc=5",
+     "source": "Raconteur",
+     "published": "2023-07-17T16:00:00+09:00"
+    },
+    {
+     "title": "South Korean police tell tourists on holiday island Jeju to behave",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtYTE3MzVyc25GQkh3SEJ5RVdRRU5sM3drenY2OV9oLU5DeVRxNkFzMC1yRHlfYW5YbUxJcW00UWpYSFJqUWZYeUhpcGlYaWItMkFlUkZNM3ppZw?oc=5",
+     "source": "BBC",
+     "published": "2025-08-20T16:00:00+09:00"
+    },
+    {
+     "title": "I Went To Seoul On A ‘Skincation’ — These 3 Treatments Were Worth It",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU5WS0Zkd3JxalFQczZJUVF2aHJQV2JvNXhIM1V5blF6MFRGMENkb1NsY0kweEg0Z2o3U3NkalpLb3ZDZnQ1ck9hYXZYNHVHYVRmZmdWNGhOUlRsWkhlaS1QZmVoUzVJTnlPWEJwc3lVOXEtc2F5LWVvbmhBUjR1Vw?oc=5",
+     "source": "Refinery29",
+     "published": "2026-12-07T17:00:00+09:00"
+    },
+    {
+     "title": "Diljit Dosanjh Enjoys Snowfall And Korean Food In Seoul Ahead Of Aura India Tour Finale | See Pics",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMFZuODhOYU9ZVnVGSFpYTV9JTlNhVk90c2F0aW8wbFM0dnNhcTk1T1RKSGo5UG5OMUR4RjJ3VEhCRW1VTFRtRkdwb0E2SlJZUTVoYWw1YlVtcXlWMk5EeEN4MlVyQ3dmUTVNNURfZThFZ3JuOHNFNFVVTU5vTkxMSzJLYWdxTDQ2cVNIZjh0Q044Y2JieFpHNi16NDg5aEtrUElIWWV6NXFqMDJJVC03SFVoakhfRXo0ZlpmYmllYTJ2UnZXZjE5bWVHYndhOW1TQUxWSmdLNWhxQmvSAegBQVVfeXFMTXcxTjBuQWNjMFVGN2tzTVQ0TU9Mc0YweUMtTXpFQW5ZRFBING41WW82S0pTSUhGNUx6U0hVc0k5OUFTSmtpYi15TjlPb3VESllIZ3RLR1dhUmhMNWROQThlNERmZEt0TUUwNk0yWVpnSXZ0VHYwdm5hcXluQ2JMXzdkZFFFMDc0N3VycDFFQWJPSzlyYlBhbkZsTEpvLUZPSFdNc3hUdzNKRTEyMl8yVXJoSzR4VjBpT2R5RFVYbGtvU2Y5TXEzc21obnB3QUJONDNmb21VaDVGaldKc1BtMEdIcWdnUV9KTw?oc=5",
+     "source": "Outlook India",
+     "published": "2026-12-28T17:19:07+09:00"
+    },
+    {
+     "title": "Seoul raises travel alert, urges citizens to leave Saudi Arabia",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BOUkwWHJkS2RWWDY1dkowa29IUjVtYlgzSFhEZ3ZIa2s2N0hoc1dKVnF3eG9KcjZ1a0tkNjVuSW9QZUdVYmVGcE1tOEJ6M3JFemVfanlSNA?oc=5",
+     "source": "The Korea Herald",
+     "published": "2026-10-11T16:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "블록브리핑(코인·거시)",
+   "score": 58.7,
+   "main_keyword": "연준 의사록",
+   "niche_keywords": [
+    "연준 의사록 심층",
+    "연준 의사록 전망"
+   ],
+   "niche_source": "자동완성 없음 · 일부 자동 생성(확인 필요) · 일부 자동 생성(확인 필요)",
+   "trend_traffic": null,
+   "news_coverage": 3,
+   "headlines": [
+    {
+     "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NFVPQ3FBYTE1a1NPN3BOYkNhd0wtNWFPNktEd1VlTl9FMzMyYmU2QXFkeDNKRE5qMk1Bcl9LQ3BnVHRYS2JuQ1RQVFJGODNselNhQ3czSUZNRjdwbUl5bkxrdmVoRlZ10gFsQVVfeXFMTWUzUXUtblRFdl9tVnFuVWNmWmJNWWc4MVNnUmFza0UyUElpZTYtTk5oYWlxcDJnZmFQTTktX3VFaUZJVGs0T3Y4cTNUVHhrOWV1NW91Z2VDWm9GdFcyM0xRcldQYlJ1VWgteXBT?oc=5",
+     "source": "블로터",
+     "published": "2026-12-26T13:00:00+09:00"
+    },
+    {
+     "title": "2027년 증시 흔들 변수는…연준 금리·AI 산업 변화 주목",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DdmRuNjh5cFZtd3dtY2tsUlBhQkFiQ29HNE1BcHEwVWJ6SFlES1Nhc2Jobml4Q1RKUXpfTXRsUjBqeUlQY3c1NUIxSFV5SUlXNnAwc2pZaWZKcDFFQWs4StIBeEFVX3lxTE45OVVUSG5RdVQ2eGlUQnFPNkhwSHhsbGUtZFUyTXM0d1NoTmRqdHdRVzlpVEVDb1lOQ1N0YlhGWEZta2M2UFRJQWNSbW44cHdLbEN2dy00RjZnbWJOTEpPblpTY3VieVdUVEh5dWpBUkJhSktpdzZieg?oc=5",
+     "source": "뉴시스",
+     "published": "2026-12-30T00:00:00+09:00"
+    },
+    {
+     "title": "연준 의사록 앞두고 뉴욕증시 이틀째 하락…나스닥 0.62%↓",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yeVQ3QmU4UG5HVjBhZlFLXy1oQ3JxMl9CcFFHRVNUZDh2emdFWUJGb2V5aDJuZzJOTWNXOGEtLXdRaV9SaTBUOEY4TQ?oc=5",
+     "source": "재경일보",
+     "published": "2026-12-30T06:42:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "블록브리핑(코인·거시)",
+   "score": 58.4,
    "main_keyword": "FOMC",
    "niche_keywords": [
     "2027년 fomc 일정",
@@ -490,7 +440,7 @@
    ],
    "niche_source": "네이버 자동완성",
    "trend_traffic": null,
-   "news_coverage": 4,
+   "news_coverage": 5,
    "headlines": [
     {
      "title": "뉴욕증시, 산타 랠리 지속될까…FOMC 의사록·AI 규제 변수",
@@ -512,191 +462,165 @@
     },
     {
      "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAydV9tM2lJemRQMzdXajhNTXpWMHg5RjE1ZDRYNWJ5UkxacDNEZmVaOTJQQmRrMVF0ZmpNbEdyZTBCUG5LckZhUkdqYy0wMklhQ0ZFaXZnRWtsZ1NKR29keNIBeEFVX3lxTFBuWmF3N1EyM2VxRTdIVVNMbHg4UWhRSlZ3Y2xBaTRhZ3cwcUszamxSSGtUSk5ZMVZLUjluMXBHbkh5OGhpNGdhbWxSTHlKQTlGNEo2bXZ0RzA4aEdxdlRlWUhzUlVpZDlQb1VRLW1KTWRFb0IxazYzMw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuWmF3N1EyM2VxRTdIVVNMbHg4UWhRSlZ3Y2xBaTRhZ3cwcUszamxSSGtUSk5ZMVZLUjluMXBHbkh5OGhpNGdhbWxSTHlKQTlGNEo2bXZ0RzA4aEdxdlRlWUhzUlVpZDlQb1VRLW1KTWRFb0IxazYzM9IBeEFVX3lxTFBuWmF3N1EyM2VxRTdIVVNMbHg4UWhRSlZ3Y2xBaTRhZ3cwcUszamxSSGtUSk5ZMVZLUjluMXBHbkh5OGhpNGdhbWxSTHlKQTlGNEo2bXZ0RzA4aEdxdlRlWUhzUlVpZDlQb1VRLW1KTWRFb0IxazYzMw?oc=5",
      "source": "뉴시스",
      "published": "2026-12-28T10:06:18+09:00"
-    }
-   ]
-  },
-  {
-   "category": "건강",
-   "score": 53.4,
-   "main_keyword": "콜레스테롤 혈당",
-   "niche_keywords": [
-    "콜레스테롤 혈당 정상치",
-    "이것 가닥이면 콜레스테롤"
-   ],
-   "niche_source": "자동완성(부족분 기사 표현 보완)",
-   "trend_traffic": null,
-   "news_coverage": 3,
-   "headlines": [
-    {
-     "title": "콜레스테롤·혈당·혈압 관리 한번에",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZkdoeU1qd2JYcFROSUwtRVhRcEQ2TllUbWlkb0tYVTBWZkctNnVYNkxmVWZiN3hnSnk0Q2RBcGFzMHpsOXdIOXFKR2ZHOThjekhRdlByUGEybDdxT203MkhMeUtCUjdYcFFkQkJZSWh6Y3o0OTE5SU8zQ3R6YkNVbUZmRkRvTkpLT0E?oc=5",
-     "source": "조선일보",
-     "published": "2026-12-23T00:30:00+09:00"
     },
     {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만5000원’이라는 향신료 [헬시타임]",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jMmNhc1p4bUd4MFRYTG84ZWJuZzVfVG10MlBiQTV5elpEczVjRWlwcTR5bU11OExlOU9tM215Y3duZS1FeE9xY29sdnFSOUZoMkE?oc=5",
-     "source": "서울경제",
-     "published": "2026-12-25T20:15:39+09:00"
-    },
-    {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만5000원’이라는 향신료 [헬시타임]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSDRSdzJRa2VHVTFjMVU4MXktcjFCMV9sbjNoOW81Q2hXZjU5LUlWR24tY0ZINXAzMy01T3FuUTRELTc5ZnhzX2o2ZHlfQjJoVW9aVkhB?oc=5",
-     "source": "미주한국일보",
-     "published": "2026-12-25T17:05:57+09:00"
-    }
-   ]
-  },
-  {
-   "category": "건강",
-   "score": 52.3,
-   "main_keyword": "건강식품 14종",
-   "niche_keywords": [
-    "건강식품 14종 출시",
-    "건강식품 14종 심층"
-   ],
-   "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
-   "trend_traffic": 2000,
-   "news_coverage": 0,
-   "headlines": [
-    {
-     "title": "대원제약 ‘대원헬스’, 다이소 입점…건강식품 14종 출시",
-     "url": "https://www.mk.co.kr/news/it/12244478",
-     "source": "매일경제",
-     "published": "2026-12-29T11:30:00+09:00"
-    },
-    {
-     "title": "\"가성비 소비자 잡자\"…다이소 향하는 제약사들",
-     "url": "https://www.newsis.com/view/NISX20261228_0003926505",
-     "source": "뉴시스",
-     "published": "2026-12-29T11:30:00+09:00"
-    },
-    {
-     "title": "대원제약, 다이소에 짜먹는 스틱 등 건강식품 14종 출시",
-     "url": "https://www.news1.kr/bio/pharmaceutical-bio/6399924",
-     "source": "뉴스1",
-     "published": "2026-12-29T11:30:00+09:00"
-    }
-   ]
-  },
-  {
-   "category": "여행",
-   "score": 49.2,
-   "main_keyword": "트리니티항공 소방공무원",
-   "niche_keywords": [
-    "트리니티항공 소방공무원 직계가족에",
-    "트리니티항공 소방공무원 심층"
-   ],
-   "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
-   "trend_traffic": null,
-   "news_coverage": 7,
-   "headlines": [
-    {
-     "title": "트리니티항공, 소방공무원·직계가족에 국내외 전 노선 상시 할인",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NS2RYOEFyX2lkbG9YelRLV1Axa05rY0hfTTh3czNIV0Fpa18xbzQyMHhyRHR6b1ZrUVhPN3dyVF9GZHZySldMTGlpWkNfRUQxanN6bmE3VHBBTk5MeWlNY1RR?oc=5",
-     "source": "미주중앙일보",
-     "published": "2026-12-29T10:25:00+09:00"
-    },
-    {
-     "title": "트리니티항공, 소방공무원·가족 대상 상시 항공권 우대",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ODdiR2l3WlFReV93N25odTNxNTNQXzVpM0ZtX1pwNEsxZHZjVjJuUVpuU3lUQzVZTU01RlJfNTl0T0sxWlI4RU5EaDkzV0JlQzE3LTM5ekQwd9IBVEFVX3lxTE9KTlE1bVhnUjF1Y1RSNDk3Z2l1SmJRR2FvdWRfNmY3czlDMzJBd1ZhdmFUQjEyNmREemlwRnVGV3lZc0ZSNkNPTDVhUTdNMjBCMUo3Wg?oc=5",
-     "source": "더팩트",
-     "published": "2026-12-29T08:44:35+09:00"
-    },
-    {
-     "title": "트리니티항공, 소방청과 업무협약…전 노선 상시 항공권 할인",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTTd4NFhLcmczWFQyQkNZRFpoSmlpMVBUbkFfaEJwemRzZnRiTEJLNElJTTdvNF8tSVU0YUQxRTQzRFZrR0NaNTZGdm55UEl1MFZoMzdZdVF3WVM1TjJKcVllb291bWJEZ1E?oc=5",
-     "source": "컨슈머타임스",
-     "published": "2026-12-29T08:55:39+09:00"
-    },
-    {
-     "title": "트리니티항공, 소방공무원·직계가족에 국내외 전 노선 운임 상시 할인",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82VFZab0U1T1RkOEE1b01rejVrVjV1WXlBT3VKb2pfcmtwM1M5RkVYNktjOUZmWGk0SGdUU2QtT28wTW1LWEkzWDQzRWRUYWVGRFhiNXVVSmF0X19lUGgxVndQdl91dFJwaVJCRFktcw?oc=5",
-     "source": "이코노미사이언스",
-     "published": "2026-12-29T10:21:54+09:00"
-    },
-    {
-     "title": "트리니티항공, 소방가족 운임 할인→에어프레미아, 기내 콘텐츠 강화",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vYThCd3U2Tl8xdWJCX2c0SGc0RHdUc1VkbjBjSWNnX2tMdnUyQXdKNC1zXzBEZ2UyMlo2RTJOSGVKcFM2QVlmOXhmemJCRjVJcEQ4U2lFaXZxbzlwcFZXVGc2Uk9yQQ?oc=5",
-     "source": "싱글리스트",
-     "published": "2026-12-29T12:01:55+09:00"
+     "title": "[뉴욕증시 전망] 연말 산타랠리 기대감…연준 의사록·AI 기술주 촉각",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TYWFDWnVzcUlJOG1Nd19RODN6YVYwSFRFSm1MLW9rTHNuMlpnSTJqdjNRWl83SjhxYnNkMFZRNnFmNVNzWmYzaENucXdOY0hJNUUxbE1ITXNFSG9CVHBBYmxzRFlKVS1wXzRMN2JTWTLSAXRBVV95cUxNVmJGQWxJTjRsalIzdE5PLVJGUmpEX2ZISlA2emM5a2NQTTRCVUY2dmNwbTBub1g2UjAxLU05NVBiOC1xNTdTZ2ZDUUd6N1NwS0lWeXBRV1l1U3NURUt0ak4zMzNrR3g4SE5tX21DQ0Z0ZC1Jdg?oc=5",
+     "source": "더페어",
+     "published": "2026-12-26T00:00:00+09:00"
     }
    ]
   },
   {
    "category": "블록브리핑(코인·거시)",
-   "score": 47.7,
-   "main_keyword": "이더리움",
+   "score": 56.5,
+   "main_keyword": "국채금리 상승에",
    "niche_keywords": [
-    "이더리움 시세",
-    "이더리움 심층"
+    "뉴욕증시 국채금리",
+    "국채금리 상승에 심층"
    ],
    "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
    "trend_traffic": null,
-   "news_coverage": 3,
+   "news_coverage": 6,
    "headlines": [
     {
-     "title": "7,500달러 외친 SC 빗나갔다…'이더리움의 해'에 ETH 49% 추락",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03RTg4OHZXSzNjQ2RCQk9hUnNGQ2wyN3NBS3RZNHJTVHlDS1BvMHBHUWY1ZjFmQi11SVo5Unh0S2dxUGQ5VTVqZjdR?oc=5",
-     "source": "코인리더스",
-     "published": "2026-12-26T01:18:09+09:00"
+     "title": "美 국채금리 상승에 뉴욕증시 이틀째 하락…나스닥 0.62%↓",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oRUZtUmRJNXBxdWFCSm9JOWs1SHdYeFJ6TnpnSHZTbGFmb2tnMXVfSjh2eVhiSUQ5cXotTGVxWDBCOVBNZHc4ekZQT0RYS0J4V05GVXRQRUprZU5nNGxr?oc=5",
+     "source": "조세일보",
+     "published": "2026-12-30T08:34:32+09:00"
     },
     {
-     "title": "이더리움 가격 전망: ETF 자금 순유출 재개로 1,500달러 하회 위험",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU0tyUUpXbjFIdG9Ka3JSR3ZGanptb0Z5N3pOOEp5MU0zdHdMaUN5d2VxaVVjVWpwSDJZcXFpQnZ4ZjNhMlhXdnhfRGp6cUF6TmkyNUpTUzBhZ3pNYVotUlRJcWdZYzh2cVN5b005NG5Vdlc3YkFnNnhOT0V6a0ljaTF3UUY0cmNhYnhESkF1cnluRnlfYmJYMnJUSFNLVU1NQWtLLVlONkRGWWlsdkh3RUEzSEJSMk0wM2Vhd2twRndHVnNQOWJzM1p6UlBBdkU1TExjbHNxelBsY1VIblNQXw?oc=5",
-     "source": "www.tmgm.com",
-     "published": "2026-12-23T20:43:00+09:00"
+     "title": "[해외시황] 뉴욕증시, 국채금리 상승·기술株 약세에 이틀째 '하락'…나스닥 0.62%↓",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5adHJjSHpKVlV3U2tsMVVudmRwMWhod3NfeDBMRWtzdmE1WjN5YlA0OE5DRTZiQkIweEFkZTBsdXNiWi0ybGZ0REx4NDRXNlFvZUY3NUFLelhhQnY5OUh6c2JEeGR3enJwRjFzUEVLRzU1UQ?oc=5",
+     "source": "프라임경제",
+     "published": "2026-12-30T08:41:43+09:00"
     },
     {
-     "title": "이더리움 가격 전망: BitMine, 보유 비중 5% 목표 달성 후 ETH 매수 중단",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjNfMllVX2d1RHVlbzVPMlNJTnVjTlNmTS01SzVLdzQwd1B2T3FRSTY1OExLM1g0QXVFLXhKU3o3a29MMmVBVDh5NGtkWXZ2VjJicVo1X04tSGE1ZDI2T1VxYzd6enJ4dXlaZXo2c09wN1JIcU5vOHpib1RhWkdDb2xNUk04RzlSRFVhVmt0UXlENzFubzZFeHBCd1R2OU9YaVpmWG1mbTUwWE56el9QOVNLeWNOUFJjUU4xdnNPYUZIOGpjZW44MjFXSkQ0TUlHSEtjNU9B?oc=5",
-     "source": "www.tmgm.com",
-     "published": "2026-12-29T05:14:49+09:00"
+     "title": "뉴욕증시, 국채금리 상승에 기술주 휘청…이틀 연속 하락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQXZOaXJFX2dsY2tES1FybE9PUGNWMnpVYzVibzAtT09DR045eEVaUjBvMVQwWTJGRnY5aS00bjBqNzhNLW8xTk1ZbWtObWlzS0V4RFBwYTBfOEZBaFNYMXRjMnpvVmVf0gFsQVVfeXFMTlpVY0VhNm1TbURmMU5wUExDZk4wNDA2TVdiemVjMmd0SlhSdFBxY3hZcE5CanpSOXNCVlJfV2tXWVdwbU5Ed0Q0d0U4eWNDa3hPbExtRW1Yak9Fdk9EV2hLNDl6eTdJUWFWSzdX?oc=5",
+     "source": "직썰",
+     "published": "2026-12-30T08:54:00+09:00"
+    },
+    {
+     "title": "美 국채금리 5% 돌파·구글 AI 해킹에 뉴욕증시 하락···마이크론 4.54% 급락",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBabGY2ZFhlTDNmaW5JUTBoXzJsOGNheENGUm5nNUx5Nm5hU1FGTVZmNUtzR2NJSGVZV0lNWHZURl9QdklJMjVmV05qYmtaZTNBUUhiYW9YVUJuZGNMYjl6N0FEbXROOExQY25wRw?oc=5",
+     "source": "스마트비즈",
+     "published": "2026-12-30T08:11:43+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 美 국채금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWVRYVJUTmJuMmtpVU43Y0V3LS1qZUNDaEhuT2VDV2xWelhEZEp4Ykd2Q3JWazh5R21yWWxUZUtKOThkdnZQTzUzTUdaRkpseVFhTTh0WVhlUQ?oc=5",
+     "source": "아주경제",
+     "published": "2026-12-30T07:28:24+09:00"
     }
    ]
   },
   {
    "category": "건강",
-   "score": 46.0,
-   "main_keyword": "셀트리온 자가면역질환",
+   "score": 53.6,
+   "main_keyword": "단백질",
    "niche_keywords": [
-    "셀트리온 자가면역질환 심층",
-    "셀트리온 자가면역질환 전망"
+    "단백질 많은 음식",
+    "단백질 섭취량"
    ],
-   "niche_source": "자동완성 없음 · 일부 자동 생성(확인 필요) · 일부 자동 생성(확인 필요)",
-   "trend_traffic": 500,
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 1,
+   "headlines": [
+    {
+     "title": "완경기 체중 증가, 무리한 다이어트 대신 근력운동·단백질 관리를",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JSVVHVXlyWDdQT2xSY2ptNVo2d05leW1uWklON2M0Q21xUEJTTUlURHJTUXdaNmw2WUZjdTM2d0swUjYwM3RFcUNfQl9POG15VVNzSHhCLVFTNmZEWHM1dm96UzlpSFE?oc=5",
+     "source": "마미뉴스",
+     "published": "2026-12-30T08:58:36+09:00"
+    }
+   ]
+  },
+  {
+   "category": "글로벌·문화(영문)",
+   "score": 43.6,
+   "main_keyword": "bitcoin price",
+   "niche_keywords": [
+    "bitcoin while under",
+    "should buy bitcoin"
+   ],
+   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "trend_traffic": null,
+   "news_coverage": 5,
+   "headlines": [
+    {
+     "title": "When Could Bitcoin Realistically Trade Above $70,000 Again?",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUlDNmtNN0ZuTHZmU2RIUXJDRXBaa3BMSkhLRDVKTmEwWUJZTEx6UzNaZkxuNHdweS1EeGozRDJYc3RSREVRNFpvX2ZCdmRPbFFDYjdQemlrRDA0Mkh6MldyOFY2RWotaUpMbU5kQVMtR2U3cTJla1g1VnpQejdLMlJVYkE1a0xRdGwzRWJTUjkxUGhWRVczR29vaTdnUl9uOVVuVzdwb3Buc0pPOE02dkRmTzNWdw?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-30T00:45:00+09:00"
+    },
+    {
+     "title": "When Will Bitcoin Price Hit $100,000 Again?",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVJGWVl3RDVEbUVxemF1WnVZdnE3bnJweXZUaDhkTEpEWEhET1hyWnFmbmJGVmE1d081cFR6ak9hc0hxYzNEMU10Q3ZKSFZDU0pkWUhHcGJSOWRBYU9tSDgwakd0VjVsVjhSWjNBcGNRd25kYi10bzlIMllBYktjdnRJcXhEQVHSAYwBQVVfeXFMTldpOGJWNThJZlJscmQ4SzlWMl9PdXdQVEsyVFVOeHl2TDRia0VWbmpPLUV1TWJDdXJrQjdCWG5XaEtuV29MZElZdC1FdGFCRlF6aVo4cHEzUk9PTDVmSkcxUHI1RUgzd1BYVVkyYnhtTW9XUEprTUJRc3dYaUdYeGlKMDJ0c0hCMUJHaEU?oc=5",
+     "source": "Coinpedia",
+     "published": "2026-12-30T03:50:16+09:00"
+    },
+    {
+     "title": "Should You Buy Bitcoin While It's Under $50,000?",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0VwMklYdVhuSEpHLVJpRXBaWm5FUUhqejZfWW5ZNDNjclh0My1Wd1A1ZHY4Z3pUN3R4dThKaW9XVDc2X24tckVCNmRLWTFuUnY3V1BXaTd4RDd0RTRnZW9qbnZTUXFZZ2ZsYzc4YjcyNUxWVUhXN2VoOUMwNFN3bG1FSW43ZjZiUXJnelRfMldGc0lQVmU0?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-28T17:55:01+09:00"
+    },
+    {
+     "title": "Why is Bitcoin price recovering today after falling below $48K?",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAweGg1WFdVaUNuc1BKRmg3Z0dVSXFqMnZHRDJzZ2VCWUNRTWxDTXlHUTNtTW12RW1rdmJkXzFwOGRiWHFzQWswVjNpel9GME1YZnN4aDFtZjNTY1phR1U3dm1PM19zNHdvWVpUNkpIZnFaSEFzbGZEbU5UOFN1d0U?oc=5",
+     "source": "Crypto News",
+     "published": "2026-12-29T14:58:00+09:00"
+    },
+    {
+     "title": "Should You Buy Bitcoin While It's Under $50,000?",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXlDd2d5VzE5ay0yYkoxM2RLUXFLNUFvU1QwUEVDZG50WGotakY0dGlEb2E1eDZtT2Z6STl2SW5mN0NubmhScVFNQnptWC0wYjNtQl80NTVyR0JiZXJ4czN4MDh6aS1jNGV2WXVwMmNwdDAtZFZoamM5MHE0alFvWTM5VkNLMmtsNlVqcmhRWGRVakVUc0E?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T18:15:01+09:00"
+    }
+   ]
+  },
+  {
+   "category": "여행",
+   "score": 42.4,
+   "main_keyword": "제주대 총학생회장",
+   "niche_keywords": [
+    "제주대 총학생회장 양유준",
+    "제주대 총학생회장 심층"
+   ],
+   "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
+   "trend_traffic": 200,
    "news_coverage": 0,
    "headlines": [
     {
-     "title": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
-     "url": "https://www.yna.co.kr/view/AKR20261229041600017",
-     "source": "연합뉴스",
-     "published": "2026-12-29T10:30:00+09:00"
+     "title": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+     "url": "https://www.khan.co.kr/article/202612301000001",
+     "source": "경향신문",
+     "published": "2026-12-30T09:00:00+09:00"
     },
     {
-     "title": "셀트리온, 자가면역질환 신약 한미 임상 1상 신청…올해 신약 5종 임상 절차 착수",
-     "url": "https://www.sedaily.com/article/20132000",
-     "source": "서울경제",
-     "published": "2026-12-29T10:30:00+09:00"
+     "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
+     "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
+     "source": "동아일보",
+     "published": "2026-12-30T09:00:00+09:00"
     },
     {
-     "title": "셀트리온, 자가면역질환 치료제 韓·美 임상 1상 신청",
-     "url": "https://biz.chosun.com/science-chosun/bio/2026/12/29/DFPUJNQVCBFRBFB3JFGM5Z6UHM/",
-     "source": "Chosunbiz",
-     "published": "2026-12-29T10:30:00+09:00"
+     "title": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "source": "연합뉴스TV",
+     "published": "2026-12-30T09:00:00+09:00"
     }
    ]
   },
   {
    "category": "코인·생활재테크",
-   "score": 45.2,
+   "score": 41.6,
    "main_keyword": "IRP",
    "niche_keywords": [
     "IRP 계좌 해지",
-    "irp방법"
+    "irp 퇴직연금"
    ],
    "niche_source": "네이버 자동완성",
    "trend_traffic": null,
@@ -717,42 +641,42 @@
    ]
   },
   {
-   "category": "블록브리핑(코인·거시)",
-   "score": 45.1,
-   "main_keyword": "금리 인상",
+   "category": "건강",
+   "score": 41.5,
+   "main_keyword": "맞춤형 건강",
    "niche_keywords": [
-    "미국 금리 인상 전망",
-    "한국 기준금리 인상"
+    "맞춤형 건강기능식품 제도",
+    "맞춤형 건강관리 서비스"
    ],
    "niche_source": "네이버 자동완성",
    "trend_traffic": null,
    "news_coverage": 2,
    "headlines": [
     {
-     "title": "물가지표 발표 앞둔 美증시 숨 고르기…\"1월 금리 인상 가능성 85% 전망\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RkJsSGxZR2ZJbU5uTTdVSDJYcGNxMWFrWkJZQm1WTkN4c2IycnA5cUQ0NG1LYnJ1eFNIZFlZUmNaR043bkRGODVXSnBXM243c3ZMa3MyWnpadw?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-23T08:40:26+09:00"
+     "title": "중장년 남성은 과일 얼마나 먹어야 할까…맞춤형 건강 식단 안내서 발간 [바디플랜]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BaXVKdHZrdVFEbU9YcERrYVVCZTZwNHhxS3k2ZFI3WjNEb011OUQ2Qlpla2VOclREZmhNbVlYVGVMWklwMlFvdGdVa3ZubXNocGpVMmdNN0pXSlBmMkNMd0ZGOHVRNDhFOHl4UUI5a9IBZkFVX3lxTE82M0RyUFVlaC1nVTVvY2l3YkN1WkRKUXh0ZERIRkduUjhjYnNyNDVkUHRYUFF6V09CTnBuX1ZrZFVMSDNCSXo1NjVmZHRVM3RwM1poV29NUUlmZS1TWHdLTjN0ZDNiUQ?oc=5",
+     "source": "동아일보",
+     "published": "2026-12-28T17:42:00+09:00"
     },
     {
-     "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5",
-     "source": "뉴시스",
-     "published": "2026-12-29T12:05:58+09:00"
+     "title": "무엇을, 어떻게, 얼마나 먹을까…맞춤형 건강 식단 21종 나왔다",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VWDFhdjlnMUhhLWkwWThRMDVxNk1LSEZPWFNHVW1FdzdhcUNSYmtIcDVFd3U4LWJCdGsycGx5RE5kbHJjd3ZNeFdHd21jVGJBOFI5WHZ3T0hBbHlEcjdkaEctWmV6Nm5OOElWLU03SkJ5WWFHNGNGY0VjZFc?oc=5",
+     "source": "한국금융신문",
+     "published": "2026-12-29T19:20:04+09:00"
     }
    ]
   },
   {
    "category": "건강",
-   "score": 44.9,
+   "score": 40.5,
    "main_keyword": "건강검진 경계",
    "niche_keywords": [
     "건강검진 경계 소견",
-    "경계 소견 생활습관"
+    "건강검진 경계 심층"
    ],
-   "niche_source": "자동완성(부족분 기사 표현 보완)",
+   "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
    "trend_traffic": null,
-   "news_coverage": 4,
+   "news_coverage": 3,
    "headlines": [
     {
      "title": "건강검진 ‘경계’ 소견 방치 금물…30대도 혈압관리 적신호",
@@ -767,12 +691,6 @@
      "published": "2026-12-23T16:02:17+09:00"
     },
     {
-     "title": "건강검진 수검자 76.2% ‘경계’ 소견···생활습관 관리 필요",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VUkhOSnkxV1FMWTRIZ2tlSUZKVnpzbF9yRTBwYThOSVZfb0ZSQmR5R1R5SG9xVGo2OTktdjgxMl9hcEcwcEk2Wk5waWxjVEdYZWlWS2JzYWQ?oc=5",
-     "source": "경북신문",
-     "published": "2026-12-22T14:17:15+09:00"
-    },
-    {
      "title": "건강검진 수검자 3명 중 1명 혈압관리 필요… 30대 경계 비율 가장 높아",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ra21kMFBfM0FlQ0R0Ujc1S1A5Nm5MdVpEQXlaOU1laVBMNW5VaVM1VE11TG82X2g4UTlfZUJSOW9rQTRXaWhEc29GaXJKeGFKN2JGZTZ6ZGhtWFVwY3ZmQjZB?oc=5",
      "source": "livesnews.com",
@@ -782,118 +700,62 @@
   },
   {
    "category": "건강",
-   "score": 41.6,
-   "main_keyword": "근감소",
+   "score": 38.0,
+   "main_keyword": "콜레스테롤",
    "niche_keywords": [
-    "근감소증 증상 치료",
-    "근감소증 의학용어"
+    "콜레스테롤 낮추는 음식",
+    "콜레스테롤 높은 이유"
    ],
    "niche_source": "네이버 자동완성",
    "trend_traffic": null,
    "news_coverage": 2,
    "headlines": [
     {
-     "title": "애니머스큐어, 근감소증 치료제 국내 2a상 완료···美 임상 도전",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96dVJMeGRUekUtLUlIU2R1eTV2cGRJYlQ5Ykl5V3lvNnVkZ1hwOEJpS1ZzcG9jMFREVE8xODUxS09hVlpDOTJSYVhRU29BZTd4WU45T29JbFFCODNmai1UNGxweTU3QXJRVXRJ?oc=5",
-     "source": "메디칼업저버",
-     "published": "2026-12-22T17:00:00+09:00"
+     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사프란",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42akxrbnJHTnNQbGdvZ2s0TEhONEE0TGtPVUM3V29GU0d3dXFoTWxpQmtRRk5ScWdkUFdjOXhMTEhsSXl1WWI1NGlhd3JKWFQteXUwcnQ4YkZVZVpMVVpSblJnRU1EYkZsQzE0LVlJcnJVM0Z3WFIwQ2ZHelk5YkU?oc=5",
+     "source": "헬스조선",
+     "published": "2026-12-24T15:30:00+09:00"
     },
     {
-     "title": "50대부터 살피는 근감소증…저속노화의 기준은 혼자 걷는 힘 [한국인의 건강 트렌드④]",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjWDEzTm1WaWdLWm5yOWRYalN5M3lJYWthRzRXQUhsSWRyNEtuamtXMUFnSUV6U3p3Ml9XWFl3SllXcGRUUzA0eWJBR2JTeDN1RVJ5MGpqRXFzX0hsclJVa2hreklKaXd6TzgzVFZEWlo?oc=5",
-     "source": "케이트렌디뉴스",
-     "published": "2026-12-23T10:57:44+09:00"
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만5000원’이라는 향신료 [헬시타임]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSDRSdzJRa2VHVTFjMVU4MXktcjFCMV9sbjNoOW81Q2hXZjU5LUlWR24tY0ZINXAzMy01T3FuUTRELTc5ZnhzX2o2ZHlfQjJoVW9aVkhB?oc=5",
+     "source": "미주한국일보",
+     "published": "2026-12-25T17:05:57+09:00"
     }
    ]
   },
   {
-   "category": "글로벌·문화(영문)",
-   "score": 39.5,
-   "main_keyword": "bitcoin slips under",
+   "category": "건강",
+   "score": 33.5,
+   "main_keyword": "전립선",
    "niche_keywords": [
-    "bitcoin slips under 2026",
-    "bitcoin slips under guide"
+    "전립선에 좋은 음식",
+    "전립선 방석 후기"
    ],
-   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "niche_source": "네이버 자동완성",
    "trend_traffic": null,
-   "news_coverage": 4,
+   "news_coverage": 1,
    "headlines": [
     {
-     "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-29T06:12:45+09:00"
-    },
-    {
-     "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5",
-     "source": "CoinDesk",
-     "published": "2026-12-28T19:36:29+09:00"
-    },
-    {
-     "title": "Why Is Bitcoin Dropping? BTC Slips Below $50K",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFIyRldsb1JUNGZ1cjlvY0lTak1IN3JkSWJfOFBybzZUbi00aXc5Snl0WVVvdFZJaWU3eHNpVXZIdjFPYnFMMl8yWkRMaVpscFl4aGhLcnFLQ2VwR05Ma0FaSDdtVU5HN1VYMkN1YVpCcUFhZzBockpUZ2thU1h2cVdhQThsdm5zYlZyeXZoNDJkdS1FLWFZNkpTOW9wM1lCZmJCb054QnJqX3ZCY2xyRw?oc=5",
-     "source": "Bitcoin Foundation",
-     "published": "2026-12-29T04:04:18+09:00"
-    },
-    {
-     "title": "Bitcoin slips below $50,000 as US curbs on China chips weigh on markets",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWl9BTVVMdEhxeWpqQTBYZndBN0FWNDNPdVpMMTNQaERHeUptNDZfdWI4amVTRmxnc1k2b2pCTTVwQ3J5NTBMWkN2QWY0VjN2NURUb1Z6cHh3Znc4amlfcFpRRndGTHdmc2ZMWEw0UHhqVXdfeEp2ZHk4NUxNODBMTVIyZy1SQ3FNU2RmZ3BzRndPSHd5Y3NiaVdiYXZ4Wkszby0zc3dzZUpfdw?oc=5",
-     "source": "thenational.co.za",
-     "published": "2026-12-28T18:51:20+09:00"
-    }
-   ]
-  },
-  {
-   "category": "글로벌·문화(영문)",
-   "score": 39.0,
-   "main_keyword": "names seoul",
-   "niche_keywords": [
-    "names seoul 2026",
-    "names seoul guide"
-   ],
-   "niche_source": "기사 제목 반복 표현(영문) + 보완",
-   "trend_traffic": null,
-   "news_coverage": 3,
-   "headlines": [
-    {
-     "title": "Leading US travel magazine names Seoul world's 'best big city'",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBabHdpMWpDRURBWW90blFzWWx2aVMtMGVBdk4tVTZhMjhCOHNTUTFIQWs3ajgtZ01SeC03dHR5TURjdWZCdmlOUm85U21FTXVPZ1p3UV9lWENLak5sWXNBWHQ4czNqSWw0UElkc0xfSVJaQQ?oc=5",
-     "source": "Korea.net",
-     "published": "2026-10-12T16:00:00+09:00"
-    },
-    {
-     "title": "New Wellness Across Seoul: City Names ‘100 SEOUL WELLNESS TRAVEL 2026’",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOGp5STY0RlZwUDRDQUhUOS1pSWh0SnNUNjhlcjNPRmVfa3cxVVQtenluTUs1Q2YzeVZWOGlkd09rTjFMajcxVkdLdGxONG4tVWk5ZEpueVFCcXJVQlJSUEQzSlJFekJqU3pBUVU1WTVzWWxaQzdCRTZ3cm9JWnFXNDhnX2lxUm9BMEpJTmd2QnBfMHBIRDFzUWFmR0NWM3JIVXpVaXpfcUxQVkpUUnRVNWVkZXFSYTRkVDczRm1nMXBCQQ?oc=5",
-     "source": "Business Wire",
-     "published": "2026-11-25T17:00:00+09:00"
-    },
-    {
-     "title": "Chuseok 2026 in Korea: How to Travel During It",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10TU1BRXFXcmM3anNmYkdGMDY0dGhuMk1QYmtLZnYwSDZFOGlXLTllN3QtdUYwQzBERTZWWWdkU1NfdXFxSEVRRFZRV1g5MlktdTNpaGp5NlhlQ1V3Wm01czdwb1duUQ?oc=5",
-     "source": "Pixidia",
-     "published": "2026-09-02T16:00:00+09:00"
+     "title": "“남편은 전립선암, 아내는 유방암” 중년 부부에 가장 많은 암… 유방 자가 검진, “이때 꼭 하세요”",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wc0Nxamg5bEVyZFN0SHBXMDlwMTQtTU5TZDV1WWlTQ1VWWC1YaWhubTlxRjd0WUVuTXMwU0xNWkNJUQ?oc=5",
+     "source": "코메디닷컴",
+     "published": "2026-12-28T14:01:00+09:00"
     }
    ]
   },
   {
    "category": "여행",
-   "score": 35.8,
-   "main_keyword": "nol 해외항공취소",
+   "score": 29.5,
+   "main_keyword": "해외항공취소 안심보장",
    "niche_keywords": [
-    "nol 해외항공취소 안심보장",
-    "nol 해외항공취소 심층"
+    "해외항공취소 안심보장 심층",
+    "해외항공취소 안심보장 전망"
    ],
-   "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
+   "niche_source": "자동완성 없음 · 일부 자동 생성(확인 필요) · 일부 자동 생성(확인 필요)",
    "trend_traffic": null,
-   "news_coverage": 4,
+   "news_coverage": 3,
    "headlines": [
-    {
-     "title": "놀, 해외 항공권 취소 보장 서비스 개편…출발 24시간 전에도 구매 가능",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RM1VncHRVellRWWF3QkxlTEMwd0M4NGRiZk5DajQ4eGhjUzBsN3dGQkFWeDljY09PdV9QcEIzMmVLOXkwQjFndVVQNkJlUQ?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-23T23:10:00+09:00"
-    },
     {
      "title": "놀유니버스 NOL, ‘해외항공취소 안심보장’ 고도화… 출발 24시간 전까지 구매 가능",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNTk0UlV2WmJsZWtHWUd2Q2JvdVluenR6QjIwdEV3VmFzSW1SRksyaWg2aWNLX2JpVlpkbzJkTTNhZkJlVEZmZ1V4d0libXNjeWpBSFh3RHEwV2VRdkFFZDFjSU5xSXo0?oc=5",
@@ -907,36 +769,102 @@
      "published": "2026-12-23T15:49:31+09:00"
     },
     {
-     "title": "NOL '해외항공취소 안심보장', 출발 하루 전까지 구매 가능",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNHBTUjRGSzU2ZV80TGpVZF9qZ18xZE1nSVc4ZDV6RVJoeXlpMHExTDNqV2dRVkh2dW1VRHRreXVmQ2xaRFJOa1J4ZFZIemtkQmRMZ19CNEowQU1maFhiRtIBeEFVX3lxTE9KalhJYm5sYnc0R3dhSUV3SmNWdG80SFRsLUdqX2VBN0VreGdreG9Rb2duR2VheDFtem96bXh3YUFxTEV1ZF9Yb2ZwWE1nZWFBN1czTWZlajlnTk9jM1YyQ2xCQ09rTHJjMmhMSXBWckpac0VjOWl4bg?oc=5",
-     "source": "뉴시스",
-     "published": "2026-12-23T09:43:25+09:00"
+     "title": "놀유니버스, '해외항공취소 안심보장' 개편…구매 문턱 낮추고 신청 절차 간소화",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54bm9wRWg4SzNULWhCZnowcV9IUVAzMmVOWXVMSVduUW5DLUE0R0dSTi1FVTdOLUNfWUlCcGJodEpUYVh5Z0ZiQ2Y2RDZaVlhsaC0tN0tzWWVXZUcxUzl1anFiUEpEQzhGLVlz?oc=5",
+     "source": "비즈월드",
+     "published": "2026-12-23T15:58:00+09:00"
     }
    ]
   },
   {
    "category": "여행",
-   "score": 32.5,
-   "main_keyword": "호텔스컴바인 여행",
+   "score": 28.7,
+   "main_keyword": "연말연시 여행",
    "niche_keywords": [
-    "호텔스컴바인 여행 트렌드",
-    "호텔스컴바인 여행 심층"
+    "도쿄 연말연시 여행",
+    "연말연시 여행 심층"
    ],
    "niche_source": "자동완성(부족분 기사 표현 보완) · 일부 자동 생성(확인 필요)",
    "trend_traffic": null,
    "news_coverage": 2,
    "headlines": [
     {
-     "title": "호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qTnUzdXJ5Q1Blazcxa0tnNGFYSHpNOEJtRktsSXhPdFgzTjRNY2Izd0NXVnRRYUk0V01VMVdzODhyN25EY0g5TEJ5Sk5ZaVpTQTVGRkRMS1pKV016NjBDTy1NT3h6ZG9ETllOMlE4RnU?oc=5",
-     "source": "트래블데일리",
-     "published": "2026-12-22T21:39:07+09:00"
+     "title": "트립닷컴, 연말연시 여행 수요 공략…할인 혜택·AI 서비스 강화",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMTMyNW9fMkVwaE83Qmh0TGdrU0NMUmpHZUVWdldneWJJTERpZlo1TFhZaHF2aXAwYzlsYVlIQ2U3cXFFYjZMTVIxem02TWROMDN2TG05ZnVhUC01ZnJIVTgyU0IxdHFNM05WWEhhSG4?oc=5",
+     "source": "스마트경제",
+     "published": "2026-12-28T11:05:09+09:00"
     },
     {
-     "title": "“한국인은 더 자주 떠나, 외국인은 더 오래 머물러” 호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVkpJbU9ueEprMTAxUzJsZUZTbEMzaUJ4dUZ4bjdlZnVUVkVnX2tOYWtLd3RUX2FpYWM3RnhHTWNjd0xJTTY0QjE3SWppN242SV9HVUsxQmdjUFBuN0U4UlpTblR1a3hfazMyakRUWXVRZ0tXM2dPRGpKdXVLRFRpTzVmTkFHY1E?oc=5",
-     "source": "여행레저신문",
-     "published": "2026-12-22T21:00:40+09:00"
+     "title": "트립닷컴이 제안하는 합리적 연말연시 여행",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yS1Q2dkdCcHZlS3ppaWtlQjdFM05QWmZqbFg0YzFoZnh4SFRwUlh1MlR6cWVfaXA3aF84UXNWQmRHM29jbTR6TXZ4X1dERk45ZFZGa1FWWXp1MlVmN1JmX1dYa0J1SGtQcnFhQUNkWHI?oc=5",
+     "source": "트래블데일리",
+     "published": "2026-12-28T22:51:56+09:00"
+    }
+   ]
+  },
+  {
+   "category": "글로벌·문화(영문)",
+   "score": 28.1,
+   "main_keyword": "cuba bitcoin",
+   "niche_keywords": [
+    "bitcoin drops below",
+    "bombs cuba bitcoin"
+   ],
+   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "trend_traffic": null,
+   "news_coverage": 2,
+   "headlines": [
+    {
+     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XdXMwMDVuUjctWlNieVdyREFfTXRwbHJUWTRfV3B4UFhLYUl2d2ZYd0w0d3I0NU1CcmRPMVc1U3YwRHdQU1hzWmUtWFZSaWNQaDFWc0hENkZ5MnM4aWlNRGpfcWJ0RDFxOWdNQW15U09oTkJSbnRn?oc=5",
+     "source": "Decrypt",
+     "published": "2026-12-29T02:50:47+09:00"
+    },
+    {
+     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDhueFJ5UXc0R1BOaUpxM0JtaWViUHZZZlI1bldjWGpOR3dqNXBtZElNalpuSldMdmZUblJEaVp0TUFBVjZPdlJhOEZIVWEwOU9YNF9UVW1yX2dsMFBVRjU3eXpXTFlDR1UyZTFTWTJrMVJNQ3FtcnNRVVJSWnp6WXI1cUFDTERQWHN2cUFxX2FiRmd2TmpqSzN5Yw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-29T02:50:47+09:00"
+    }
+   ]
+  },
+  {
+   "category": "코인·생활재테크",
+   "score": 24.3,
+   "main_keyword": "배당주",
+   "niche_keywords": [
+    "배당주 추천",
+    "국내 배당주 순위"
+   ],
+   "niche_source": "네이버 자동완성",
+   "trend_traffic": null,
+   "news_coverage": 1,
+   "headlines": [
+    {
+     "title": "연말 배당락, 오늘 팔아도 배당 받는다…고배당주 분리과세 14%부터, 내년 5월 신청해야 적용",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41M25PMnRXazZyZ2JPTTF5TGhiUm1kQTN5NHlDdFJod1l6dXVUdWtvWllOMWJWMVJTZkJkRk9CSVBCMGRUMW9DRkVCRjVGb3J4dU9oYjViMFhJYmFXMEFTeFRzcGlYS1NaOTZnNXUwMW1xRWs?oc=5",
+     "source": "경제시그널",
+     "published": "2026-12-29T10:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "category": "글로벌·문화(영문)",
+   "score": 20.8,
+   "main_keyword": "chuseok",
+   "niche_keywords": [
+    "chuseok 2026",
+    "chuseok guide"
+   ],
+   "niche_source": "기사 제목 반복 표현(영문) + 보완",
+   "trend_traffic": null,
+   "news_coverage": 1,
+   "headlines": [
+    {
+     "title": "Chuseok empties Seoul, crowds regional routes — in pictures",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWxIazc2b2tRWlFCZkQ2STNwUGd6TExzR1JRdGRqa0tLM0ZwRHZkRjlqU0FkUnNacUFMd20td3BTenVTRzUtWlJBZWpfdklDWmhZUkJTc0o1VlAteHpuaGwyRDU2d2ZQNlBEQnhFSUZmeER6Q2ZiSkZfV2ptRXBXdTFKZEF6TzZrWlJ0bzhEd0hVYnB6V3JlR1BYZlE3UE83MXVJSG1CZXBhUQ?oc=5",
+     "source": "Korea JoongAng Daily",
+     "published": "2026-09-25T16:00:00+09:00"
     }
    ]
   }
@@ -954,49 +882,49 @@
    "source": "구글 트렌드 KR",
    "ok": true,
    "items": 10,
-   "seconds": 0.2,
+   "seconds": 0.15,
    "detail": "10건"
   },
   {
    "source": "구글 트렌드 US",
    "ok": true,
    "items": 10,
-   "seconds": 0.1,
+   "seconds": 0.08,
    "detail": "10건"
   },
   {
    "source": "구글 뉴스 검색 · 블록브리핑(코인·거시)",
    "ok": true,
-   "items": 120,
-   "seconds": 2.12,
-   "detail": "120건(쿼리 2개, 실패 0)"
+   "items": 115,
+   "seconds": 1.87,
+   "detail": "115건(쿼리 2개, 실패 0)"
   },
   {
    "source": "구글 뉴스 검색 · 코인·생활재테크",
    "ok": true,
-   "items": 85,
-   "seconds": 2.94,
-   "detail": "85건(쿼리 3개, 실패 0)"
+   "items": 84,
+   "seconds": 3.02,
+   "detail": "84건(쿼리 3개, 실패 0)"
   },
   {
    "source": "구글 뉴스 검색 · 건강",
    "ok": true,
-   "items": 61,
-   "seconds": 3.02,
-   "detail": "61건(쿼리 3개, 실패 0)"
+   "items": 64,
+   "seconds": 3.09,
+   "detail": "64건(쿼리 3개, 실패 0)"
   },
   {
    "source": "구글 뉴스 검색 · 여행",
    "ok": true,
-   "items": 61,
-   "seconds": 2.8,
-   "detail": "61건(쿼리 3개, 실패 0)"
+   "items": 66,
+   "seconds": 3.39,
+   "detail": "66건(쿼리 3개, 실패 0)"
   },
   {
    "source": "구글 뉴스 검색 · 글로벌·문화(영문)",
    "ok": true,
    "items": 300,
-   "seconds": 3.72,
+   "seconds": 3.54,
    "detail": "300건(쿼리 3개, 실패 0)"
   },
   {
@@ -1009,9 +937,9 @@
   {
    "source": "주제 후보 점수화",
    "ok": true,
-   "items": 41,
+   "items": 37,
    "seconds": 0.0,
-   "detail": "후보 41건 / 중복 제외 0건"
+   "detail": "후보 37건 / 중복 제외 0건"
   }
  ],
  "autocomplete_calls": 40
