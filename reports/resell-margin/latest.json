@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T19:48:51.099683+09:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T02:11:28.835509+09:00",
  "fx": {
   "usd_krw": 1329.67,
   "jpy_krw": 8.1706,
@@ -38,8 +38,8 @@
  },
  "counts": {
   "us": 250,
-  "kr": 236,
-  "pairs": 14
+  "kr": 289,
+  "pairs": 13
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -148,19 +148,25 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 2,
+   "objects": 1,
    "error": ""
   },
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 3,
+   "objects": 10,
    "error": ""
   },
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 0,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
    "error": ""
   },
   {
@@ -190,24 +196,6 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 1,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 10,
    "error": ""
   },
@@ -215,54 +203,12 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 10,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 9,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 10,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 9,
    "error": ""
   },
   {
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 2,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 4,
    "error": ""
   },
   {
@@ -298,30 +244,6 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 3,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 10,
    "error": ""
   },
@@ -359,6 +281,84 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 2,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 2,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 2,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 9,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
    "error": ""
   }
  ],
@@ -405,50 +405,6 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": 45914,
    "roi_pct": 45.0,
-   "highlight": true
-  },
-  {
-   "sku": "IX7053-010",
-   "match": "exact",
-   "kr_sku": "IX7053-010",
-   "name_us": "Nike P-6000",
-   "name_kr": "나이키 P-6000",
-   "product_type": "FOOTWEAR",
-   "us_price_usd": 70.97,
-   "us_full_price_usd": 125.0,
-   "kr_price_krw": 149000.0,
-   "us_url": "https://www.nike.com/us/t/IX7053-010",
-   "kr_url": "https://www.nike.com/kr/t/IX7053-010",
-   "domestic_basis": "Nike KR 공식가",
-   "domestic_source": "api.nike.com(KR)",
-   "price_local": 70.97,
-   "currency": "USD",
-   "fx_rate": 1329.67,
-   "weight_kg": 1.2,
-   "buy_krw": 94367,
-   "card_fee_krw": 1416,
-   "intl_shipping_krw": 18500,
-   "customs_limit_usd": 200.0,
-   "customs_limit_krw": 265934,
-   "customs_duty_rate_pct": 13.0,
-   "customs_taxable": false,
-   "customs_duty_krw": 0,
-   "customs_individual_tax_krw": 0,
-   "customs_education_tax_krw": 0,
-   "customs_individual_tax_threshold_krw": 2000000,
-   "customs_vat_krw": 0,
-   "customs_fee_krw": 0,
-   "customs_total_krw": 0,
-   "invested_krw": 114283,
-   "domestic_price_krw": 149000,
-   "sell_price_krw": 149000,
-   "settlement_krw": 138550,
-   "sell_fee_krw": 7450,
-   "domestic_shipping_krw": 3000,
-   "inspection_fee_krw": 0,
-   "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": 24267,
-   "roi_pct": 21.2,
    "highlight": true
   },
   {
@@ -537,50 +493,6 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": 16328,
    "roi_pct": 10.8,
-   "highlight": false
-  },
-  {
-   "sku": "IQ6449-400",
-   "match": "exact",
-   "kr_sku": "IQ6449-400",
-   "name_us": "Nike P-6000 CORDURA®",
-   "name_kr": "나이키 P-6000 CORDURA®",
-   "product_type": "FOOTWEAR",
-   "us_price_usd": 85.97,
-   "us_full_price_usd": 125.0,
-   "kr_price_krw": 159000.0,
-   "us_url": "https://www.nike.com/us/t/IQ6449-400",
-   "kr_url": "https://www.nike.com/kr/t/IQ6449-400",
-   "domestic_basis": "Nike KR 공식가",
-   "domestic_source": "api.nike.com(KR)",
-   "price_local": 85.97,
-   "currency": "USD",
-   "fx_rate": 1329.67,
-   "weight_kg": 1.2,
-   "buy_krw": 114312,
-   "card_fee_krw": 1715,
-   "intl_shipping_krw": 18500,
-   "customs_limit_usd": 200.0,
-   "customs_limit_krw": 265934,
-   "customs_duty_rate_pct": 13.0,
-   "customs_taxable": false,
-   "customs_duty_krw": 0,
-   "customs_individual_tax_krw": 0,
-   "customs_education_tax_krw": 0,
-   "customs_individual_tax_threshold_krw": 2000000,
-   "customs_vat_krw": 0,
-   "customs_fee_krw": 0,
-   "customs_total_krw": 0,
-   "invested_krw": 134527,
-   "domestic_price_krw": 159000,
-   "sell_price_krw": 159000,
-   "settlement_krw": 148050,
-   "sell_fee_krw": 7950,
-   "domestic_shipping_krw": 3000,
-   "inspection_fee_krw": 0,
-   "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": 13523,
-   "roi_pct": 10.1,
    "highlight": false
   },
   {
@@ -978,6 +890,50 @@
    "net_margin_krw": -22537,
    "roi_pct": -23.8,
    "highlight": false
+  },
+  {
+   "sku": "580603-009",
+   "match": "model",
+   "kr_sku": "580603-102",
+   "name_us": "Jordan Son of Mars Low",
+   "name_kr": "조던 선 오브 마스 로우",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 165.0,
+   "us_full_price_usd": 165.0,
+   "kr_price_krw": 169100.0,
+   "us_url": "https://www.nike.com/us/t/580603-009",
+   "kr_url": "https://www.nike.com/kr/t/580603-102",
+   "domestic_basis": "Nike KR 동일모델(다른 색상)",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 165.0,
+   "currency": "USD",
+   "fx_rate": 1329.67,
+   "weight_kg": 1.2,
+   "buy_krw": 219396,
+   "card_fee_krw": 3291,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 265934,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 241187,
+   "domestic_price_krw": 169100,
+   "sell_price_krw": 169100,
+   "settlement_krw": 157645,
+   "sell_fee_krw": 8455,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": -83542,
+   "roi_pct": -34.6,
+   "highlight": false
   }
  ],
  "highlights": [
@@ -1023,50 +979,6 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": 45914,
    "roi_pct": 45.0,
-   "highlight": true
-  },
-  {
-   "sku": "IX7053-010",
-   "match": "exact",
-   "kr_sku": "IX7053-010",
-   "name_us": "Nike P-6000",
-   "name_kr": "나이키 P-6000",
-   "product_type": "FOOTWEAR",
-   "us_price_usd": 70.97,
-   "us_full_price_usd": 125.0,
-   "kr_price_krw": 149000.0,
-   "us_url": "https://www.nike.com/us/t/IX7053-010",
-   "kr_url": "https://www.nike.com/kr/t/IX7053-010",
-   "domestic_basis": "Nike KR 공식가",
-   "domestic_source": "api.nike.com(KR)",
-   "price_local": 70.97,
-   "currency": "USD",
-   "fx_rate": 1329.67,
-   "weight_kg": 1.2,
-   "buy_krw": 94367,
-   "card_fee_krw": 1416,
-   "intl_shipping_krw": 18500,
-   "customs_limit_usd": 200.0,
-   "customs_limit_krw": 265934,
-   "customs_duty_rate_pct": 13.0,
-   "customs_taxable": false,
-   "customs_duty_krw": 0,
-   "customs_individual_tax_krw": 0,
-   "customs_education_tax_krw": 0,
-   "customs_individual_tax_threshold_krw": 2000000,
-   "customs_vat_krw": 0,
-   "customs_fee_krw": 0,
-   "customs_total_krw": 0,
-   "invested_krw": 114283,
-   "domestic_price_krw": 149000,
-   "sell_price_krw": 149000,
-   "settlement_krw": 138550,
-   "sell_fee_krw": 7450,
-   "domestic_shipping_krw": 3000,
-   "inspection_fee_krw": 0,
-   "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": 24267,
-   "roi_pct": 21.2,
    "highlight": true
   },
   {
