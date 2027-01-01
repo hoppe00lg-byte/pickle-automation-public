@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T02:11:28.835509+09:00",
+ "generated_at": "2027-01-02T06:31:11.545815+09:00",
  "fx": {
   "usd_krw": 1329.67,
   "jpy_krw": 8.1706,
@@ -37,9 +37,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 250,
-  "kr": 289,
-  "pairs": 13
+  "us": 247,
+  "kr": 290,
+  "pairs": 14
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -304,6 +304,12 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
+   "objects": 1,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
    "objects": 10,
    "error": ""
   },
@@ -346,19 +352,13 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 9,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 0,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 10,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 9,
    "error": ""
   }
  ],
@@ -892,25 +892,25 @@
    "highlight": false
   },
   {
-   "sku": "580603-009",
+   "sku": "IR0519-106",
    "match": "model",
-   "kr_sku": "580603-102",
+   "kr_sku": "IR0519-102",
    "name_us": "Jordan Son of Mars Low",
    "name_kr": "조던 선 오브 마스 로우",
    "product_type": "FOOTWEAR",
-   "us_price_usd": 165.0,
-   "us_full_price_usd": 165.0,
-   "kr_price_krw": 169100.0,
-   "us_url": "https://www.nike.com/us/t/580603-009",
-   "kr_url": "https://www.nike.com/kr/t/580603-102",
+   "us_price_usd": 120.0,
+   "us_full_price_usd": 120.0,
+   "kr_price_krw": 134100.0,
+   "us_url": "https://www.nike.com/us/t/IR0519-106",
+   "kr_url": "https://www.nike.com/kr/t/IR0519-102",
    "domestic_basis": "Nike KR 동일모델(다른 색상)",
    "domestic_source": "api.nike.com(KR)",
-   "price_local": 165.0,
+   "price_local": 120.0,
    "currency": "USD",
    "fx_rate": 1329.67,
    "weight_kg": 1.2,
-   "buy_krw": 219396,
-   "card_fee_krw": 3291,
+   "buy_krw": 159560,
+   "card_fee_krw": 2393,
    "intl_shipping_krw": 18500,
    "customs_limit_usd": 200.0,
    "customs_limit_krw": 265934,
@@ -923,7 +923,51 @@
    "customs_vat_krw": 0,
    "customs_fee_krw": 0,
    "customs_total_krw": 0,
-   "invested_krw": 241187,
+   "invested_krw": 180453,
+   "domestic_price_krw": 134100,
+   "sell_price_krw": 134100,
+   "settlement_krw": 124395,
+   "sell_fee_krw": 6705,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": -56058,
+   "roi_pct": -31.1,
+   "highlight": false
+  },
+  {
+   "sku": "580603-009",
+   "match": "model",
+   "kr_sku": "580603-102",
+   "name_us": "Jordan Son of Mars Low",
+   "name_kr": "조던 선 오브 마스 로우",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 150.0,
+   "us_full_price_usd": 150.0,
+   "kr_price_krw": 169100.0,
+   "us_url": "https://www.nike.com/us/t/580603-009",
+   "kr_url": "https://www.nike.com/kr/t/580603-102",
+   "domestic_basis": "Nike KR 동일모델(다른 색상)",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 150.0,
+   "currency": "USD",
+   "fx_rate": 1329.67,
+   "weight_kg": 1.2,
+   "buy_krw": 199450,
+   "card_fee_krw": 2992,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 265934,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 220942,
    "domestic_price_krw": 169100,
    "sell_price_krw": 169100,
    "settlement_krw": 157645,
@@ -931,8 +975,8 @@
    "domestic_shipping_krw": 3000,
    "inspection_fee_krw": 0,
    "sell_channel": "국내 리셀·중고",
-   "net_margin_krw": -83542,
-   "roi_pct": -34.6,
+   "net_margin_krw": -63297,
+   "roi_pct": -28.6,
    "highlight": false
   }
  ],
