@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T10:49:24.401337+09:00",
+ "generated_at": "2027-01-02T19:00:22.702152+09:00",
  "fx": {
   "usd_krw": 1329.78,
   "jpy_krw": 8.1677,
@@ -37,9 +37,9 @@
   "highlight_min_margin_krw": 20000
  },
  "counts": {
-  "us": 247,
-  "kr": 290,
-  "pairs": 14
+  "us": 249,
+  "kr": 294,
+  "pairs": 15
  },
  "musinsa": {
   "source": "www.musinsa.com",
@@ -268,19 +268,13 @@
   {
    "source": "api.nike.com/KR",
    "http": 200,
-   "objects": 3,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
-   "objects": 4,
-   "error": ""
-  },
-  {
-   "source": "api.nike.com/KR",
-   "http": 200,
    "objects": 2,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 1,
    "error": ""
   },
   {
@@ -317,6 +311,12 @@
    "source": "api.nike.com/KR",
    "http": 200,
    "objects": 0,
+   "error": ""
+  },
+  {
+   "source": "api.nike.com/KR",
+   "http": 200,
+   "objects": 10,
    "error": ""
   },
   {
@@ -889,6 +889,50 @@
    "sell_channel": "국내 리셀·중고",
    "net_margin_krw": -22543,
    "roi_pct": -23.8,
+   "highlight": false
+  },
+  {
+   "sku": "IH2047-011",
+   "match": "model",
+   "kr_sku": "IH2047-002",
+   "name_us": "Jordan Sixty Plus Low",
+   "name_kr": "조던 식스티 플러스 로우",
+   "product_type": "FOOTWEAR",
+   "us_price_usd": 160.0,
+   "us_full_price_usd": 160.0,
+   "kr_price_krw": 209000.0,
+   "us_url": "https://www.nike.com/us/t/IH2047-011",
+   "kr_url": "https://www.nike.com/kr/t/IH2047-002",
+   "domestic_basis": "Nike KR 동일모델(다른 색상)",
+   "domestic_source": "api.nike.com(KR)",
+   "price_local": 160.0,
+   "currency": "USD",
+   "fx_rate": 1329.78,
+   "weight_kg": 1.2,
+   "buy_krw": 212765,
+   "card_fee_krw": 3191,
+   "intl_shipping_krw": 18500,
+   "customs_limit_usd": 200.0,
+   "customs_limit_krw": 265956,
+   "customs_duty_rate_pct": 13.0,
+   "customs_taxable": false,
+   "customs_duty_krw": 0,
+   "customs_individual_tax_krw": 0,
+   "customs_education_tax_krw": 0,
+   "customs_individual_tax_threshold_krw": 2000000,
+   "customs_vat_krw": 0,
+   "customs_fee_krw": 0,
+   "customs_total_krw": 0,
+   "invested_krw": 234456,
+   "domestic_price_krw": 209000,
+   "sell_price_krw": 209000,
+   "settlement_krw": 195550,
+   "sell_fee_krw": 10450,
+   "domestic_shipping_krw": 3000,
+   "inspection_fee_krw": 0,
+   "sell_channel": "국내 리셀·중고",
+   "net_margin_krw": -38906,
+   "roi_pct": -16.6,
    "highlight": false
   },
   {
