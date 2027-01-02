@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T22:17:13+09:00",
+  "checkedAt": "2027-01-02T20:50:00+09:00",
   "days": 7,
   "queries": [
     "퀴즈 이벤트 상품권",
@@ -11,5 +11,7 @@
   ],
   "newCount": 0,
   "items": [],
-  "errors": []
+  "errors": [
+    "설문조사 참여 커피 상품권: HTTP Error 429: Too Many Requests"
+  ]
 }
